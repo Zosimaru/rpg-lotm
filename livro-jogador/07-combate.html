@@ -51,10 +51,14 @@
   .conflict-chapter .maneuver-expression { display: block; white-space: nowrap; font-weight: 600; }
   .conflict-chapter .maneuver-choice { display: grid; gap: .18rem; }
   .conflict-chapter .maneuver-or { display: block; color: #766b59; font-size: .82rem; font-style: italic; line-height: 1.15; }
-  @media (max-width: 720px) {
-    .conflict-chapter table.maneuver-table { min-width: 780px; }
-  }
+  /* Em telas estreitas, a tabela de manobras também utiliza o formato responsivo em cartões, sem largura mínima ou rolagem horizontal. */
   .conflict-chapter tbody tr:nth-child(even) { background: #f4eddf; }
+  .conflict-chapter table.damage-step-table { table-layout: fixed; font-size: .88rem; }
+  .conflict-chapter table.damage-step-table th,
+  .conflict-chapter table.damage-step-table td { padding: .48rem .3rem; text-align: center; vertical-align: middle; overflow-wrap: anywhere; }
+  .conflict-chapter table.damage-step-table th { line-height: 1.2; }
+  .conflict-chapter table.damage-step-table td:nth-child(3) { background: #eee5d4; }
+  .conflict-chapter table.damage-step-table td strong { white-space: normal; }
   .conflict-chapter ul, .conflict-chapter ol { padding-left: 1.35rem; }
   .conflict-chapter li { margin: .25rem 0; }
   .conflict-chapter .small { color: #665f53; font-size: .9rem; }
@@ -84,7 +88,7 @@
     .conflict-chapter table thead { display: none; }
     .conflict-chapter table tbody { display: block; width: 100%; }
     .conflict-chapter table tbody tr { display: block; width: 100%; margin: 0 0 .9rem; padding: .35rem .65rem; border: 1px solid #d8c9aa; border-radius: .45rem; background: rgba(255,255,255,.28); }
-    .conflict-chapter table tbody td { display: block; width: 100%; min-width: 0; padding: .5rem 0; border: 0; border-bottom: 1px solid #e3d8c5; overflow-wrap: anywhere; }
+    .conflict-chapter table tbody td { display: block; box-sizing: border-box; width: 100%; min-width: 0; padding: .5rem 0; border: 0; border-bottom: 1px solid #e3d8c5; overflow-wrap: anywhere; }
     .conflict-chapter table tbody td:last-child { border-bottom: 0; }
     .conflict-chapter table tbody td::before { content: attr(data-label); display: block; margin-bottom: .18rem; color: #78613b; font-size: .76rem; font-weight: 700; line-height: 1.3; }
   }
@@ -410,7 +414,90 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 
 <section id="dano">
 <h2>6. Dano e Limiares</h2>
-<p>O dano bruto é o resultado dos dados e bônus indicados pela arma ou pelo poder. Primeiro, compare esse valor aos Limiares de Dano do alvo para determinar a categoria inicial. Em seguida, aplique a Égide, quando utilizada, <strong>antes</strong> de Resistência, Vulnerabilidade, Imunidade e outros ajustes por tipo de dano. Depois desses ajustes, recalcule o valor final e sua categoria.</p>
+<p>O dano bruto é o resultado dos dados e bônus indicados pela arma ou pelo poder. Quando uma fonte conceder <strong>Passos de Dano</strong>, ajuste primeiro os dados afetados conforme a tabela abaixo e, em seguida, realize a rolagem. Compare o resultado aos Limiares de Dano do alvo para determinar a categoria inicial. Depois, aplique a Égide, quando utilizada, <strong>antes</strong> de Resistência, Vulnerabilidade, Imunidade e outros ajustes por tipo de dano. Após esses ajustes, recalcule o valor final e sua categoria.</p>
+
+<h3>Passos de Dano</h3>
+<p>Os <strong>Passos de Dano</strong> ajustam a <strong>fórmula completa de dano</strong> indicada pela arma ou pelo poder. Para aplicar a alteração, localize essa fórmula na coluna <strong>Normal</strong> e consulte a mesma linha na coluna correspondente à quantidade de Passos recebidos ou removidos. Cada coluna representa o resultado final: não aumente os dados separadamente nem aplique a progressão anterior.</p>
+<table class="damage-step-table">
+  <thead>
+    <tr>
+      <th scope="col">−2 Passos</th>
+      <th scope="col">−1 Passo</th>
+      <th scope="col">Normal</th>
+      <th scope="col">+1 Passo</th>
+      <th scope="col">+2 Passos</th>
+      <th scope="col">+3 Passos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td data-label="−2 Passos">1</td>
+      <td data-label="−1 Passo">1d2</td>
+      <td data-label="Normal"><strong>1d3</strong></td>
+      <td data-label="+1 Passo">1d4</td>
+      <td data-label="+2 Passos">1d6</td>
+      <td data-label="+3 Passos">1d8</td>
+    </tr>
+    <tr>
+      <td data-label="−2 Passos">1d2</td>
+      <td data-label="−1 Passo">1d3</td>
+      <td data-label="Normal"><strong>1d4</strong></td>
+      <td data-label="+1 Passo">1d6</td>
+      <td data-label="+2 Passos">1d8</td>
+      <td data-label="+3 Passos">1d10</td>
+    </tr>
+    <tr>
+      <td data-label="−2 Passos">1d3</td>
+      <td data-label="−1 Passo">1d4</td>
+      <td data-label="Normal"><strong>1d6</strong></td>
+      <td data-label="+1 Passo">1d8</td>
+      <td data-label="+2 Passos">1d10</td>
+      <td data-label="+3 Passos">1d12</td>
+    </tr>
+    <tr>
+      <td data-label="−2 Passos">1d4</td>
+      <td data-label="−1 Passo">1d6</td>
+      <td data-label="Normal"><strong>1d8 ou 2d4</strong></td>
+      <td data-label="+1 Passo">1d10</td>
+      <td data-label="+2 Passos">1d12</td>
+      <td data-label="+3 Passos">3d6</td>
+    </tr>
+    <tr>
+      <td data-label="−2 Passos">1d6</td>
+      <td data-label="−1 Passo">1d8</td>
+      <td data-label="Normal"><strong>1d10</strong></td>
+      <td data-label="+1 Passo">1d12</td>
+      <td data-label="+2 Passos">3d6</td>
+      <td data-label="+3 Passos">4d6</td>
+    </tr>
+    <tr>
+      <td data-label="−2 Passos">1d8</td>
+      <td data-label="−1 Passo">1d10</td>
+      <td data-label="Normal"><strong>1d12, 2d6 ou 3d4</strong></td>
+      <td data-label="+1 Passo">3d6</td>
+      <td data-label="+2 Passos">4d6</td>
+      <td data-label="+3 Passos">4d8</td>
+    </tr>
+    <tr>
+      <td data-label="−2 Passos">1d10</td>
+      <td data-label="−1 Passo">2d6</td>
+      <td data-label="Normal"><strong>2d8</strong></td>
+      <td data-label="+1 Passo">3d8</td>
+      <td data-label="+2 Passos">4d8</td>
+      <td data-label="+3 Passos">4d10</td>
+    </tr>
+    <tr>
+      <td data-label="−2 Passos">2d6</td>
+      <td data-label="−1 Passo">2d8</td>
+      <td data-label="Normal"><strong>2d10</strong></td>
+      <td data-label="+1 Passo">3d10</td>
+      <td data-label="+2 Passos">4d10</td>
+      <td data-label="+3 Passos"><strong>4d12 (máximo)</strong></td>
+    </tr>
+  </tbody>
+</table>
+<p><strong>Exemplos:</strong> uma arma com dano normal de <strong>2d10</strong> passa a causar <strong>3d10</strong> com +1 Passo, <strong>4d10</strong> com +2 Passos e <strong>4d12</strong> com +3 Passos. Uma fórmula normal de <strong>1d4</strong> passa a <strong>1d6</strong> com +1 Passo. Também é possível reduzir o dano: uma fórmula normal de <strong>2d10</strong> passa a <strong>2d8</strong> com −1 Passo e <strong>2d6</strong> com −2 Passos.</p>
+<p>Os Passos de Dano alteram somente a fórmula de dados; bônus fixos, como os de Atributo e Proficiência, não mudam. Dados de fontes diferentes só são incluídos no ajuste quando a própria fonte determinar que também sejam afetados. Em um acerto crítico, dobre a quantidade de dados da fórmula já ajustada, conforme a regra de ataques; os bônus fixos continuam sendo somados apenas uma vez. A tabela apresenta a faixa de −2 a +3 Passos, e <strong>4d12</strong> é o resultado máximo indicado.</p>
 
 <h3>Tipos de dano</h3>
 <p>Os treze tipos de dano são organizados em três grupos: <strong>Físicos</strong>, <strong>Elementais</strong> e <strong>Sobrenaturais</strong>. Essa divisão facilita a consulta e não altera os efeitos de cada tipo. Resistências, Vulnerabilidades e Imunidades se aplicam ao tipo específico indicado, não ao grupo inteiro, salvo quando uma regra disser expressamente o contrário.</p>
@@ -470,7 +557,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 
 <h3>Ordem de resolução do dano</h3>
 <ol>
-  <li>Role os dados de dano da arma ou do poder e acrescente os bônus fixos previstos. Para armas, some os mesmos bônus de Atributo e Proficiência utilizados no teste de ataque, conforme a linha da arma no Capítulo 8.</li>
+  <li>Se houver Passos de Dano, avance os dados afetados na tabela da seção <strong>Passos de Dano</strong>. Role os dados ajustados e acrescente os bônus fixos previstos. Para armas, some os mesmos bônus de Atributo e Proficiência utilizados no teste de ataque, conforme a linha da arma no Capítulo 8.</li>
   <li>Compare o dano bruto aos Limiares de Dano do alvo e determine a categoria inicial: Menor, Maior ou Severo. Se o dano bruto já for 0, não gaste Égide e nenhum PV será marcado.</li>
   <li><strong>Antes dos ajustes por tipo de dano</strong>, se o dano bruto for maior que 0, o alvo pode gastar 1 ponto de Égide para reduzir a categoria inicial em um nível. O limite é de 1 ponto por ataque.</li>
   <li>Aplique os ajustes específicos do efeito, incluindo Resistência, Vulnerabilidade e Imunidade. Recalcule o valor final e confira a categoria correspondente aos Limiares do alvo; não aplique Égide novamente. A Égide gasta não é recuperada caso algum ajuste posterior reduza o dano a 0.</li>
@@ -709,7 +796,8 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
   <section>
     <h3>Dano e proteção</h3>
     <ul>
-      <li><strong>Menor:</strong> 1 PV; <strong>Maior:</strong> 2 PV; <strong>Severo:</strong> 3 PV.</li>
+      <li><strong>Passos de Dano:</strong> localize a fórmula na coluna Normal e aplique o deslocamento de −2 a +3 Passos na mesma linha da tabela. O resultado máximo indicado é 4d12. Bônus fixos não mudam.</li>
+    <li><strong>Menor:</strong> 1 PV; <strong>Maior:</strong> 2 PV; <strong>Severo:</strong> 3 PV.</li>
       <li><strong>Resistência:</strong> −1 dano; <strong>Vulnerabilidade:</strong> +1 dano; <strong>Imunidade:</strong> nenhum dano do tipo.</li>
       <li><strong>Égide:</strong> depois de determinar a categoria inicial pelo dano bruto e antes de Resistência, Vulnerabilidade, Imunidade e outros ajustes por tipo, 1 ponto reduz a categoria em um nível; máximo de 1 ponto por ataque. Se o dano final for 0, nenhum PV é perdido.</li>
       <li><strong>Evasão Inicial:</strong> valor concedido pelo Caminho no Capítulo 2. Fontes específicas podem modificá-lo quando o efeito declarar expressamente.</li>
