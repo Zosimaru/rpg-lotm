@@ -6,6 +6,144 @@
 <title>Capítulo 2 — Criação de Personagem · Senhor dos Mistérios RPG</title>
 <link rel="stylesheet" href="../assets/css/common.css">
 <link rel="stylesheet" href="../assets/css/print.css">
+
+<style id="pathway-card-design">
+  .pathway-cards {
+    width: 100%;
+    max-width: 100%;
+    margin: 1.15rem 0 1.45rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .pathway-cards-caption {
+    grid-column: 1 / -1;
+    margin: 0 0 2px;
+    padding: 11px 14px;
+    border-left: 3px solid #b58a3a;
+    background: #eee5d4;
+    color: #5b4a2e;
+    font-size: 0.92em;
+    line-height: 1.5;
+  }
+
+  .pathway-card {
+    min-width: 0;
+    padding: 15px 16px 13px;
+    border: 1px solid #d8ccb4;
+    border-radius: 8px;
+    background: #fbf7ef;
+    box-shadow: 0 2px 7px rgba(55, 43, 24, 0.055);
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .pathway-card:nth-of-type(even) { background: #f3ecdf; }
+
+  .pathway-card-head {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr);
+    align-items: start;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dfd2bc;
+  }
+
+  .pathway-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #292824;
+    color: #f3d99f;
+    font-size: 0.82em;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pathway-titlebox { min-width: 0; }
+  .pathway-name {
+    margin: 0 0 3px;
+    color: #352f25;
+    font-size: 1.02em;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+  }
+  .pathway-sequence {
+    margin: 0;
+    color: #6c5630;
+    font-size: 0.91em;
+    line-height: 1.4;
+  }
+
+  .pathway-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 11px 0 10px;
+  }
+
+  .pathway-stat {
+    min-width: 0;
+    padding: 8px 7px;
+    border: 1px solid #e1d5c2;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.48);
+    text-align: center;
+  }
+
+  .pathway-stat-label {
+    display: block;
+    min-height: 2.4em;
+    color: #695a43;
+    font-size: 0.72em;
+    font-weight: 650;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  .pathway-stat-value {
+    display: block;
+    margin-top: 3px;
+    color: #292824;
+    font-size: 1.12em;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pathway-stat-thresholds .pathway-stat-value { color: #76551c; }
+
+  .pathway-domains {
+    margin: 0;
+    padding-top: 9px;
+    border-top: 1px solid #e5dac8;
+    color: #393329;
+    font-size: 0.88em;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  .pathway-domains strong {
+    color: #5b4a2e;
+    font-size: 0.9em;
+  }
+
+  @media (max-width: 760px) {
+    .pathway-cards { grid-template-columns: minmax(0, 1fr); gap: 11px; }
+    .pathway-card { padding: 13px 13px 12px; }
+  }
+
+  @media print {
+    .pathway-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .pathway-card { padding: 10px 12px; box-shadow: none; }
+    .pathway-card-head { padding-bottom: 7px; }
+    .pathway-stats { padding: 7px 0; }
+    .pathway-stat { padding: 5px 6px; }
+    .pathway-domains { padding-top: 6px; }
+  }
+</style>
 </head>
 <body>
 
@@ -19,9 +157,9 @@
 
 <p>
   Criar um personagem em <strong>Senhor dos Mistérios</strong> combina escolhas
-  mecânicas com uma história pessoal. Você definirá quem ele era antes de se tornar
-  um Beyonder, quais vínculos e experiências o aproximaram do oculto, que preço
-  pagou por esse contato e qual Caminho seguirá.
+  mecânicas com uma história pessoal. Você definirá quem ele era antes de consumir
+  a poção da Sequência 9, quais vínculos e experiências o aproximaram do oculto,
+  como ingressou no mundo Beyonder e qual Caminho seguirá.
 </p>
 
 <p>
@@ -33,7 +171,7 @@
 </p>
 
 <p>
-  Siga os dez passos na ordem apresentada. Ao final, há um exemplo completo de criação.
+  Siga os oito passos na ordem apresentada. Ao final, há um exemplo completo de criação.
   Para consultar cálculos, tabelas e um checklist de preenchimento, utilize o
   <a href="../apendices/guia-criacao-ficha.html">Guia de Criação de Ficha</a>.
 </p>
@@ -45,15 +183,13 @@
     <li><a href="#passo-2-antecedente">Escolha um <strong>Antecedente</strong>.</a></li>
     <li><a href="#passo-3-atributos">Distribua os <strong>Atributos</strong>.</a></li>
     <li><a href="#passo-4-pericias">Distribua as <strong>Proficiências</strong>.</a></li>
-    <li><a href="#passo-5-caminho">Escolha um <strong>Caminho</strong>, registre sua Sequência e determine sua Espiritualidade inicial.</a></li>
-    <li><a href="#passo-6-pontos-de-vida">Calcule os <strong>Pontos de Vida</strong> (PV).</a></li>
+    <li><a href="#passo-5-caminho">Escolha um <strong>Caminho</strong> e registre a Sequência 9, a Espiritualidade, os PV, a Evasão e os Limiares de Dano iniciais concedidos por ele.</a></li>
     <li>
-      <a href="#passo-8-lucidez">Determine a <strong>Lucidez</strong>.</a>
+      <a href="#passo-6-lucidez">Determine a <strong>Lucidez</strong>.</a>
       <ul><li><a href="#ancoras-iniciais">Estabeleça as <strong>Âncoras e Conexões Iniciais</strong>.</a></li></ul>
     </li>
-    <li><a href="#passo-9-equipamento-inicial">Anote o <strong>Equipamento Inicial</strong>.</a></li>
-    <li><a href="#passo-9-esquiva-blindagem-limiares">Calcule <strong>Esquiva, Blindagem e Limiares de Dano</strong>.</a></li>
-    <li><a href="#passo-11-detalhes-finais">Defina os <strong>Detalhes Finais</strong>.</a></li>
+    <li><a href="#passo-7-equipamento-inicial">Anote o <strong>Equipamento Inicial</strong> e escolha seu nível de <strong>Recursos</strong>.</a></li>
+    <li><a href="#passo-8-detalhes-finais">Defina os <strong>Detalhes Finais</strong>.</a></li>
   </ol>
 </div>
 
@@ -82,7 +218,7 @@
 
 <p>
   O conceito não concede bônus aos testes comuns nem altera Atributos ou Proficiências.
-  Ele também estabelece a <strong>Âncora de Identidade</strong>, que concede +1 nos testes
+  Ele também estabelece a <strong>Âncora de Identidade (Conceito)</strong>, que concede +2 nos testes
   de Lucidez enquanto o personagem mantiver coerência com quem definiu ser. O conceito
   orienta as escolhas seguintes e deve combinar com o período, o local e o tom da campanha.
 </p>
@@ -91,13 +227,13 @@
 
 <h2 id="passo-2-antecedente">Passo 2 — Antecedente</h2>
 
-<p>
+  <p>
   O Antecedente representa a origem social, a ocupação e as experiências que
   moldaram o personagem antes de sua entrada no mundo Beyonder. Cada opção concede
-  <strong>dois pontos de Proficiência</strong>: um ponto em uma Proficiência fixa, exclusiva
-  daquele Antecedente, e outro ponto em uma Proficiência diferente, escolhida pelo jogador.
-  O Antecedente também apresenta uma sugestão de item, um gancho narrativo e uma
-  complicação que podem conectar o personagem à campanha.
+  <strong>1 ponto em uma Proficiência fixa</strong>, indicada em sua descrição.
+  Esse ponto é aplicado depois da distribuição inicial e não pode ser trocado por
+  outra Proficiência. O Antecedente também apresenta uma sugestão de item, um gancho
+  narrativo e uma complicação que podem conectar o personagem à campanha.
 </p>
 
 <p>
@@ -120,7 +256,7 @@
   garanta que você seja um agente oficial ou plenamente autorizado.
 </p>
 <ul>
-  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em Teologia e +1 Ponto em outra Proficiência à escolha do jogador.</li>
+  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em <strong>Teologia</strong>.</li>
   <li><strong>Item de Antecedente:</strong> símbolo religioso, carta de apresentação eclesiástica ou vestimentas que expressem sua ligação com a Igreja.</li>
   <li><strong>Gancho narrativo:</strong> você pode conhecer membros, instalações e costumes da Igreja escolhida, ou manter uma relação importante com alguém de sua comunidade religiosa.</li>
   <li><strong>Complicação narrativa:</strong> a instituição pode exigir discrição, obediência ou prestação de contas sobre suas atividades Beyonder.</li>
@@ -134,7 +270,7 @@
   com proteção, orientação ou reconhecimento de uma facção poderosa.
 </p>
 <ul>
-  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em Furtividade e +1 Ponto em outra Proficiência à escolha do jogador.</li>
+  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em <strong>Submundo</strong>.</li>
   <li><strong>Item de Antecedente:</strong> um objeto discreto ligado à obtenção da poção, como um bilhete cifrado, um símbolo desconhecido ou uma lembrança de quem lhe apresentou ao mundo Beyonder.</li>
   <li><strong>Gancho narrativo:</strong> você conhece caminhos informais e pode ter contato com alguém que negocia informações ou mercadorias difíceis de encontrar.</li>
   <li><strong>Complicação narrativa:</strong> uma pessoa ou facção pode querer descobrir como você conseguiu a poção — ou tomar de você aquilo que acredita que lhe pertence.</li>
@@ -149,7 +285,7 @@
   prefere manter em segredo.
 </p>
 <ul>
-  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em Etiqueta e +1 Ponto em outra Proficiência à escolha do jogador.</li>
+  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em <strong>Etiqueta</strong>.</li>
   <li><strong>Item de Antecedente:</strong> roupas finas, um broche familiar, um convite antigo ou outro objeto que represente sua posição social.</li>
   <li><strong>Gancho narrativo:</strong> você possui relações familiares ou conhece pessoas de círculos aristocráticos, podendo ser reconhecido em determinados ambientes da alta sociedade.</li>
   <li><strong>Complicação narrativa:</strong> sua família possui expectativas, rivalidades e uma reputação que pode ser comprometida por seus atos.</li>
@@ -164,7 +300,7 @@
   cotidiano e a encontrar oportunidades nos ambientes que frequenta.
 </p>
 <ul>
-  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em Sobrevivência e +1 Ponto em outra Proficiência à escolha do jogador.</li>
+  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em <strong>Ofícios</strong>.</li>
   <li><strong>Item de Antecedente:</strong> um objeto ligado à sua antiga ocupação ou à comunidade em que viveu, como uma lembrança de família, um distintivo de trabalho ou uma peça artesanal.</li>
   <li><strong>Gancho narrativo:</strong> você conhece pessoas e rotinas da comunidade em que viveu, mantendo vínculos com antigos colegas, vizinhos ou conhecidos.</li>
   <li><strong>Complicação narrativa:</strong> familiares, vizinhos ou colegas podem se tornar vulneráveis aos perigos que acompanham sua vida Beyonder.</li>
@@ -178,7 +314,7 @@
   importância de confiar — ou desconfiar — das pessoas ao seu redor.
 </p>
 <ul>
-  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em Navegação e +1 Ponto em outra Proficiência à escolha do jogador.</li>
+  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em <strong>Navegação</strong>.</li>
   <li><strong>Item de Antecedente:</strong> uma lembrança de viagem, como um mapa antigo anotado, um distintivo de tripulação ou um objeto trazido de um porto distante.</li>
   <li><strong>Gancho narrativo:</strong> você conhece rotas, portos, costumes marítimos e pessoas ligadas à vida no mar.</li>
   <li><strong>Complicação narrativa:</strong> antigos companheiros, credores, autoridades ou rivais podem procurá-lo.</li>
@@ -193,7 +329,7 @@
   intelectuais.
 </p>
 <ul>
-  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em História e +1 Ponto em outra Proficiência à escolha do jogador.</li>
+  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em <strong>História</strong>.</li>
   <li><strong>Item de Antecedente:</strong> um caderno de pesquisa antigo, uma correspondência acadêmica ou um objeto relacionado ao seu campo de estudo.</li>
   <li><strong>Gancho narrativo:</strong> você possui formação e contatos em um campo de estudo escolhido, podendo conhecer pesquisadores, professores ou instituições relevantes.</li>
   <li><strong>Complicação narrativa:</strong> uma pesquisa, descoberta ou publicação pode atrair a atenção de pessoas interessadas em ocultar determinado conhecimento.</li>
@@ -207,7 +343,7 @@
   por meios violentos.
 </p>
 <ul>
-  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em Subterfúgio e +1 Ponto em outra Proficiência à escolha do jogador.</li>
+  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em <strong>Subterfúgio</strong>.</li>
   <li><strong>Item de Antecedente:</strong> um objeto ligado ao seu passado criminal, como uma ficha de jogo, um símbolo de antiga associação ou uma lembrança de um golpe marcante.</li>
   <li><strong>Gancho narrativo:</strong> você conhece indivíduos e locais associados ao submundo criminal.</li>
   <li><strong>Complicação narrativa:</strong> você pode dever favores, ser procurado por autoridades ou ter antigos cúmplices que não desejam deixar seu passado para trás.</li>
@@ -222,7 +358,7 @@
   limites impostos por uma organização — mesmo que já não faça parte dela.
 </p>
 <ul>
-  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em Submundo e +1 Ponto em outra Proficiência à escolha do jogador.</li>
+  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em <strong>Combate</strong>.</li>
   <li><strong>Item de Antecedente:</strong> uma identificação antiga, um distintivo, um caderno de serviço ou uma peça do uniforme de sua instituição.</li>
   <li><strong>Gancho narrativo:</strong> você mantém contatos entre antigos colegas, conhece procedimentos oficiais ou tem acesso a informações que circulam em sua antiga instituição.</li>
   <li><strong>Complicação narrativa:</strong> uma ordem mal resolvida, um superior desconfiado ou uma ocorrência encoberta pode voltar a envolver você — e sua vida Beyonder pode comprometer pessoas que ainda servem à instituição.</li>
@@ -237,21 +373,20 @@
   maneira de enxergar o mundo, mas não significa que você compreenda o que encontrou.
 </p>
 <ul>
-  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em Ocultismo e +1 Ponto em outra Proficiência à escolha do jogador.</li>
+  <li><strong>Pontos de Proficiência:</strong> +1 Ponto em <strong>Misticismo</strong>.</li>
   <li><strong>Item de Antecedente:</strong> um fragmento, anotação, símbolo, lembrança ou objeto comum que permaneceu ligado ao acontecimento.</li>
   <li><strong>Gancho narrativo:</strong> você pode reconhecer sinais associados ao episódio ou conhecer outra pessoa que também teve contato com o fenômeno.</li>
   <li><strong>Complicação narrativa:</strong> o acontecimento talvez não tenha terminado. Alguém pode estar procurando o objeto, tentando silenciar testemunhas ou observando as consequências que ficaram em você.</li>
 </ul>
 
 <div class="box box-rule">
-  <div class="box-title">Como aplicar os dois pontos do Antecedente</div>
+  <div class="box-title">Como aplicar o ponto fixo do Antecedente</div>
   <p>
-    Seu Antecedente concede <strong>+1 Ponto</strong> na Proficiência indicada.
-    Escolha uma segunda Proficiência, diferente da fixa, para receber mais
-    <strong>+1 Ponto</strong>. Essa escolha pode ser de qualquer grupo.
-    Aplique os dois pontos após concluir a distribuição inicial: eles aumentam
-    diretamente os valores das Proficiências e atualizam seus bônus de teste conforme
-    o Capítulo 3.
+    Seu Antecedente concede exatamente <strong>+1 Ponto</strong> na Proficiência
+    fixa indicada em sua descrição. Esse ponto não pode ser escolhido, transferido
+    ou aplicado em outra Proficiência. Aplique-o depois de concluir a distribuição
+    inicial: ele aumenta diretamente o valor da Proficiência e atualiza seu bônus
+    de teste conforme o Capítulo 3.
   </p>
 </div>
 
@@ -363,9 +498,8 @@
   Cada Proficiência varia de <strong>0 a 5 pontos</strong>. Durante a criação, distribua
   <strong>27 pontos</strong> no modelo <strong>13 / 9 / 5</strong>: 13 pontos no grupo
   primário, 9 no secundário e 5 no terciário. Todas começam em 0, e nenhuma pode receber
-  mais de 3 pontos durante a distribuição inicial. Depois, aplique os dois pontos do
-  Antecedente: +1 na Proficiência fixa e +1 em outra Proficiência diferente, escolhida
-  pelo jogador.
+  mais de 3 pontos durante a distribuição inicial. Depois, aplique o <strong>+1 ponto
+  na Proficiência fixa do Antecedente</strong>.
 </p>
 
 <div class="box box-note">
@@ -403,7 +537,7 @@
     <tr><td><strong>Empatia</strong></td><td>Raciocínio ou Autocontrole</td><td>Interpretar emoções, perceber mudanças de comportamento e compreender motivações, sem ler pensamentos ou descobrir automaticamente a verdade.</td></tr>
     <tr><td><strong>Furtividade</strong></td><td>Destreza</td><td>Ocultar a própria presença, mover-se silenciosamente, aproveitar cobertura e evitar ser percebido.</td></tr>
     <tr><td><strong>Intimidação</strong></td><td>Autocontrole ou Força</td><td>Ameaçar, coagir e impor respeito por meio de pressão, postura, autoridade ou demonstração de força.</td></tr>
-    <tr><td><strong>Luta</strong></td><td>Força ou Destreza</td><td>Combate desarmado, golpes, agarramentos, quedas, imobilizações e técnicas corporais de confronto.</td></tr>
+    <tr><td><strong>Percepção</strong></td><td>Raciocínio ou Determinação</td><td>Notar detalhes do ambiente, identificar movimentos ou sinais incomuns, perceber riscos imediatos e manter atenção ao que acontece ao redor.</td></tr>
     <tr><td><strong>Performance</strong></td><td>Carisma ou Autocontrole</td><td>Atuação, música, dança, oratória, entretenimento e apresentações que buscam envolver ou prender a atenção de uma plateia.</td></tr>
     <tr><td><strong>Persuasão</strong></td><td>Carisma ou Manipulação</td><td>Convencer, negociar, argumentar e influenciar decisões por meio da conversa, de apelos ou de argumentos estratégicos.</td></tr>
   </tbody>
@@ -418,11 +552,11 @@
 <table>
   <thead><tr><th>Proficiência</th><th>Abordagem recomendada</th><th>Descrição</th></tr></thead>
   <tbody>
-    <tr><td><strong>Armas Brancas</strong></td><td>Força ou Destreza</td><td>Uso de armas de combate próximo, como facas, espadas, lanças e bastões, além de armas tradicionais de disparo manual, como arcos e bestas.</td></tr>
-    <tr><td><strong>Armas de Fogo</strong></td><td>Destreza</td><td>Uso, manuseio, recarga, mira e disparo de pistolas, rifles e outras armas de fogo.</td></tr>
-    <tr><td><strong>Condução</strong></td><td>Destreza ou Raciocínio</td><td>Conduzir e manobrar meios de transporte, como carruagens, carroças, bicicletas e automóveis; inclui controlar o veículo em condições difíceis.</td></tr>
+    <tr><td><strong>Combate</strong></td><td>Força ou Destreza</td><td>Combate desarmado, técnicas corporais de confronto e manejo de armas de combate próximo. Também abrange armas arremessáveis, inclusive quando lançadas contra alvos à distância.</td></tr>
     <tr><td><strong>Etiqueta</strong></td><td>Inteligência ou Autocontrole</td><td>Conhecer e aplicar protocolos, costumes, hierarquias e códigos de conduta em ambientes sociais e institucionais.</td></tr>
     <tr><td><strong>Investigação</strong></td><td>Raciocínio ou Inteligência</td><td>Buscar e analisar pistas, examinar locais, comparar depoimentos, pesquisar registros e reconstruir acontecimentos.</td></tr>
+    <tr><td><strong>Ofícios</strong></td><td>Manipulação ou Inteligência</td><td>Executar atividades técnicas e artesanais, fabricar, reparar, adaptar e manter objetos, ferramentas, mecanismos e produtos especializados.</td></tr>
+    <tr><td><strong>Pontaria</strong></td><td>Destreza</td><td>Mira e precisão no uso de armas de longo alcance que disparam projéteis, incluindo armas de fogo, arcos, bestas e fundas. Não abrange armas arremessáveis manualmente, que utilizam Combate.</td></tr>
     <tr><td><strong>Prestidigitação</strong></td><td>Destreza</td><td>Realizar movimentos manuais discretos e precisos, manipular ou ocultar pequenos objetos, executar truques de mãos e praticar carteirismo ou furtos discretos; não se limita à magia de palco.</td></tr>
     <tr><td><strong>Sobrevivência</strong></td><td>Raciocínio ou Vigor</td><td>Orientar-se e permanecer vivo em ambientes hostis, obter alimento e água, rastrear, preparar abrigo e reconhecer riscos ambientais.</td></tr>
     <tr><td><strong>Subterfúgio</strong></td><td>Manipulação</td><td>Mentir, dissimular intenções, blefar, sustentar álibis e manter identidades ou histórias falsas sob questionamento.</td></tr>
@@ -442,9 +576,9 @@
     <tr><td><strong>Ciências</strong></td><td>Inteligência ou Raciocínio</td><td>Química, física, biologia, matemática, engenharia e conhecimentos científicos aplicados ao mundo industrial do cenário.</td></tr>
     <tr><td><strong>História</strong></td><td>Inteligência</td><td>Épocas, povos, reinos, dinastias, guerras, personagens, tradições e transformações políticas e sociais.</td></tr>
     <tr><td><strong>Medicina</strong></td><td>Inteligência ou Raciocínio</td><td>Anatomia, doenças, ferimentos, diagnósticos, tratamentos, envenenamentos e procedimentos médicos.</td></tr>
+    <tr><td><strong>Misticismo</strong></td><td>Inteligência</td><td>Tradições esotéricas, símbolos, fórmulas ritualísticas, entidades, artefatos selados e fenômenos sobrenaturais conhecidos pelo personagem.</td></tr>
     <tr><td><strong>Natureza</strong></td><td>Inteligência ou Raciocínio</td><td>Fauna, flora, ecossistemas, clima, habitats, recursos e perigos naturais, com foco na identificação e compreensão do ambiente.</td></tr>
     <tr><td><strong>Navegação</strong></td><td>Inteligência ou Raciocínio</td><td>Orientação terrestre e marítima, leitura de mapas e cartas náuticas, uso de bússolas e identificação de rotas por astros e referências geográficas.</td></tr>
-    <tr><td><strong>Ocultismo</strong></td><td>Inteligência</td><td>Tradições esotéricas, símbolos, fórmulas ritualísticas, entidades, artefatos selados e fenômenos sobrenaturais conhecidos pelo personagem.</td></tr>
     <tr><td><strong>Submundo</strong></td><td>Raciocínio ou Manipulação</td><td>Redes criminosas e clandestinas, gangues, contrabandistas, informantes, mercados ilegais, códigos de rua e relações entre facções marginais.</td></tr>
     <tr><td><strong>Teologia</strong></td><td>Inteligência</td><td>Religiões e instituições religiosas: doutrinas, textos sagrados, símbolos, ritos, hierarquias clericais, ordens, jurisdições e influência social e política das Igrejas.</td></tr>
   </tbody>
@@ -461,18 +595,14 @@
 <p>
   Cada personagem recebe <strong>uma especialização inicial durante a criação</strong>.
   O jogador deve discuti-la com o Mestre para definir um campo coerente com sua história,
-  ocupação e experiências. Essa primeira especialização também estabelece a
-  <strong>Âncora de Reconhecimento</strong>, que concede +1 nos testes de Lucidez enquanto
-  o personagem mantiver coerência com essa competência e com a experiência que ela representa.
-Especializações adicionais podem ser concedidas pelo Mestre após grandes feitos ou momentos
-  memoráveis da campanha, mas não se tornam Âncoras automaticamente.
+  ocupação e experiências. Cada especialização estabelece uma <strong>Âncora de Reconhecimento própria</strong>, que concede +1 nos testes de Lucidez enquanto o personagem mantiver coerência com a competência e com a experiência que ela representa. A especialização inicial cria a primeira dessas Âncoras; cada especialização adicional concedida pelo Mestre após grandes feitos ou momentos memoráveis da campanha também cria uma nova Âncora, sujeita à mesma condição de coerência.
 </p>
 <div class="box box-note">
   <div class="box-title">A especialização deve ser específica</div>
   <p>
     A especialização precisa identificar uma área delimitada de conhecimento,
     técnica ou prática. Termos amplos como <strong>Medicina</strong>,
-    <strong>Investigação</strong>, <strong>Conhecimento Oculto</strong> ou
+    <strong>Investigação</strong>, <strong>Misticismo</strong> ou
     <strong>Combate</strong> não são específicos o bastante. Prefira campos como
     <strong>Cirurgia de Campo</strong>, <strong>Toxicologia</strong>,
     <strong>Documentoscopia</strong>, <strong>Cartografia Costeira</strong>,
@@ -483,9 +613,7 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
     Uma especialização concede <strong>+2 ao resultado do teste</strong> quando
     seu conhecimento ou técnica contribuir de maneira direta para a ação. Esse bônus
     não se aplica a <strong>testes de ataque</strong> nem a <strong>testes de Lucidez</strong>.
-    Nos testes de Lucidez, a primeira Especialização pode contribuir exclusivamente
-    por meio da <strong>Âncora de Reconhecimento (+1)</strong>, enquanto estiver ativa;
-    esse é um bônus de Âncora, não o bônus de +2 da Especialização. A pertinência da
+    Nos testes de Lucidez, cada Especialização contribui exclusivamente por meio de sua respectiva <strong>Âncora de Reconhecimento (+1)</strong>, enquanto ela estiver ativa; esse é um bônus de Âncora, não o bônus de +2 da Especialização. A pertinência da
     especialização deve ser demonstrada pelo jogador e avaliada pelo Mestre: uma
     associação vaga não basta, e o bônus não muda a natureza fundamental da ação.
   </p>
@@ -521,7 +649,7 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
   <div class="box-title">Regras de Distribuição de Proficiências</div>
   <ul>
     <li>Nenhuma Proficiência pode exceder <strong>3</strong> durante a distribuição inicial.</li>
-    <li>Os dois pontos concedidos pelo Antecedente são aplicados depois da distribuição inicial. Cada Proficiência pode chegar a 4 por meio desses pontos, mas nenhum deles pode elevá-la acima de 4.</li>
+    <li>O +1 ponto concedido pelo Antecedente é aplicado depois da distribuição inicial. A Proficiência fixa pode chegar a 4 por meio desse bônus, mas não pode ultrapassar 4 durante a criação.</li>
     <li>O Mestre escolhe o Atributo de acordo com a abordagem descrita pelo jogador. Quando a tabela apresenta duas opções, utiliza-se aquela que melhor representa a forma como a ação é realizada.</li>
   </ul>
 </div>
@@ -532,7 +660,7 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
     Edmund escolhe <strong>Conhecimentos</strong> como grupo primário,
     <strong>Talentos</strong> como secundário e <strong>Perícias</strong> como
     terciário, distribuindo 13, 9 e 5 pontos. Como Trabalhador Urbano, recebe
-    +1 em Sobrevivência e escolhe Investigação para receber o segundo +1.
+    +1 ponto fixo em Ofícios, conforme seu Antecedente.
   </p>
   <p>
     Sua especialização inicial é <strong>Documentoscopia</strong>. Ela pode
@@ -547,7 +675,6 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
 <div class="separator"></div>
 
 <h2 id="passo-5-caminho">Passo 5 — Caminho</h2>
-
 <p>
   O Caminho define a natureza da poção consumida pelo personagem, suas capacidades
   sobrenaturais e a direção de sua progressão. Existem <strong>22 Caminhos
@@ -556,150 +683,73 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
   <strong>Sequência 5</strong>; as Sequências superiores não fazem parte do escopo
   deste volume.
 </p>
-
 <p>
   Na criação, o personagem começa na <strong>Sequência 9</strong>. O nome dessa
   Sequência identifica a poção consumida e fornece a referência inicial para o
-  Método de Atuação. A escolha do Caminho deve ser aprovada pelo Mestre, sobretudo
-  quando a campanha possuir restrições de cenário ou de facções.
+  Método de Atuação. O Caminho também define a <strong>Espiritualidade Inicial</strong>,
+  os <strong>PV Iniciais</strong>, a <strong>Evasão Inicial</strong> e os
+  <strong>Limiares de Dano Iniciais</strong> do personagem. A escolha do Caminho deve
+  ser aprovada pelo Mestre, sobretudo quando a campanha possuir restrições de cenário
+  ou de facções.
 </p>
-
 <p>
-  A tabela apresenta os nomes de Sequência 9 e uma referência breve à fantasia
-  narrativa de cada Caminho. Essas descrições ajudam na escolha do personagem,
-  mas não resumem todos os seus aspectos nem substituem as regras de poderes,
-  atuação e progressão apresentadas nos capítulos específicos.
+  Os cartões apresentam os nomes de Sequência 9, a Espiritualidade Inicial, os PV
+  Iniciais, a Evasão Inicial, os Limiares de Dano Iniciais e uma referência breve à
+  fantasia narrativa de cada Caminho. Os limiares informados correspondem à Sequência 9;
+  para outras Sequências, utilize os valores específicos definidos para aquela etapa.
 </p>
-
-<table>
-  <thead><tr><th>#</th><th>Caminho</th><th>Sequência 9</th><th>Espiritualidade inicial</th><th>Principais autoridades / domínios</th></tr></thead>
-  <tbody>
-    <tr><td>1</td><td>O Louco (The Fool)</td><td>Vidente (Seer)</td><td>11</td><td>Enganação, Mudança, História, Destino, Milagres, Marionetes</td></tr>
-    <tr><td>2</td><td>A Porta (The Door)</td><td>Aprendiz (Apprentice)</td><td>10</td><td>Espaço, Selamento, Viagens, Portais, Mundo Espiritual</td></tr>
-    <tr><td>3</td><td>O Erro (Error)</td><td>Saqueador (Marauder)</td><td>9</td><td>Roubo, Engano, Tempo, Destino, Erros, Parasitismo</td></tr>
-    <tr><td>4</td><td>O Visionário (Visionary)</td><td>Espectador (Spectator)</td><td>9</td><td>Mente, Consciência, Sonhos, Psicologia, Imaginação</td></tr>
-    <tr><td>5</td><td>O Tirano (Tyrant)</td><td>Marinheiro (Sailor)</td><td>7</td><td>Oceanos, Tempestades, Raios, Vento, Autoridade e Fúria</td></tr>
-    <tr><td>6</td><td>O Sol (Sun)</td><td>Bardo (Bard)</td><td>8</td><td>Luz, Purificação, Vida, Santidade, Fogo Solar</td></tr>
-    <tr><td>7</td><td>A Torre Branca (White Tower)</td><td>Leitor (Reader)</td><td>10</td><td>Conhecimento, Sabedoria, Análise, Dedução, Compreensão</td></tr>
-    <tr><td>8</td><td>O Enforcado (Hanged Man)</td><td>Suplicante dos Segredos (Secrets Suppliant)</td><td>11</td><td>Sacrifício, Degeneração, Carne, Corrupção, Segredos</td></tr>
-    <tr><td>9</td><td>A Escuridão (Darkness)</td><td>Insone (Sleepless)</td><td>11</td><td>Noite, Sono, Ocultação, Medo, Segredos</td></tr>
-    <tr><td>10</td><td>A Morte (Death)</td><td>Coletor de Cadáveres (Corpse Collector)</td><td>10</td><td>Morte, Mortos-Vivos, Mundo Espiritual, Submundo</td></tr>
-    <tr><td>11</td><td>O Gigante do Crepúsculo (Twilight Giant)</td><td>Guerreiro (Warrior)</td><td>6</td><td>Crepúsculo, Força, Guerra, Proteção, Declínio</td></tr>
-  
-
-    <tr><td>12</td><td>O Sacerdote Vermelho (Red Priest)</td><td>Caçador (Hunter)</td><td>6</td><td>Guerra, Conflito, Fogo, Provocação, Exércitos</td></tr>
-    <tr><td>13</td><td>A Demônia (Demoness)</td><td>Assassina (Assassin)</td><td>8</td><td>Calamidade, Desastre, Doenças, Maldições, Sedução</td></tr>
-    <tr><td>14</td><td>A Roda da Fortuna (Wheel of Fortune)</td><td>Monstro (Monster)</td><td>11</td><td>Destino, Sorte, Probabilidade, Ciclos e Reencarnação</td></tr>
-    <tr><td>15</td><td>A Lua (Moon)</td><td>Boticário (Apothecary)</td><td>9</td><td>Lua, Sangue, Vampiros, Cura, Criaturas Noturnas</td></tr>
-    <tr><td>16</td><td>A Mãe (Mother)</td><td>Plantador (Planter)</td><td>8</td><td>Vida, Natureza, Fertilidade, Crescimento, Biologia</td></tr>
-    <tr><td>17</td><td>O Imperador Negro (Black Emperor)</td><td>Advogado (Lawyer)</td><td>7</td><td>Distorção, Ordem, Regras, Caos, Exploração de Brechas</td></tr>
-    <tr><td>18</td><td>O Justiciar (Justiciar)</td><td>Árbitro (Arbiter)</td><td>7</td><td>Leis, Ordem, Proibição, Julgamento, Punição</td></tr>
-    <tr><td>19</td><td>O Abismo (Abyss)</td><td>Criminoso (Criminal)</td><td>6</td><td>Desejo, Corrupção, Pecado, Demônios, Profanação</td></tr>
-    <tr><td>20</td><td>O Acorrentado (Chained)</td><td>Prisioneiro (Prisoner)</td><td>10</td><td>Maldições, Aprisionamento, Espírito, Transformação</td></tr>
-    <tr><td>21</td><td>O Eremita (Hermit)</td><td>Investigador de Mistérios (Mystery Pryer)</td><td>13</td><td>Conhecimento Oculto, Magia, Mistérios, Segredos</td></tr>
-    <tr><td>22</td><td>O Paragon (Paragon)</td><td>Erudito (Savant)</td><td>9</td><td>Tecnologia, Máquinas, Alquimia, Criação e Civilização</td></tr>
-  
-  </tbody>
-</table>
-
+<div aria-label="Lista dos 22 Caminhos e seus valores iniciais" class="pathway-cards"><p class="pathway-cards-caption">Valores iniciais dos 22 Caminhos na Sequência 9. Cada cartão apresenta Espiritualidade, PV, Evasão, Limiares de Dano e principais domínios.</p><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">01</span><div class="pathway-titlebox"><h3 class="pathway-name">O Louco (The Fool)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Vidente (Seer)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">11</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">5</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">5/12</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">14</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Enganação, Mudança, História, Destino, Milagres, Marionetes</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">02</span><div class="pathway-titlebox"><h3 class="pathway-name">A Porta (The Door)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Aprendiz (Apprentice)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">10</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">5</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">5/11</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">15</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Espaço, Selamento, Viagens, Portais, Mundo Espiritual</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">03</span><div class="pathway-titlebox"><h3 class="pathway-name">O Erro (Error)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Saqueador (Marauder)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">9</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">6/12</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">15</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Roubo, Engano, Tempo, Destino, Erros, Parasitismo</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">04</span><div class="pathway-titlebox"><h3 class="pathway-name">O Visionário (Visionary)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Espectador (Spectator)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">9</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">5</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">5/11</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">14</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Mente, Consciência, Sonhos, Psicologia, Imaginação</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">05</span><div class="pathway-titlebox"><h3 class="pathway-name">O Tirano (Tyrant)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Marinheiro (Sailor)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">7</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">7</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">8/16</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">16</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Oceanos, Tempestades, Raios, Vento, Autoridade e Fúria</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">06</span><div class="pathway-titlebox"><h3 class="pathway-name">O Sol (Sun)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Bardo (Bard)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">8</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">6/13</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">13</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Luz, Purificação, Vida, Santidade, Fogo Solar</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">07</span><div class="pathway-titlebox"><h3 class="pathway-name">A Torre Branca (White Tower)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Leitor (Reader)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">10</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">5</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">5/12</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">13</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Conhecimento, Sabedoria, Análise, Dedução, Compreensão</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">08</span><div class="pathway-titlebox"><h3 class="pathway-name">O Enforcado (Hanged Man)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Suplicante dos Segredos (Secrets Suppliant)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">11</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">6/14</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">13</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Sacrifício, Degeneração, Carne, Corrupção, Segredos</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">09</span><div class="pathway-titlebox"><h3 class="pathway-name">A Escuridão (Darkness)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Insone (Sleepless)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">11</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">5</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">5/13</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">15</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Noite, Sono, Ocultação, Medo, Segredos</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">10</span><div class="pathway-titlebox"><h3 class="pathway-name">A Morte (Death)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Coletor de Cadáveres (Corpse Collector)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">10</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">7</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">7/15</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">14</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Morte, Mortos-Vivos, Mundo Espiritual, Submundo</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">11</span><div class="pathway-titlebox"><h3 class="pathway-name">O Gigante do Crepúsculo (Twilight Giant)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Guerreiro (Warrior)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">7</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">9/18</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">16</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Crepúsculo, Força, Guerra, Proteção, Declínio</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">12</span><div class="pathway-titlebox"><h3 class="pathway-name">O Sacerdote Vermelho (Red Priest)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Caçador (Hunter)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">7</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">7/15</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">15</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Guerra, Conflito, Fogo, Provocação, Exércitos</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">13</span><div class="pathway-titlebox"><h3 class="pathway-name">A Demônia (Demoness)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Assassina (Assassin)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">8</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">5</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">5/11</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">16</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Calamidade, Desastre, Doenças, Maldições, Sedução</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">14</span><div class="pathway-titlebox"><h3 class="pathway-name">A Roda da Fortuna (Wheel of Fortune)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Monstro (Monster)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">11</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">6/14</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">15</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Destino, Sorte, Probabilidade, Ciclos e Reencarnação</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">15</span><div class="pathway-titlebox"><h3 class="pathway-name">A Lua (Moon)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Boticário (Apothecary)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">9</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">6/13</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">14</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Lua, Sangue, Vampiros, Cura, Criaturas Noturnas</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">16</span><div class="pathway-titlebox"><h3 class="pathway-name">A Mãe (Mother)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Plantador (Planter)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">8</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">6/14</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">13</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Vida, Natureza, Fertilidade, Crescimento, Biologia</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">17</span><div class="pathway-titlebox"><h3 class="pathway-name">O Imperador Negro (Black Emperor)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Advogado (Lawyer)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">7</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">5</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">5/12</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">13</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Distorção, Ordem, Regras, Caos, Exploração de Brechas</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">18</span><div class="pathway-titlebox"><h3 class="pathway-name">O Justiciar (Justiciar)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Árbitro (Arbiter)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">7</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">7/14</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">14</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Leis, Ordem, Proibição, Julgamento, Punição</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">19</span><div class="pathway-titlebox"><h3 class="pathway-name">O Abismo (Abyss)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Criminoso (Criminal)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">6</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">7/14</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">14</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Desejo, Corrupção, Pecado, Demônios, Profanação</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">20</span><div class="pathway-titlebox"><h3 class="pathway-name">O Acorrentado (Chained)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Prisioneiro (Prisoner)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">10</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">7</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">8/17</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">14</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Maldições, Aprisionamento, Espírito, Transformação</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">21</span><div class="pathway-titlebox"><h3 class="pathway-name">O Eremita (Hermit)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Investigador de Mistérios (Mystery Pryer)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">13</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">5</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">5/13</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">14</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Conhecimento Oculto, Magia, Mistérios, Segredos</p></article><article class="pathway-card"><div class="pathway-card-head"><span class="pathway-number">22</span><div class="pathway-titlebox"><h3 class="pathway-name">O Paragon (Paragon)</h3><p class="pathway-sequence"><strong>Sequência 9: </strong>Erudito (Savant)</p></div></div><div class="pathway-stats"><div class="pathway-stat pathway-stat-spirituality"><span class="pathway-stat-label">Espiritualidade inicial</span><strong class="pathway-stat-value">9</strong></div><div class="pathway-stat pathway-stat-pv"><span class="pathway-stat-label">PV Inicial</span><strong class="pathway-stat-value">5</strong></div><div class="pathway-stat pathway-stat-thresholds"><span class="pathway-stat-label">Limiares de Dano Iniciais</span><strong class="pathway-stat-value">5/12</strong></div><div class="pathway-stat pathway-stat-evasion"><span class="pathway-stat-label">Evasão Inicial</span><strong class="pathway-stat-value">13</strong></div></div><p class="pathway-domains"><strong>Principais autoridades / domínios</strong><br/>Tecnologia, Máquinas, Alquimia, Criação e Civilização</p></article></div>
 <p>
-  Ao escolher seu Caminho, registre na ficha o nome do Caminho e o nome da
-  Sequência 9. Como o personagem acabou de consumir essa poção, começa com
-  <strong>0/100 Pontos de Digestão</strong> na Sequência 9. O Método de Atuação não consiste apenas em repetir uma profissão
-  ou imitar um estereótipo: ele exige compreender e expressar o princípio que
-  caracteriza a poção. Consulte o Capítulo 6, dedicado ao avanço e ao Método de Atuação, para
-  conhecer as regras de digestão e progressão.
+  Ao escolher seu Caminho, identifique e registre na ficha os quatro valores iniciais que
+  ele concede ao personagem: <strong>PV Inicial</strong>, <strong>Espiritualidade Inicial</strong>,
+  <strong>Evasão Inicial</strong> e <strong>Limiares de Dano Iniciais</strong>. Esses valores definem,
+  respectivamente, quanto dano o personagem pode suportar antes de ser incapacitado, quantos
+  pontos de Espiritualidade possui para utilizar seus poderes, o valor que os ataques precisam
+  igualar ou superar para acertá-lo e a partir de quais resultados os ferimentos passam de Dano
+  Menor para Maior e de Dano Maior para Severo. Copie os valores diretamente do cartão do
+  Caminho escolhido, sem aplicar cálculos adicionais. Na criação, a Espiritualidade
+  atual e a máxima começam iguais ao valor indicado no cartão.
 </p>
-
+<p>
+  Além desses valores, a escolha do Caminho também concede ao personagem as
+  <strong>quatro cartas de Poderes Beyonder da Sequência 9 correspondente</strong>.
+  Cada carta representa um dos poderes disponíveis nessa Sequência. As quatro cartas
+  de cada Caminho estão descritas no <strong>Capítulo 5 — Sequências &amp; Poderes</strong>;
+  consulte esse capítulo para conhecer seus efeitos, custos e condições de uso.
+</p>
+<p>
+  Registre também a Sequência 9 correspondente. Como o personagem acabou de consumir
+  essa poção, começa com <strong>0/100 Pontos de Digestão</strong> na Sequência 9. O Método
+  de Atuação não consiste apenas em repetir uma profissão ou imitar um estereótipo: ele
+  exige compreender e expressar o princípio que caracteriza a poção. Consulte o Capítulo 6,
+  dedicado ao avanço e ao Método de Atuação, para conhecer as regras de digestão e
+  progressão.
+</p>
 <div class="box box-note">
-  <div class="box-title">Seu Caminho não é sua personalidade</div>
-  <p>
+<div class="box-title">Seu Caminho não é sua personalidade</div>
+<p>
     O Caminho não determina automaticamente a personalidade, a moralidade ou os
     objetivos do personagem. O nome de uma Sequência também não é uma ordem para
     agir literalmente como sua designação sugere: um Caçador, um Criminoso ou um
     Assassino não precisa reduzir toda a interpretação a esse rótulo.
   </p>
-  <p>
+<p>
     O Método de Atuação exige compreender o princípio por trás da poção e expressá-lo
     de maneira coerente, não repetir uma profissão ou um estereótipo. Dois personagens
     do mesmo Caminho podem ter temperamentos, motivações e métodos muito diferentes.
   </p>
 </div>
-
-<div class="box box-rule" id="espiritualidade-inicial">
-  <div class="box-title">Espiritualidade Inicial</div>
-  <p>
-    A Espiritualidade Inicial é a quantidade de pontos com que o personagem começa
-    na <strong>Sequência 9</strong>. Esse valor é definido exclusivamente pelo Caminho
-    escolhido, conforme indicado na tabela do Passo 5; na criação, a Espiritualidade
-    atual e a máxima começam iguais.
-  </p>
-</div>
-
 <div class="box box-warning">
-  <div class="box-title">Atenção: compatibilidade com o grupo</div>
-  <p>
+<div class="box-title">Atenção: compatibilidade com o grupo</div>
+<p>
     Os personagens não precisam pertencer a Caminhos semelhantes, mas suas
     motivações e objetivos devem permitir que trabalhem juntos. Diferenças de
     crença, origem ou interesses podem gerar conflitos dramáticos, desde que
     todos os jogadores concordem em explorá-los e que isso não impeça a campanha.
   </p>
 </div>
-
 <div class="separator"></div>
-
-<h2 id="passo-6-pontos-de-vida">Passo 6 — Pontos de Vida (PV)</h2>
-
-<p>
-  Os Pontos de Vida representam a capacidade do personagem de suportar ferimentos
-  físicos antes de ficar incapacitado. Eles não representam apenas resistência
-  corporal: também funcionam como uma medida abstrata da capacidade de continuar
-  agindo apesar de ferimentos e exaustão.
-</p>
-
-<div class="box box-rule">
-  <div class="box-title">Fórmula de PV</div>
-  <p style="text-align:center; font-size:1.2em;"><strong>PV = 3 + VIG + (10 − Sequência)</strong></p>
-  <p class="box-note">
-    Nesta fórmula, <strong>VIG</strong> representa o bônus do Atributo, calculado por <strong>Pontos.(VIG) − 2</strong>. O acréscimo de progressão corresponde a 10 menos o número da Sequência. Neste livro, a tabela contempla apenas as Sequências 9 a 5.
-  </p>
-  <table>
-    <thead><tr><th>Sequência</th><th>Bônus de PV</th></tr></thead>
-    <tbody>
-      <tr><td>9</td><td>+1</td></tr>
-      <tr><td>8</td><td>+2</td></tr>
-      <tr><td>7</td><td>+3</td></tr>
-      <tr><td>6</td><td>+4</td></tr>
-      <tr><td>5</td><td>+5</td></tr>
-    </tbody>
-  </table>
-  <p class="box-note">
-    Este livro apresenta a progressão dos personagens da Sequência 9 até a
-    <strong>Sequência 5</strong>, que é o estágio mais alto abordado neste volume.
-    Por isso, a tabela e os exemplos de progressão terminam na Sequência 5.
-  </p>
-  <p>
-    Exemplo: um personagem com <strong>Pontos.(VIG) = 2</strong> possui <strong>bônus de VIG = +0</strong>. Na <strong>Sequência 9</strong>, começa com <strong>3 + 0 + (10 − 9) = 4 PV</strong>. Ao alcançar a <strong>Sequência 5</strong>, mantendo o mesmo Vigor, terá <strong>3 + 0 + (10 − 5) = 8 PV</strong>.
-  </p>
-  <div class="box box-note">
-    <div class="box-title">Registro dos Pontos de Vida na ficha</div>
-    <p>
-      Depois de calcular seus PV, conte os quadrados destinados aos Pontos de Vida
-      na ficha. Registre o total seguido de uma barra (/), no formato usado na ficha
-      de referência de Daggerheart. Por exemplo, se o personagem tiver 7 quadrados,
-      escreva <strong>7/</strong> imediatamente após o espaço ou número indicado para
-      os PV. Os quadrados representam a capacidade total; marque-os conforme as
-      regras de dano do sistema.
-    </p>
-  </div>
-
-</div>
-
-<div class="separator"></div>
-
-<div class="separator"></div>
-
-<h2 id="passo-8-lucidez">Passo 7 — Lucidez</h2>
+<h2 id="passo-6-lucidez">Passo 6 — Lucidez</h2>
 
 <p>
   A Lucidez representa a estabilidade mental e a capacidade do personagem de
@@ -725,9 +775,10 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
 
 <h3 id="ancoras-iniciais">Âncoras e Conexões Iniciais</h3>
 <p>
-  Todo personagem começa com <strong>três Âncoras mecânicas</strong>, cada uma concedendo
-  <strong>+1 nos testes de Lucidez</strong>: uma Âncora de Relacionamento, uma de Identidade
-  e uma de Reconhecimento. Durante a criação, o jogador também estabelece
+  Todo personagem começa com <strong>três Âncoras mecânicas</strong>: a Âncora de Relacionamento
+  concede +1, a Âncora de Identidade (estabelecida pelo Conceito) concede +2 e a Âncora de
+  Reconhecimento concede +1 nos testes de Lucidez. O bônus inicial total é de <strong>+4</strong>.
+  Durante a criação, o jogador também estabelece
   <strong>três NPCs de relacionamento</strong>: um será marcado como Âncora e os outros dois
   serão registrados como Conexões, que poderão se desenvolver durante a campanha.
 </p>
@@ -743,14 +794,14 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
         <td>Crie três NPCs específicos que tenham importância na vida do personagem. Escolha um deles para ser sua Âncora de Relacionamento (+1 nos testes de Lucidez); os outros dois serão Conexões e não concedem esse bônus inicialmente.</td>
       </tr>
       <tr>
-        <td><strong>Identidade</strong></td>
+        <td><strong>Identidade (Conceito)</strong></td>
         <td>1 Âncora</td>
-        <td>O Conceito do personagem representa a noção que ele tem de si mesmo e estabelece sua Âncora de Identidade (+1).</td>
+        <td>O Conceito do personagem representa a noção que ele tem de si mesmo e estabelece sua Âncora de Identidade (+2 nos testes de Lucidez).</td>
       </tr>
       <tr>
         <td><strong>Reconhecimento</strong></td>
-        <td>1 Âncora</td>
-        <td>A primeira Especialização do personagem representa uma competência pela qual ele se reconhece e é reconhecido, estabelecendo sua Âncora de Reconhecimento (+1).</td>
+        <td>1 por Especialização</td>
+        <td>Cada Especialização representa uma competência pela qual o personagem se reconhece e é reconhecido, estabelecendo uma Âncora de Reconhecimento própria (+1).</td>
       </tr>
     </tbody>
   </table>
@@ -788,7 +839,7 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
 
 <div class="separator"></div>
 
-<h2 id="passo-9-equipamento-inicial">Passo 8 — Equipamento Inicial</h2>
+<h2 id="passo-7-equipamento-inicial">Passo 7 — Equipamento Inicial e Recursos</h2>
 
 <p>
   Todo personagem começa com um conjunto básico de pertences. O Antecedente
@@ -805,123 +856,77 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
 </ul>
 
 <p>
-  Armas, ferramentas especializadas, artefatos selados e ingredientes Beyonder
-  dependem da história do personagem e da aprovação do Mestre. Consulte o capítulo
-  de Equipamentos e Artefatos para conhecer as regras, os preços e as descrições
-  desses itens.
+  Além dos pertences básicos, o jogador pode escolher como equipamento inicial
+  <strong>qualquer item descrito no Capítulo 8 — Equipamentos, Itens Beyonder,
+  Artefatos Selados e Economia</strong>. Isso inclui armas, ferramentas especializadas,
+  equipamentos de aventura, Itens Beyonder e Artefatos Selados. Nenhuma dessas
+  categorias é automaticamente proibida como equipamento inicial; a escolha precisa,
+  porém, ser coerente com a história, a ocupação, os contatos, o nível de Recursos e
+  as circunstâncias em que a campanha começa. Para itens raros, controlados ou de
+  origem sobrenatural, estabeleça como o personagem obteve acesso, procedência e
+  disponibilidade. Consulte o Capítulo 8 para conhecer as descrições, propriedades,
+  preços e regras de cada item.
 </p>
+<div class="box box-note">
+  <div class="box-title">O equipamento deve combinar com a situação</div>
+  <p>
+    Poder adquirir um item como equipamento inicial não significa que o personagem
+    precise carregá-lo em qualquer circunstância. Considere onde ele vive, o que faz,
+    para onde está indo e o que espera encontrar. Um personagem que vive e trabalha
+    na cidade pode não ter motivo para andar diariamente com um escudo — a menos que
+    seja policial, segurança ou tenha outra razão plausível. Já em uma expedição a
+    ruínas, um escudo, uma corda, ferramentas e outros equipamentos de aventura podem
+    ser escolhas perfeitamente adequadas. O contexto deve explicar tanto a posse
+    quanto o porte do equipamento.
+  </p>
+</div>
 
 <div class="box box-note">
-  <div class="box-title">Condição Material Inicial</div>
+  <div class="box-title">Recursos</div>
   <p>
-    Em conjunto com o Mestre, escolha a condição material que melhor representa
-    a vida do personagem antes de entrar no mundo Beyonder. O Antecedente pode
-    ajudar a orientar a escolha, mas não a determina. Use uma das categorias abaixo:
+    Escolha, em conjunto com o Mestre, o nível de <strong>Recursos</strong> que melhor
+    representa a capacidade econômica do personagem: sua renda, patrimônio, bens,
+    propriedades e acesso a capital. Considere sua ocupação, origem familiar, despesas,
+    dependentes, dívidas, moradia e posição social. O Antecedente pode orientar a escolha,
+    mas não determina automaticamente o nível. Recursos é a única classificação econômica
+    usada na criação; não há uma segunda estatística econômica separada. A origem social e a
+    trajetória financeira continuam sendo descritas pelo Antecedente e pela narrativa.
   </p>
-  <ul>
-    <li><strong>Modesto:</strong> renda apertada, moradia simples e poucos bens além do necessário.</li>
-    <li><strong>Estável:</strong> trabalho ou fonte de renda regular, moradia adequada e condições de manter as despesas cotidianas.</li>
-    <li><strong>Confortável:</strong> bons recursos, moradia de qualidade e acesso a serviços e ambientes que exigem alguma disponibilidade financeira.</li>
-    <li><strong>Privilegiado:</strong> patrimônio, renda ou posição familiar que proporcionam conforto elevado e acesso facilitado a círculos influentes.</li>
-  </ul>
-  <p>
-    Essa classificação é narrativa: ajuda a definir moradia, roupas, hábitos, recursos
-    cotidianos e ambientes aos quais o personagem está acostumado. Ela não concede
-    dinheiro calculado, bônus, armas, artefatos, ingredientes Beyonder ou equipamentos
-    especiais automaticamente. A condição pode mudar durante a campanha.
-  </p>
-</div>
-
-<div class="box box-warning">
-  <div class="box-title">Armas e itens restritos</div>
-  <p>
-    O fato de um personagem possuir um Antecedente militar, criminoso ou marítimo
-    não significa que ele possa começar com qualquer arma. O Mestre deve considerar
-    a legislação local, a posição social do personagem, a disponibilidade do item
-    e o equilíbrio da campanha.
-  </p>
-</div>
-
-
-<div class="separator"></div>
-
-<h2 id="passo-9-esquiva-blindagem-limiares">Passo 9 — Esquiva, Blindagem e Limiares de Dano</h2>
-<p>
-  Neste passo, calcule e registre a Esquiva e os Limiares de Dano. A criação não concede
-  Vestimenta nem pontos de Blindagem; registre 0/ nesse campo, salvo se o Mestre determinar
-  outra condição inicial.
-</p>
-
-<h3>Esquiva</h3>
-<p>
-  A Esquiva indica o valor que um adversário precisa alcançar em um teste de ataque
-  para atingir o personagem. O cálculo da Esquiva Base é apresentado a seguir.
-</p>
-<div class="box box-rule">
-  <div class="box-title">Cálculo da Esquiva Base</div>
-  <p style="text-align:center; font-size:1.15em;"><strong>Esquiva Base = 10 + DES + RAC</strong></p>
-  <p>
-    Nas fórmulas, <strong>DES</strong> e <strong>RAC</strong> representam os bônus derivados dos pontos registrados. Eles são calculados por <strong>Pontos.(DES) − 2</strong> e
-    <strong>Pontos.(RAC) − 2</strong>. Some os dois bônus ao valor-base de 10 para determinar a Esquiva Base do personagem.
-  </p>
-</div>
-
-<h3>Blindagem</h3>
-<p>
-  Não existe valor inicial de Blindagem na criação. Registre <strong>0/</strong>
-  na ficha, a menos que alguma regra específica da campanha conceda esse recurso.
-  A quantidade de Blindagem e suas condições de uso são determinadas pela fonte
-  que a concede. As regras para gastar Blindagem durante conflitos estão no
-  <strong>Capítulo 3 — Atributos, Proficiências e Sistema de Testes</strong>.
-</p>
-
-<h3>Limiares de Dano</h3>
-<p>
-  Os Limiares de Dano dependem da Sequência e devem ser registrados na ficha.
-  Utilize os valores naturais abaixo quando nenhuma Vestimenta ou efeito alterar
-  esses limites.
-</p>
-<div class="box box-rule">
-  <div class="box-title">Limiares naturais por Sequência</div>
   <table>
-    <thead><tr><th>Sequência</th><th>Menor → Maior</th><th>Maior → Severo</th></tr></thead>
+    <thead><tr><th>Nível</th><th>Classificação</th><th>Renda mensal de referência</th><th>Resumo</th></tr></thead>
     <tbody>
-      <tr><td>9</td><td>3</td><td>6</td></tr>
-      <tr><td>8</td><td>4</td><td>8</td></tr>
-      <tr><td>7</td><td>5</td><td>10</td></tr>
-      <tr><td>6</td><td>6</td><td>12</td></tr>
-      <tr><td>5</td><td>7</td><td>14</td></tr>
+      <tr><td>0</td><td><strong>Sem Recursos</strong></td><td>1d4 £</td><td>Sobrevive de trabalhos ocasionais, favores e pequenas quantias. Não possui renda confiável.</td></tr>
+      <tr><td>1</td><td><strong>Precário</strong></td><td>1d6 + 3 £</td><td>Consegue sustentar necessidades básicas, mas qualquer despesa extraordinária compromete suas finanças.</td></tr>
+      <tr><td>2</td><td><strong>Modesto</strong></td><td>2d6 + 8 £</td><td>Possui renda relativamente estável, consegue manter uma moradia simples e adquirir equipamentos comuns.</td></tr>
+      <tr><td>3</td><td><strong>Confortável</strong></td><td>3d6 + 20 £</td><td>Possui estabilidade financeira, boa moradia e capacidade de realizar compras relevantes sem comprometer seu sustento.</td></tr>
+      <tr><td>4</td><td><strong>Abastado</strong></td><td>4d10 + 40 £</td><td>Mantém padrão de vida elevado, possui propriedades, contatos comerciais e acesso a serviços exclusivos.</td></tr>
+      <tr><td>5</td><td><strong>Rico</strong></td><td>5d20 + 80 £</td><td>Possui grande patrimônio, influência econômica e capacidade de financiar operações, negócios e expedições.</td></tr>
     </tbody>
   </table>
-  <p class="box-note">
-    As fórmulas naturais são: <strong>Menor para Maior = 2 + (10 − Sequência)</strong>;
-    <strong>Maior para Severo = 4 + 2 × (10 − Sequência)</strong>. Se uma Vestimenta
-    ou outro efeito alterar os limiares, registre os valores indicados por essa fonte.
-  </p>
-</div>
-<div class="box box-example">
-  <div class="box-title">Exemplo de preenchimento</div>
   <p>
-    Um personagem na Sequência 8 possui Pontos.(DES) = 2, Pontos.(RAC) = 2,
-    Pontos.(FOR) = 2, Pontos.(VIG) = 2, Pontos.(INT) = 4, Pontos.(ACO) = 2 e
-    Pontos.(DET) = 2.
-    Sem Vestimenta e sem uma fonte de Blindagem, registra:
+    A rolagem mensal é uma <strong>referência narrativa variável</strong>, não um salário
+    garantido nem um saldo disponível em mãos. Role apenas quando for útil estimar os
+    recursos que podem circular ou ser mobilizados no período; o Mestre pode resolver a
+    situação diretamente pela narrativa. O nível de Recursos ajuda a avaliar o que o
+    personagem pode custear, mas não substitui a justificativa de acesso: armas controladas,
+    Componentes Beyonder, Itens Beyonder e Artefatos Selados podem exigir contatos,
+    autorização, procedência e uma fonte plausível de disponibilidade.
   </p>
-  <ul>
-    <li><strong>Esquiva Base:</strong> 10 + (2 − 2) + (2 − 2) = <strong>10</strong>.</li>
-    <li><strong>Vestimenta:</strong> nenhuma.</li>
-    <li><strong>Blindagem:</strong> <strong>0/</strong>.</li>
-    <li><strong>Limiar Menor → Maior:</strong> <strong>4</strong>.</li>
-    <li><strong>Limiar Maior → Severo:</strong> <strong>8</strong>.</li>
-  </ul>
-  <p>O funcionamento desses valores e a aplicação da Blindagem durante os conflitos são explicados no Capítulo 3.</p>
+  <p>
+    A origem dos Recursos deve fazer sentido na história: emprego, atividade profissional,
+    negócios, herança, propriedades, investimentos, comércio clandestino, patrocínio ou apoio
+    de uma organização. O nível pode subir ou cair quando acontecimentos importantes alterarem
+    permanentemente o patrimônio, as fontes de renda ou o acesso econômico do personagem.
+  </p>
+  <p class="small">
+    As descrições narrativas completas dos seis níveis e as regras de disponibilidade e mercado
+    estão no <strong>Capítulo 8 — Equipamentos, Itens Beyonder, Artefatos Selados e Economia</strong>.
+  </p>
 </div>
-<p>
-  O deslocamento básico de um personagem é de <strong>9 metros</strong>, salvo
-  quando uma habilidade, condição ou equipamento alterar esse valor.
-</p>
+
 <div class="separator"></div>
-<h2 id="passo-11-detalhes-finais">Passo 10 — Detalhes Finais</h2>
+
+<h2 id="passo-8-detalhes-finais">Passo 8 — Detalhes Finais</h2>
 
 <p>
   Com as escolhas mecânicas concluídas, defina os elementos que darão identidade
@@ -932,6 +937,7 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
 <ul>
   <li><strong>Nome completo:</strong> escolha um nome compatível com a origem e a cultura do personagem.</li>
   <li><strong>Idade e aparência:</strong> defina a idade, a compleição, os traços marcantes e o estilo de vestimenta.</li>
+  <li><strong>Movimentação padrão:</strong> o personagem possui deslocamento padrão de <strong>9 metros</strong>. Efeitos, condições ou poderes podem modificar esse valor quando indicarem expressamente.</li>
   <li><strong>Personalidade:</strong> escolha dois ou três traços dominantes, como cauteloso, impulsivo, compassivo, cínico ou curioso.</li>
   <li><strong>Motivação:</strong> explique o que o personagem busca e por que continua avançando como Beyonder.</li>
   <li><strong>Conexões e vínculos:</strong> desenvolva os três NPCs de relacionamento definidos na seção <a href="#ancoras-iniciais">Âncoras iniciais</a>, identificando qual deles é a Âncora e quais dois são Conexões. Outros contatos, grupos e instituições podem ser acrescentados livremente.</li>
@@ -974,7 +980,7 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
     o que estava acontecendo.
   </p>
   <ul>
-    <li><strong>Pontos de Proficiência:</strong> +1 Ponto em Sobrevivência e +1 Ponto em Investigação, escolhida por Edmund como sua segunda Proficiência.</li>
+    <li><strong>Pontos de Proficiência:</strong> +1 Ponto em Ofícios, a Proficiência fixa concedida pelo Antecedente Trabalhador Urbano.</li>
     <li><strong>Item de Antecedente:</strong> um caderno antigo com anotações de casos e uma lembrança de seu antigo trabalho.</li>
     <li><strong>Gancho narrativo:</strong> Edmund mantém contatos entre antigos colegas, clientes e o inspetor Davies, que pode ajudá-lo a consultar registros de ocorrências.</li>
     <li><strong>Complicação narrativa:</strong> os documentos ligados ao desaparecimento podem atrair a atenção de pessoas que desejam manter o caso encerrado — e alguém pode saber que Edmund ficou com uma pista.</li>
@@ -991,21 +997,23 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
 
   <h4>Passo 4 — Proficiências</h4>
   <ul>
-    <li><strong>Primário — Conhecimentos (13 pontos):</strong> Ciências 1, História 2, Medicina 2, Natureza 1, Navegação 1, Ocultismo 2, Submundo 2, Teologia 2.</li>
-    <li><strong>Secundário — Talentos (9 pontos):</strong> Acrobacia 0, Atletismo 1, Empatia 2, Furtividade 1, Intimidação 1, Luta 1, Performance 1, Persuasão 2.</li>
-    <li><strong>Terciário — Perícias (5 pontos):</strong> Armas Brancas 1, Armas de Fogo 1, Condução 0, Etiqueta 1, Investigação 1, Prestidigitação 0, Sobrevivência 0, Subterfúgio 1.</li>
+    <li><strong>Primário — Conhecimentos (13 pontos):</strong> Ciências 1, História 2, Medicina 2, Misticismo 2, Natureza 1, Navegação 1, Submundo 2, Teologia 2.</li>
+    <li><strong>Secundário — Talentos (9 pontos):</strong> Acrobacia 0, Atletismo 1, Empatia 2, Furtividade 1, Intimidação 1, Percepção 1, Performance 1, Persuasão 2.</li>
+    <li><strong>Terciário — Perícias (5 pontos):</strong> Combate 1, Etiqueta 1, Investigação 1, Ofícios 0, Pontaria 1, Prestidigitação 0, Sobrevivência 0, Subterfúgio 1.</li>
   </ul>
   <p>
-    A distribuição utiliza <strong>27 pontos</strong>: 13 em Conhecimentos, 9 em
-    Talentos e 5 em Perícias. Todas as Proficiências começam em 0, e nenhuma ultrapassa
-    o limite inicial de 3.
+    A distribuição inicial utiliza <strong>27 pontos</strong>: 13 em Conhecimentos, 9 em
+    Talentos e 5 em Perícias. Após aplicar o +1 fixo do Antecedente em Ofícios, Edmund
+    possui <strong>28 pontos de Proficiência</strong>. Nenhuma Proficiência ultrapassa
+    o limite de 3 durante a distribuição inicial.
   </p>
   <p>
-    <strong>Pontos do Antecedente — Trabalhador Urbano:</strong> Edmund recebe +1 Ponto em
-    Sobrevivência e escolhe Investigação para receber o segundo +1, por sua experiência
-    no escritório. Esses pontos são acrescentados diretamente aos valores das Proficiências
-    depois da distribuição dos 27 pontos. Sobrevivência passa de 0 para 1 e Investigação
-    de 1 para 2. Edmund também possui a especialização <strong>Documentoscopia</strong>.
+    <strong>Ponto do Antecedente — Trabalhador Urbano:</strong> depois da distribuição
+    dos 27 pontos, Edmund recebe +1 Ponto em Ofícios, sua Proficiência fixa de
+    Antecedente. Ofícios passa de 0 para 1; Investigação e Percepção permanecem em 1,
+    pois seus pontos já fazem parte da distribuição inicial. Edmund também possui a
+    especialização
+    <strong>Documentoscopia</strong>.
     Ela concede +2 ao resultado do teste ao comparar assinaturas, identificar alterações
     em registros ou avaliar a autenticidade de um documento apresentado como prova.
     O bônus não se aplica a qualquer investigação apenas porque existe um documento
@@ -1025,25 +1033,30 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
     <strong>Método de Atuação:</strong> Edmund ainda precisa compreender o princípio
     associado à Sequência de Vidente e aprender a agir de acordo com ele. Seu trabalho
     investigativo pode ajudá-lo a observar padrões e interpretar sinais, mas isso não
-    substitui as orientações e os requisitos descritos no capítulo de Método de Atuação.
+    substitui as orientações do <strong>Capítulo 6 — Progressão no RPG</strong>, que
+    reúne o Método de Atuação e as regras de digestão e progressão.
   </p>
   <p>
-    <strong>Espiritualidade inicial:</strong> conforme a tabela do Passo 5, Edmund começa
-    com <strong>11/11 pontos de Espiritualidade</strong> e 0/100 Pontos de Digestão. O valor
-    é fornecido exclusivamente pelo Caminho do Louco na Sequência 9; nenhum Atributo ou
-    bônus de outra fonte é somado durante a criação.
+    <strong>Valores iniciais do Caminho:</strong> Edmund começa com
+    <strong>11/11 pontos de Espiritualidade</strong>, <strong>5 PV</strong>,
+    <strong>Evasão 14</strong> e <strong>Limiares de Dano 5/12</strong>, todos concedidos
+    pelo Caminho do Louco (Vidente) na Sequência 9. A Espiritualidade não recebe bônus
+    de Atributo na criação; os PV, a Evasão e os Limiares também não são calculados por
+    Atributos.
   </p>
-
-  <h4>Passo 6 — Pontos de Vida</h4>
-  <p>Como Pontos.(VIG) = 2, bônus de VIG = +0. Portanto, PV = 3 + 0 + (10 − 9) = <strong>4 PV</strong>.</p>
-
-  <h4>Passo 7 — Lucidez</h4>
+  <p>
+    <strong>Poderes Beyonder:</strong> por pertencer ao Caminho do Louco, Edmund também
+    recebe as <strong>quatro cartas de Poderes Beyonder da Sequência 9 — Vidente</strong>.
+    Os poderes e seus efeitos estão descritos no <strong>Capítulo 5 — Sequências &amp;
+    Poderes</strong>.
+  </p>
+<h4>Passo 6 — Lucidez</h4>
   <p>Lucidez inicial: <strong>7 pontos</strong>. Todos os personagens começam com esse mesmo valor, sem necessidade de cálculo.</p>
-  <p><strong>Âncoras iniciais:</strong> Edmund começa com três Âncoras mecânicas: uma Âncora de Relacionamento (Sra. Adelaide Finn), uma Âncora de Identidade (seu Conceito de detetive particular) e uma Âncora de Reconhecimento (sua Especialização em Documentoscopia). Cada uma concede +1 nos testes de Lucidez enquanto estiver ativa, totalizando +3. O Inspetor Davies e o Homem do Sobretudo Preto são suas duas Conexões iniciais.</p>
+  <p><strong>Âncoras iniciais:</strong> Edmund começa com três Âncoras mecânicas: uma Âncora de Relacionamento (Sra. Adelaide Finn), uma Âncora de Identidade (seu Conceito de detetive particular) e uma Âncora de Reconhecimento (sua Especialização em Documentoscopia). A Âncora de Relacionamento concede +1, a Âncora de Identidade concede +2 e a Âncora de Reconhecimento concede +1 nos testes de Lucidez enquanto estiverem ativas, totalizando +4. O Inspetor Davies e o Homem do Sobretudo Preto são suas duas Conexões iniciais.</p>
 
-  <h4>Passo 8 — Equipamento</h4>
+  <h4>Passo 7 — Equipamento</h4>
   <ul>
-    <li><strong>Condição material:</strong> Modesto. Edmund aluga um quarto em uma pensão, depende da renda de seu trabalho e possui poucos bens de valor.</li>
+    <li><strong>Recursos:</strong> Nível 2 — Modesto. Edmund possui renda relativamente estável, aluga um quarto em uma pensão e consegue manter equipamentos comuns. Sua renda mensal de referência é 2d6 + 8 £; esse valor não representa saldo livre em mãos.</li>
     <li>Sobretudo cinza gasto e chapéu de feltro.</li>
     <li>Caderno de anotações e lápis.</li>
     <li>Lupa simples.</li>
@@ -1051,21 +1064,14 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
     <li>Bolsa pequena, fósforos e vela.</li>
   </ul>
   <p>
-    Edmund não começa automaticamente com um revólver. Caso o jogador queira
-    esse equipamento, deverá justificar sua aquisição e obter a aprovação do Mestre.
+    Edmund não incluiu um revólver entre seus pertences iniciais porque o jogador
+    escolheu não carregá-lo em sua rotina de investigação urbana. Isso não significa
+    que o item seja proibido: ele poderia escolhê-lo como equipamento inicial se
+    estabelecesse uma origem e um acesso coerentes com sua história e com o contexto
+    da campanha. A mesma lógica vale para qualquer item do Capítulo 8.
   </p>
 
-  <h4>Passo 9 — Esquiva, Blindagem e Limiares de Dano</h4>
-  <ul>
-    <li><strong>Esquiva Base:</strong> como Pontos.(DES) = 2, bônus de DES = +0, e Pontos.(RAC) = 4, bônus de RAC = +2; portanto, Esquiva Base = 10 + 0 + 2 = <strong>12</strong>.</li>
-    <li><strong>Vestimenta:</strong> nenhuma.</li>
-    <li><strong>Blindagem:</strong> 0 pontos.</li>
-    <li><strong>Limiar de Menor para Maior:</strong> 2 + (10 − 9) = <strong>3</strong>.</li>
-    <li><strong>Limiar de Maior para Severo:</strong> 4 + 2 × (10 − 9) = <strong>6</strong>.</li>
-    <li><strong>Deslocamento:</strong> 9 metros.</li>
-  </ul>
-
-  <h4>Passo 10 — Detalhes Finais</h4>
+  <h4>Passo 8 — Detalhes Finais</h4>
   <ul>
     <li><strong>Nome:</strong> Edmund Harker.</li>
     <li><strong>Idade:</strong> 34 anos.</li>
@@ -1073,13 +1079,13 @@ Especializações adicionais podem ser concedidas pelo Mestre após grandes feit
     <li><strong>Personalidade:</strong> cauteloso, metódico e compassivo, apesar de um cinismo superficial.</li>
     <li><strong>Motivação:</strong> descobrir o que aconteceu com o cliente, identificar a origem da poção e compreender por que o símbolo aparece nos documentos que investigou.</li>
     <li><strong>O que deixou para trás:</strong> a rotina relativamente previsível do escritório e a confiança de que todo caso possui uma explicação comum.</li>
-    <li><strong>Conexões:</strong>
+    <li><strong>NPCs de relacionamento:</strong>
       <ul>
         <li><em>Sra. Adelaide Finn</em> — dona da pensão onde Edmund mora; preocupa-se com ele como se fosse da família.</li>
         <li><em>Inspetor Davies</em> — contato na polícia que ocasionalmente lhe passa informações e casos incomuns.</li>
         <li><em>O Homem do Sobretudo Preto</em> — o cliente misterioso que lhe entregou a poção e desapareceu. Personagem controlado pelo Mestre.</li>
       </ul>
-      <p>Edmund escolheu a Sra. Adelaide Finn como sua Âncora de Relacionamento. O Inspetor Davies e o Homem do Sobretudo Preto são suas duas Conexões iniciais. A descrição da Âncora de Identidade e da Âncora de Reconhecimento foi apresentada no Passo 7 — Lucidez.</p>
+      <p>Edmund escolheu a Sra. Adelaide Finn como sua Âncora de Relacionamento. O Inspetor Davies e o Homem do Sobretudo Preto são suas duas Conexões iniciais. A descrição da Âncora de Identidade e da Âncora de Reconhecimento foi apresentada no Passo 6 — Lucidez.</p>
     </li>
     <li><strong>Segredo:</strong> Edmund guardou uma cópia de um dos documentos alterados e não contou ao inspetor Davies que o mesmo símbolo apareceu em um sonho após consumir a poção. Teme que revelar a ligação entre o caso e sua nova condição coloque outras pessoas em risco.</li>
     <li><strong>Quem sabe que é Beyonder:</strong> ninguém de seus antigos contatos recebeu essa confirmação. O cliente que lhe entregou a poção talvez soubesse, mas está desaparecido.</li>
