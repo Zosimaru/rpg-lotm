@@ -1,3 +1,4 @@
+
 /* ================================================================
    LORD OF THE MYSTERIES RPG — Common Styles
    ================================================================ */
@@ -22,16 +23,21 @@
   --page-h:      297mm;
 }
 
-html { font-size: 11pt; }
+html {
+  font-size: 11pt;
+}
 
 body {
   font-family: "Georgia", "Palatino Linotype", "Book Antiqua", serif;
   color: var(--ink);
   background: var(--parchment);
   line-height: 1.55;
-  max-width: 800px;
+
+  /* Layout ampliado */
+  width: 100%;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 2rem 2.5rem;
+  padding: 2rem clamp(1.2rem, 3vw, 3rem);
 }
 
 /* --- Typography -------------------------------------------------- */
@@ -66,9 +72,16 @@ h3 {
   color: var(--ink-light);
 }
 
-h4 { font-size: 1.1rem; font-style: italic; }
+h4 {
+  font-size: 1.1rem;
+  font-style: italic;
+}
 
-p { margin-bottom: 0.8em; text-align: justify; hyphens: auto; }
+p {
+  margin-bottom: 0.8em;
+  text-align: justify;
+  hyphens: auto;
+}
 
 blockquote {
   border-left: 3px solid var(--gold);
@@ -89,8 +102,13 @@ blockquote cite, blockquote .cite {
 }
 
 /* --- Lists ------------------------------------------------------- */
-ul, ol { margin: 0.6em 0 0.6em 1.8em; }
-li { margin-bottom: 0.3em; }
+ul, ol {
+  margin: 0.6em 0 0.6em 1.8em;
+}
+
+li {
+  margin-bottom: 0.3em;
+}
 
 /* --- Tables ------------------------------------------------------ */
 table {
@@ -119,8 +137,13 @@ tbody td {
   vertical-align: top;
 }
 
-tbody tr:nth-child(even) { background: rgba(201, 168, 76, 0.06); }
-tbody tr:hover { background: rgba(201, 168, 76, 0.12); }
+tbody tr:nth-child(even) {
+  background: rgba(201, 168, 76, 0.06);
+}
+
+tbody tr:hover {
+  background: rgba(201, 168, 76, 0.12);
+}
 
 /* --- Info Boxes -------------------------------------------------- */
 .box {
@@ -141,13 +164,37 @@ tbody tr:hover { background: rgba(201, 168, 76, 0.12); }
   letter-spacing: 0.03em;
 }
 
-.box-lore     { background: #f8f4eb; border-color: var(--gold); }
-.box-rule     { background: #eef3f9; border-color: var(--spirit); }
-.box-rule .box-title { color: var(--spirit); }
-.box-warning  { background: #fdf2f2; border-color: var(--blood); }
-.box-warning .box-title { color: var(--blood); }
-.box-example  { background: #f0f5ee; border-color: #5a8a5a; }
-.box-example .box-title { color: #3a6a3a; }
+.box-lore {
+  background: #f8f4eb;
+  border-color: var(--gold);
+}
+
+.box-rule {
+  background: #eef3f9;
+  border-color: var(--spirit);
+}
+
+.box-rule .box-title {
+  color: var(--spirit);
+}
+
+.box-warning {
+  background: #fdf2f2;
+  border-color: var(--blood);
+}
+
+.box-warning .box-title {
+  color: var(--blood);
+}
+
+.box-example {
+  background: #f0f5ee;
+  border-color: #5a8a5a;
+}
+
+.box-example .box-title {
+  color: #3a6a3a;
+}
 
 /* --- Stat Blocks ------------------------------------------------- */
 .stat-block {
@@ -187,7 +234,11 @@ tbody tr:hover { background: rgba(201, 168, 76, 0.12); }
   border-radius: 6px;
   padding: 1.2em;
   margin: 1.5em 0;
-  background: linear-gradient(135deg, var(--parchment) 0%, var(--parchment-d) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--parchment) 0%,
+    var(--parchment-d) 100%
+  );
   page-break-inside: avoid;
 }
 
@@ -292,7 +343,9 @@ tbody tr:hover { background: rgba(201, 168, 76, 0.12); }
   justify-content: space-between;
 }
 
-.toc a:hover { color: var(--gold-dark); }
+.toc a:hover {
+  color: var(--gold-dark);
+}
 
 /* --- Navigation -------------------------------------------------- */
 nav.book-nav {
@@ -309,7 +362,9 @@ nav.book-nav a {
   text-decoration: none;
 }
 
-nav.book-nav a:hover { color: var(--gold-dark); }
+nav.book-nav a:hover {
+  color: var(--gold-dark);
+}
 
 /* --- Dice Notation ----------------------------------------------- */
 .dice {
@@ -324,8 +379,15 @@ nav.book-nav a:hover { color: var(--gold-dark); }
   letter-spacing: 0.1em;
 }
 
-.dot-filled::before { content: "\25CF"; color: var(--ink); }
-.dot-empty::before  { content: "\25CB"; color: var(--fog); }
+.dot-filled::before {
+  content: "\25CF";
+  color: var(--ink);
+}
+
+.dot-empty::before {
+  content: "\25CB";
+  color: var(--fog);
+}
 
 /* --- Columns ----------------------------------------------------- */
 .two-col {
@@ -334,15 +396,38 @@ nav.book-nav a:hover { color: var(--gold-dark); }
 }
 
 /* --- Utility ----------------------------------------------------- */
-.text-center { text-align: center; }
-.text-small  { font-size: 0.88em; }
-.mt-1 { margin-top: 0.5em; }
-.mt-2 { margin-top: 1em; }
-.mb-1 { margin-bottom: 0.5em; }
-.mb-2 { margin-bottom: 1em; }
-.no-break { page-break-inside: avoid; }
+.text-center {
+  text-align: center;
+}
 
-.en { font-style: italic; color: var(--ink-light); }
+.text-small {
+  font-size: 0.88em;
+}
+
+.mt-1 {
+  margin-top: 0.5em;
+}
+
+.mt-2 {
+  margin-top: 1em;
+}
+
+.mb-1 {
+  margin-bottom: 0.5em;
+}
+
+.mb-2 {
+  margin-bottom: 1em;
+}
+
+.no-break {
+  page-break-inside: avoid;
+}
+
+.en {
+  font-style: italic;
+  color: var(--ink-light);
+}
 
 .separator {
   text-align: center;
@@ -352,4 +437,50 @@ nav.book-nav a:hover { color: var(--gold-dark); }
   letter-spacing: 0.5em;
 }
 
-.separator::before { content: "\2726 \2726 \2726"; }
+.separator::before {
+  content: "\2726 \2726 \2726";
+}
+
+/* ================================================================
+   RESPONSIVE LAYOUT — Desktop / Tablet / Mobile
+   ================================================================ */
+
+@media screen and (max-width: 768px) {
+  body {
+    padding: 1.2rem 1rem;
+  }
+
+  .two-col {
+    column-count: 1;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .cover {
+    padding: 2rem 1rem;
+  }
+
+  .cover h1 {
+    font-size: 2.2rem;
+  }
+
+  table {
+    font-size: 0.85em;
+  }
+}
+
+/* ================================================================
+   PRINT — Preserve A4 layout
+   ================================================================ */
+
+@media print {
+  body {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: white;
+  }
+}
