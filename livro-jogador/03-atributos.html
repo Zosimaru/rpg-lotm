@@ -167,7 +167,7 @@ body h6 {
   </a>
   <ul>
     <li><a href="#recursos-personagem"><strong>Recursos e Integridade:</strong> Pontos de Vida, Espiritualidade, Lucidez, Âncoras e Perda de Controle.</a></li>
-    <li><a href="#evasao-protecao"><strong>Evasão e Proteção:</strong> Evasão Inicial definida pelo Caminho, fontes de Proteção, Égide e Limiares de Dano.</a></li>
+    <li><a href="#evasao-protecao"><strong>Evasão e Proteção:</strong> Evasão definida pelo Caminho e pela Sequência atual, fontes de Proteção, Égide e Limiares de Dano.</a></li>
   </ul>
 </li>
     <li><a href="#resumo"><strong>Resumo Rápido de Referência:</strong> consulta concentrada das principais fórmulas e regras.</a></li>
@@ -769,6 +769,7 @@ body h6 {
 </p>
 
 <h3 id="resolucao-teste">Como resolver um teste geral (2d10)</h3>
+<div class="box box-rule"><div class="box-title">Testes de Resistência</div><p>Um Teste de Resistência utiliza <strong>2d10 + um entre VIG, ACO ou DET (obrigatório) + outro Atributo apropriado à situação + Proficiência, quando pertinente + bônus aplicáveis</strong>, contra a CD do efeito. A fonte deve indicar os dois Atributos sempre que possível. Se não indicar, o Mestre escolhe a combinação adequada, mantendo obrigatoriamente VIG, ACO ou DET como um deles. O segundo Atributo representa a capacidade específica exigida para resistir.</p></div>
 <ol>
   <li><strong>Declare a intenção:</strong> o jogador explica o que deseja alcançar e como pretende agir.</li>
   <li><strong>Defina a abordagem:</strong> o Mestre escolhe o Atributo e a Proficiência adequados à descrição.</li>
@@ -1170,7 +1171,7 @@ body h6 {
 <ul>
   <li><strong>Descanso Completo:</strong> após 8 horas de descanso, o personagem recupera todos os PV e toda a Espiritualidade, até seus respectivos valores máximos. Pode ser realizado <strong>uma vez a cada intervalo de 24 horas</strong>. Cada Descanso Completo renova o direito a duas utilizações de Descanso Breve.</li>
   <li><strong>Descanso Breve:</strong> após 1 hora de descanso, o personagem recupera <strong>1d4 + (10 − Sequência)</strong> pontos de cada recurso (PV e Espiritualidade), sem ultrapassar seus respectivos valores máximos. O personagem pode realizar <strong>duas utilizações de Descanso Breve entre um Descanso Completo e o próximo</strong>. As utilizações não se acumulam: ao realizar um novo Descanso Completo, a quantidade disponível é renovada para duas.</li>
-  <li><strong>Recuperação de Ferido:</strong> ao concluir um Descanso Completo, o personagem reduz sua condição <strong>Ferido em 1 ponto</strong>, desde que, durante esse período, tenha recebido auxílio médico adequado ou passado por uma intervenção Beyonder que favoreça sua recuperação. O descanso, por si só, não remove pontos de Ferido.</li>
+  <li><strong>Recuperação de Ferido:</strong> após receber auxílio médico adequado e concluir um Descanso Completo, o personagem reduz Ferido em 1 nível. O Mestre pode exigir um teste apropriado à natureza e à gravidade do ferimento; os Atributos, a Proficiência e a CD variam conforme a situação. Feitiços, poderes Beyonder, itens ou outros meios podem remover níveis de Ferido quando seus efeitos permitirem expressamente. Descanso sem tratamento adequado não remove Ferido.</li>
 </ul>
 <p>
   A recuperação não pode elevar os PV ou a Espiritualidade acima de seus respectivos
@@ -1376,8 +1377,7 @@ body h6 {
 <p>
   A Evasão representa a dificuldade de atingir o personagem. Em um ataque, o
   atacante realiza o teste indicado pela ação; o ataque acerta quando o resultado
-  final iguala ou supera a Evasão do alvo. Na criação, o valor inicial é concedido
-  pelo Caminho e deve ser copiado do cartão correspondente no Capítulo 2.
+  final iguala ou supera a Evasão do alvo. A Evasão é determinada pelo Caminho e pela Sequência atual. Na criação, utilize o valor da Sequência 9; ao avançar, consulte o valor específico da nova Sequência na tabela do Capítulo 5. Não aplique uma fórmula ou aumento universal além dos valores dessa tabela.
 </p>
 
 <h4 id="blindagem-limiares">Proteção, Égide e Limiares de Dano</h4>
@@ -1539,7 +1539,7 @@ body h6 {
           <div class="quickref-row"><span class="quickref-label">Espiritualidade máxima</span><span class="quickref-value">Espiritualidade inicial + Bônus de Digestão de Poção (+2 permanente a cada 50% de uma poção) + outros bônus</span></div>
           <div class="quickref-row"><span class="quickref-label">Teste de Lucidez</span><span class="quickref-value">2d10 + bônus das Âncoras ativas + bônus de circunstância; uso excedente de Espiritualidade: CD 8 + excedente acumulado</span></div>
           <div class="quickref-row"><span class="quickref-label">Recuperação de PV e Espiritualidade</span><span class="quickref-value">Descanso Completo: recupera ambos integralmente, 1 vez a cada intervalo de 24 horas; Descanso Breve: após 1 hora, recupera 1d4 + (10 − Sequência) pontos de cada recurso; duas utilizações entre Descansos Completos</span></div>
-          <div class="quickref-row"><span class="quickref-label">Recuperação de Ferido</span><span class="quickref-value">Reduz 1 ponto ao concluir um Descanso Completo, desde que tenha recebido auxílio médico adequado ou intervenção Beyonder durante esse período</span></div>
+          <div class="quickref-row"><span class="quickref-label">Recuperação de Ferido</span><span class="quickref-value">Reduz 1 nível após auxílio médico adequado e Descanso Completo; testes variam conforme a situação. Feitiços, poderes e outros meios removem a condição quando seus efeitos permitirem</span></div>
           <div class="quickref-row"><span class="quickref-label">Lucidez</span><span class="quickref-value">inicial 7, máximo 10, mínimo 0; Âncora de Identidade (Conceito) concede +2, demais Âncoras com valor definido concedem +1 em testes de Lucidez</span></div>
         </div>
       </section>
@@ -1547,7 +1547,7 @@ body h6 {
       <section class="quickref-group" aria-label="Evasão, proteção e deslocamento">
         <h4>Evasão, proteção e deslocamento</h4>
         <div class="quickref-rows">
-          <div class="quickref-row"><span class="quickref-label">Evasão Inicial</span><span class="quickref-value">Valor definido pelo Caminho no Capítulo 2; fontes específicas podem modificá-lo quando indicarem expressamente.</span></div>
+          <div class="quickref-row"><span class="quickref-label">Evasão</span><span class="quickref-value">Valor definido pelo Caminho e pela Sequência atual, conforme a tabela do Capítulo 5; fontes específicas podem modificá-lo quando indicarem expressamente.</span></div>
           <div class="quickref-row"><span class="quickref-label">Limiares de Dano</span><span class="quickref-value">Utilize os valores correspondentes ao Caminho e à Sequência atual; efeitos específicos podem modificá-los quando indicados.</span></div>
           <div class="quickref-row"><span class="quickref-label">Égide</span><span class="quickref-value">reduz a categoria inicial em um nível antes dos ajustes de Resistência, Vulnerabilidade e Imunidade; máximo de 1 ponto por ataque. Dano final 0 não marca PV.</span></div>
           <div class="quickref-row"><span class="quickref-label">Velocidade inicial</span><span class="quickref-value">9 metros</span></div>
