@@ -388,7 +388,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 <p>O texto de cada poder deve indicar o teste utilizado e como seu efeito é resolvido:</p>
 <ul>
   <li><strong>Ataque direto contra Evasão:</strong> quando o poder precisar acertar diretamente o alvo, o usuário rola <strong>1d20 + Atributo + Proficiência + Bônus aplicáveis</strong>. Se o total igualar ou superar a Evasão, o ataque acerta. 20 natural é acerto crítico automático e dobra os dados de dano; 1 natural é falha automática.</li>
-  <li><strong>Resistência contra CD:</strong> quando o poder permitir que o alvo resista ao efeito, o alvo faz um teste com <strong>2d10</strong>, utilizando o Atributo e, quando pertinente, a Proficiência indicados pelo poder. Se igualar ou superar a CD, resiste ao efeito. Isso não é uma rolagem de ataque.</li>
+  <li><strong>Resistência contra CD:</strong> quando o poder permitir que o alvo resista ao efeito, o alvo faz um teste com <strong>2d10 + um entre VIG, ACO ou DET + outro Atributo apropriado</strong>, somando Proficiência quando pertinente e os demais bônus aplicáveis, conforme o Capítulo 3. Se igualar ou superar a CD, resiste ao efeito. Isso não é uma rolagem de ataque.</li>
   <li><strong>Teste disputado:</strong> quando o poder opuser diretamente o usuário e o alvo por uma disputa de capacidades ou manobra, ambos rolam os testes indicados com <strong>2d10</strong> e comparam os resultados. Não há críticos automáticos em testes disputados.</li>
 </ul>
 <p>O poder deve indicar seu dano, tipo de dano, alcance, alvos, duração, custo e consequências de sucesso ou falha. Não se presume que todo poder seja um ataque ou que todo efeito possa ser evitado com Evasão. <strong>Testes de ataque de poderes Beyonder também não recebem bônus de Especialização.</strong></p>
@@ -399,7 +399,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 <p>Os efeitos podem ser classificados como corporais, mentais ou espirituais. Essas categorias descrevem a natureza do poder; não são estatísticas separadas nem possuem bônus universais próprios.</p>
 <div class="rule-box">
   <div class="box-title">Teste de resistência</div>
-  <span class="formula">2d10 + Atributo + Proficiência (quando pertinente) + Bônus aplicáveis ≥ CD</span>
+  <span class="formula">2d10 + (VIG, ACO ou DET) + outro Atributo apropriado + Proficiência (quando pertinente) + Bônus aplicáveis ≥ CD</span>
 </div>
 <table>
   <thead><tr><th>Natureza do efeito</th><th>Abordagens possíveis</th><th>Exemplos</th></tr></thead>
@@ -409,13 +409,15 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
     <tr><td data-label="Natureza do efeito"><strong>Espiritual</strong></td><td data-label="Abordagens possíveis">ACO ou DET para preservar a própria vontade; Misticismo quando o conhecimento ritualístico permitir compreender ou contrariar o efeito.</td><td data-label="Exemplos">Maldições, possessão, drenagem espiritual e ataques à alma.</td></tr>
   </tbody>
 </table>
-<p class="note-box">A fórmula representa a estrutura usual da resistência. Quando a fonte indicar apenas um Atributo, não se acrescenta Proficiência. O poder deve especificar o teste sempre que sua resistência exigir um procedimento próprio. A rolagem segue as regras gerais do Capítulo 3.</p>
+<p class="note-box">Todo Teste de Resistência utiliza dois Atributos: um deles deve ser obrigatoriamente VIG, ACO ou DET; o segundo é escolhido conforme a natureza do efeito. A Proficiência é somada quando pertinente. A fonte deve indicar a combinação sempre que possível; se não indicar, o Mestre define a combinação apropriada, mantendo a exigência do primeiro Atributo. A rolagem segue as regras gerais do Capítulo 3.</p>
 </section>
 
 <section id="dano">
 <h2>6. Dano e Limiares</h2>
 <p>O dano bruto é o resultado dos dados e bônus indicados pela arma ou pelo poder. Quando uma fonte conceder <strong>Passos de Dano</strong>, ajuste primeiro os dados afetados conforme a tabela abaixo e, em seguida, realize a rolagem. Compare o resultado aos Limiares de Dano do alvo para determinar a categoria inicial. Depois, aplique a Égide, quando utilizada, <strong>antes</strong> de Resistência, Vulnerabilidade, Imunidade e outros ajustes por tipo de dano. Após esses ajustes, recalcule o valor final e sua categoria.</p>
 
+<h3>Bônus de dano derivado do Teste de Ataque</h3>
+<p>Quando a fórmula de dano indicar <strong>+ Teste de dano</strong>, some os bônus fixos que participaram do Teste de Ataque que gerou aquele acerto — Atributos, Proficiências e demais bônus aplicáveis —, sem incluir o resultado do d20. Esse total é acrescentado aos dados de dano. Exemplo: um ataque realizado com <strong>1d20 + DES (+2) + Pontaria (+3)</strong> e que cause <strong>1d6</strong> causa <strong>1d6 + 5</strong> de dano. Se a fórmula já listar esses bônus diretamente, não os some novamente.</p>
 <h3>Passos de Dano</h3>
 <p>Os <strong>Passos de Dano</strong> ajustam a <strong>fórmula completa de dano</strong> indicada pela arma ou pelo poder. Para aplicar a alteração, localize essa fórmula na coluna <strong>Normal</strong> e consulte a mesma linha na coluna correspondente à quantidade de Passos recebidos ou removidos. Cada coluna representa o resultado final: não aumente os dados separadamente nem aplique a progressão anterior.</p>
 <table class="damage-step-table">
@@ -500,7 +502,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 <p>Os Passos de Dano alteram somente a fórmula de dados; bônus fixos, como os de Atributo e Proficiência, não mudam. Dados de fontes diferentes só são incluídos no ajuste quando a própria fonte determinar que também sejam afetados. Em um acerto crítico, dobre a quantidade de dados da fórmula já ajustada, conforme a regra de ataques; os bônus fixos continuam sendo somados apenas uma vez. A tabela apresenta a faixa de −2 a +3 Passos, e <strong>4d12</strong> é o resultado máximo indicado.</p>
 
 <h3>Tipos de dano</h3>
-<p>Os treze tipos de dano são organizados em três grupos: <strong>Físicos</strong>, <strong>Elementais</strong> e <strong>Sobrenaturais</strong>. Essa divisão facilita a consulta e não altera os efeitos de cada tipo. Resistências, Vulnerabilidades e Imunidades se aplicam ao tipo específico indicado, não ao grupo inteiro, salvo quando uma regra disser expressamente o contrário.</p>
+<p>Os doze tipos de dano são organizados em três grupos: <strong>Físicos</strong>, <strong>Elementais</strong> e <strong>Sobrenaturais</strong>. Essa divisão facilita a consulta e não altera os efeitos de cada tipo. Resistências, Vulnerabilidades e Imunidades se aplicam ao tipo específico indicado, não ao grupo inteiro, salvo quando uma regra disser expressamente o contrário.</p>
 
 <h4>Físicos</h4>
 <table>
@@ -529,7 +531,6 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 <table>
   <thead><tr><th>Tipo de dano</th><th>Exemplos</th></tr></thead>
   <tbody>
-    <tr><td data-label="Tipo de dano"><strong>Energia</strong></td><td data-label="Exemplos">Energia sobrenatural concentrada, impacto mágico puro e descargas de força.</td></tr>
     <tr><td data-label="Tipo de dano"><strong>Necrótico</strong></td><td data-label="Exemplos">Drenagem vital, putrefação, energia de morte e deterioração espiritual.</td></tr>
     <tr><td data-label="Tipo de dano"><strong>Psíquico</strong></td><td data-label="Exemplos">Ataques mentais, sobrecarga cognitiva e agressões diretas à consciência.</td></tr>
     <tr><td data-label="Tipo de dano"><strong>Radiante</strong></td><td data-label="Exemplos">Luz sobrenatural, purificação, energia solar e manifestações luminosas.</td></tr>
@@ -545,7 +546,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 </ul>
 
 <h3>Limiares definidos pelo Caminho</h3>
-<p>Os Limiares de Dano iniciais são definidos pelo Caminho e estão listados no Capítulo 2. Cada par apresenta o primeiro limiar (Menor → Maior) e o segundo limiar (Maior → Severo), nesta ordem. Ao avançar de Sequência, utilize os valores definidos para a nova etapa do Caminho. Não há um acréscimo numérico universal aplicado automaticamente a todos os Caminhos; qualquer alteração deve estar indicada na regra específica correspondente.</p>
+<p>Os Limiares de Dano são definidos pelo Caminho e pela Sequência atual. Os valores oficiais de cada combinação são apresentados no <strong>Capítulo 5</strong>. Cada par apresenta o primeiro limiar (Menor → Maior) e o segundo limiar (Maior → Severo), nesta ordem. Ao avançar de Sequência, utilize os valores específicos da nova etapa. Não há acréscimo numérico universal aplicado automaticamente.</p>
 <table>
   <thead><tr><th>Categoria de dano</th><th>Condição</th><th>PV marcados</th></tr></thead>
   <tbody>
@@ -565,8 +566,8 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
   <li>Marque os PV correspondentes à categoria final, após a aplicação dos ajustes.</li>
 </ol>
 <div class="example-box">
-  <div class="box-title">Exemplo — Vidente na Sequência 9</div>
-  <p>Um Vidente na Sequência 9 possui Limiares de Dano <strong>5/12</strong>. Um ataque que cause 5 pontos de dano é Menor e marca 1 PV; com 8 pontos, é Maior e marca 2 PV; com 12 pontos, é Severo e marca 3 PV. Se o Vidente gastar 1 ponto de Égide contra o dano Maior, a categoria cai para Menor e ele marca apenas 1 PV.</p>
+  <div class="box-title">Exemplo — aplicação dos limiares</div>
+  <p>Considere um personagem cujos limiares atuais sejam L1 e L2, consultados na tabela do Capítulo 5. Um dano abaixo de L1 é Menor e marca 1 PV; um dano igual ou superior a L1, mas inferior a L2, é Maior e marca 2 PV; um dano igual ou superior a L2 é Severo e marca 3 PV. Se o defensor gastar 1 ponto de Égide contra um dano Maior, a categoria inicial cai para Menor e ele marca 1 PV, antes dos ajustes por tipo de dano.</p>
 </div>
 </section>
 
@@ -651,14 +652,14 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
   </table>
   <p>A condição possui máximo de 3 níveis. Mesmo gravemente Ferido, o participante ainda pode iniciar um novo Relógio da Morte, embora esteja extremamente próximo da morte.</p>
   <p><strong>Exemplo:</strong> um participante com Ferido 2 chega a 0 PV ou menos e inicia seu Relógio com 2 dos 4 marcadores preenchidos. Ele precisa receber apenas mais 2 marcadores para morrer. Se sofrer dano enquanto Inconsciente, recebe imediatamente mais 1 marcador; se permanecer sem estabilização ao final do Ciclo de Conflito, recebe outro.</p>
-  <p><strong>Remoção:</strong> Ferido não é permanente. Para remover 1 nível, o participante precisa receber tratamento médico especializado bem-sucedido e realizar um Descanso Completo. Cada Descanso Completo acompanhado de tratamento bem-sucedido remove apenas 1 nível. O tratamento utiliza o teste de Medicina já existente (INT + Medicina ou RAC + Medicina, CD 14), com acesso a profissional e recursos médicos adequados; não é criado um novo teste ou CD.</p>
+  <p><strong>Remoção:</strong> Ferido não é permanente. Após receber auxílio médico adequado e concluir um Descanso Completo, o participante reduz Ferido em 1 nível. O Mestre define se é necessário um teste, quais Atributos e Proficiências se aplicam e a CD, conforme a natureza e a gravidade do ferimento. Feitiços, poderes Beyonder, itens ou outros meios podem remover níveis de Ferido quando seus efeitos permitirem expressamente. Descanso sem tratamento adequado não remove Ferido.</p>
 </div>
 <p>Um participante estabilizado que ainda esteja com 0 PV ou menos permanece Inconsciente. Se receber dano novamente, perde a estabilização e inicia um novo Relógio da Morte com os marcadores iniciais de seu nível atual de Ferido. O dano recebido nessa situação concede imediatamente 1 marcador do Relógio da Morte, além dos marcadores iniciais.</p>
 
 <h3>Outras formas de recuperação</h3>
 <ul>
   <li>Poderes Beyonder e itens podem restaurar PV conforme seus próprios efeitos.</li>
-  <li>Descanso Completo e Descanso Breve recuperam Espiritualidade conforme os Capítulos 3 e 6. Eles não restauram PV automaticamente, salvo se outra regra, poder ou item indicar isso expressamente.</li>
+  <li><strong>Descanso Completo e Descanso Breve recuperam PV e Espiritualidade</strong> conforme o Capítulo 3: Descanso Completo recupera ambos integralmente; Descanso Breve recupera <strong>1d4 + (10 − Sequência)</strong> pontos de cada recurso. Respeite o limite de duas utilizações de Descanso Breve entre Descansos Completos.</li>
   <li>A recuperação de PV nunca restaura Lucidez por consequência automática. A Lucidez segue suas próprias regras.</li>
 </ul>
 <div class="warning-box">
@@ -719,42 +720,42 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 <div class="example-box">
   <div class="box-title">Participantes</div>
   <ul>
-    <li><strong>Ana:</strong> jogadora; Caminho do Eremita (Investigador de Mistérios), DES 3 (bônus +1), Pontaria 3 (bônus +1), Evasão Inicial 14, PV 5; revólver de bolso 1d6, com bônus de dano +2.</li>
-    <li><strong>Dmitri:</strong> jogador; Caminho do Gigante do Crepúsculo (Guerreiro), FOR 4 (bônus +2), Combate 3 (bônus +1), Evasão Inicial 16, PV 7; sabre 1d8, com bônus de dano +3.</li>
-    <li><strong>Celeste:</strong> jogadora; Caminho da Torre Branca (Leitor), DES 3 (bônus +1), Pontaria 2 (bônus +0), Evasão Inicial 13, PV 5; revólver de bolso 1d6, com bônus de dano +1.</li>
-    <li><strong>Ameaça:</strong> Beyonder do Caminho do Louco (Vidente), Sequência 9; Evasão Inicial 14, PV 5, Limiares de Dano 5/12; poder de intimidação sobrenatural.</li>
+    <li><strong>Ana:</strong> jogadora; Caminho do Eremita (Investigador de Mistérios), DES 3 (bônus +1), Pontaria 3 (bônus +1), Evasão conforme Capítulo 5, PV 5; revólver de bolso 1d6, com bônus de dano +2.</li>
+    <li><strong>Dmitri:</strong> jogador; Caminho do Gigante do Crepúsculo (Guerreiro), FOR 4 (bônus +2), Combate 3 (bônus +1), Evasão conforme Capítulo 5, PV 7; sabre 1d8, com bônus de dano +3.</li>
+    <li><strong>Celeste:</strong> jogadora; Caminho da Torre Branca (Leitor), DES 3 (bônus +1), Pontaria 2 (bônus +0), Evasão conforme Capítulo 5, PV 5; revólver de bolso 1d6, com bônus de dano +1.</li>
+    <li><strong>Ameaça:</strong> Beyonder do Caminho do Louco (Vidente), Sequência 9; Evasão conforme Capítulo 5, PV 5, Limiares de Dano conforme Capítulo 5; poder de intimidação sobrenatural.</li>
     <li><strong>Cultista:</strong> ameaça; DES 2 (bônus +0), Pontaria 2 (bônus +0), Evasão 10, PV 5; revólver de bolso 1d6, com bônus de dano +0.</li>
   </ul>
-  <p class="small">A Evasão e os PV de Ana, Dmitri e Celeste correspondem aos valores iniciais concedidos pelos respectivos Caminhos. O Beyonder Vidente da Ameaça utiliza Evasão 14 e 5 PV, conforme o Caminho do Louco; o Cultista, que não possui Caminho Beyonder, utiliza Evasão e PV indicados em seu próprio perfil de ameaça.</p>
+  <p class="small">A Evasão de Ana, Dmitri, Celeste e da Ameaça Beyonder é consultada no Capítulo 5, considerando o respectivo Caminho e a Sequência. Os PV iniciais dos personagens seguem os valores definidos no Capítulo 2. O Cultista não possui Caminho Beyonder e utiliza a Evasão e os PV indicados em seu próprio perfil de ameaça.</p>
   <p>O Mestre começa o conflito com <strong>0 Fichas de Interrupção</strong> e pode acumular no máximo 2. Para controlar o ciclo, serão colocados marcadores ao lado de Ana, Dmitri e Celeste; os marcadores das ameaças também são obrigatórios.</p>
 </div>
 
 <div class="example-box">
   <div class="box-title">Ciclo 1 — Ana transfere o Foco para Dmitri</div>
   <p>O conflito começa quando Ana percebe a Ameaça no armazém e decide disparar antes que ela conclua um gesto ritualístico. O Mestre concede o Foco a Ana. Quando seu turno começa, Ana recebe um marcador de turno no ciclo.</p>
-  <p><strong>Ana:</strong> dispara contra Ameaça. Rola 1d20 e obtém 15; soma DES (+1) + Pontaria (+1), totalizando <strong>17</strong>. Como o resultado supera a Evasão 14 da Ameaça, o ataque acerta.</p>
-  <p>Dano: 1d6 + DES (+1) + Pontaria (+1) = 6 + 1 + 1 = <strong>8</strong>. O resultado alcança o primeiro limiar da Ameaça (5), mas fica abaixo do segundo (12), causando Dano Maior e marcando <strong>2 PV</strong>. A Ameaça cai de 5 para 3 PV.</p>
+  <p><strong>Ana:</strong> dispara contra Ameaça. Rola 1d20 e obtém 15; soma DES (+1) + Pontaria (+1), totalizando <strong>17</strong>. Como o resultado iguala ou supera a Evasão atual da Ameaça, consultada no Capítulo 5, o ataque acerta.</p>
+  <p>Dano: 1d6 + DES (+1) + Pontaria (+1) = 6 + 1 + 1 = <strong>8</strong>. O resultado é igual ou superior ao primeiro limiar da Ameaça (L1), mas fica abaixo do segundo (L2), conforme a tabela do Capítulo 5. Portanto, causa Dano Maior e marca <strong>2 PV</strong>. A Ameaça cai de 5 para 3 PV.</p>
   <p>Ana conclui seu turno e transfere voluntariamente o Foco para Dmitri.</p>
 </div>
 
 <div class="example-box">
   <div class="box-title">Ciclo 1 — turno de Dmitri</div>
   <p>Dmitri começa seu turno e recebe um marcador de turno. Ele avança até a Ameaça e ataca com o sabre. O d20 mostra <strong>20 natural</strong>: o ataque acerta automaticamente e é um acerto crítico, independentemente da Evasão ou do bônus total.</p>
-  <p>O sabre utiliza FOR + Combate e causa 1d8 + FOR (+2) + Combate (+1). Por ser crítico, os dados de dano são dobrados, mas os bônus da combinação são acrescentados uma única vez: <strong>2d8 + 3</strong>. Dmitri obtém 3 + 4 + 2 + 1 = <strong>10 de dano</strong>. O resultado supera o primeiro limiar da Ameaça (5), mas permanece abaixo do segundo (12), causando Dano Maior e marcando <strong>2 PV</strong>. A Ameaça cai de 3 para 1 PV.</p>
+  <p>O sabre utiliza FOR + Combate e causa 1d8 + FOR (+2) + Combate (+1). Por ser crítico, os dados de dano são dobrados, mas os bônus da combinação são acrescentados uma única vez: <strong>2d8 + 3</strong>. Dmitri obtém 3 + 4 + 2 + 1 = <strong>10 de dano</strong>. O resultado é igual ou superior ao primeiro limiar da Ameaça (L1), mas permanece abaixo do segundo (L2), conforme a tabela do Capítulo 5, causando Dano Maior e marcando <strong>2 PV</strong>. A Ameaça cai de 3 para 1 PV.</p>
   <p>Dmitri recebeu o Foco por uma transferência voluntária de Ana e seu turno começou sem ser interrompida. Ao final dela, o Mestre recebe <strong>1 Ficha de Interrupção</strong>, e Dmitri transfere o Foco para Celeste.</p>
 </div>
 
 <div class="example-box">
   <div class="box-title">Interrupção — Ameaça entra em Foco</div>
   <p>Antes que Celeste comece seu turno, o Mestre gasta a Ficha de Interrupção que recebeu após o turno de Dmitri. O Mestre assume o Foco e escolhe a Ameaça, que ainda não havia recebido o Foco no ciclo. Ela recebe seu marcador obrigatório de turno. Celeste ainda não recebe seu marcador, pois seu turno não começou.</p>
-  <p>A Ameaça realiza seu turno e usa um poder de intimidação sobrenatural contra Dmitri. O poder exige uma resistência de Autocontrole contra CD 11. Dmitri rola <strong>2d10 (3 + 4) + ACO (+0) = 7</strong> e falha. Ele fica Amedrontado pelo período indicado pelo poder.</p>
+  <p>A Ameaça realiza seu turno e usa um poder de intimidação sobrenatural contra Dmitri. O poder exige um Teste de Resistência com ACO + DET contra CD 11. Neste exemplo, os dois bônus são +0: Dmitri rola <strong>2d10 (3 + 4) + ACO (+0) + DET (+0) = 7</strong> e falha. Ele fica Amedrontado pelo período indicado pelo poder.</p>
   <p>Após o turno da Ameaça, o Foco retorna a Celeste, cujo turno havia sido interrompida. A transferência original de Dmitri para Celeste <strong>não gera uma Ficha de Interrupção</strong>, pois o Mestre a interrompeu antes de Celeste começar sua ação. Celeste continua apta a agir normalmente.</p>
 </div>
 
 <div class="example-box">
   <div class="box-title">Ciclo 1 — Falha de Celeste e resposta do Mestre</div>
   <p>Celeste começa seu turno, recebe seu marcador de turno e dispara contra a Ameaça. O d20 mostra <strong>1 natural</strong>: o ataque erra automaticamente. Esse resultado não provoca uma consequência catastrófica adicional; é apenas uma falha no ataque.</p>
-  <p>Como Celeste falhou, ela conclui seu turno com as ações e o movimento que ainda puder realizar. Somente ao final do turno o Foco passa ao Mestre, sem gasto de Ficha de Interrupção e sem gerar uma ficha. Essa transferência decorre da regra normal de Foco após uma falha; não é uma consequência catastrófica adicional do 1 natural. O Mestre escolhe o Cultista, que ainda não havia recebido o Foco neste ciclo, para responder à falha. O Cultista recebe seu marcador obrigatório e realiza seu turno. Como ameaça controlada pelo Mestre, também usa 1d20 para atacar: obtém 9 + DES (+0) + Pontaria (+0) = 9 contra a Evasão 14 de Ana e erra.</p>
+  <p>Como Celeste falhou, ela conclui seu turno com as ações e o movimento que ainda puder realizar. Somente ao final do turno o Foco passa ao Mestre, sem gasto de Ficha de Interrupção e sem gerar uma ficha. Essa transferência decorre da regra normal de Foco após uma falha; não é uma consequência catastrófica adicional do 1 natural. O Mestre escolhe o Cultista, que ainda não havia recebido o Foco neste ciclo, para responder à falha. O Cultista recebe seu marcador obrigatório e realiza seu turno. Como ameaça controlada pelo Mestre, também usa 1d20 para atacar: obtém 9 + DES (+0) + Pontaria (+0) = 9, resultado inferior à Evasão de Ana, consultada no Capítulo 5, e erra.</p>
   <p>Ana, Dmitri e Celeste já receberam o Foco pelo menos uma vez. O turno do Cultista é o turno final da ameaça do ciclo. Depois que ele conclui seu turno, o Mestre remove todos os marcadores, inicia um novo ciclo e escolhe um jogador para receber o Foco. Sua reserva de Fichas de Interrupção permanece como estava; não há reposição automática pela mudança de ciclo.</p>
 </div>
 
@@ -790,7 +791,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
     <h3>Ataques e testes</h3>
     <ul>
       <li><strong>Testes de ataque:</strong> toda ação ofensiva que precise acertar diretamente o alvo usa 1d20 + Atributo + Proficiência + Bônus aplicáveis contra a Evasão. Armas usam a combinação fixa indicada no Capítulo 8; essa mesma combinação é somada aos Dados da arma para determinar o dano. Poderes e outras fontes indicam o Atributo e a Proficiência aplicáveis. Especializações não concedem bônus a testes de ataque.</li>
-      <li><strong>Outros efeitos:</strong> quando a fonte exigir resistência contra CD, disputa ou manobra, não se trata de teste de ataque; mantenha a resolução própria em 2d10. Testes gerais de resistência usam 2d10 + Atributo + Proficiência (quando pertinente) + Bônus aplicáveis contra a CD.</li>
+      <li><strong>Outros efeitos:</strong> quando a fonte exigir resistência contra CD, disputa ou manobra, não se trata de teste de ataque; mantenha a resolução própria em 2d10. Testes de Resistência usam <strong>2d10 + um entre VIG, ACO ou DET + outro Atributo apropriado + Proficiência (quando pertinente) + Bônus aplicáveis</strong> contra a CD, conforme o Capítulo 3.</li>
     </ul>
   </section>
   <section>
@@ -800,7 +801,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
     <li><strong>Menor:</strong> 1 PV; <strong>Maior:</strong> 2 PV; <strong>Severo:</strong> 3 PV.</li>
       <li><strong>Resistência:</strong> −1 dano; <strong>Vulnerabilidade:</strong> +1 dano; <strong>Imunidade:</strong> nenhum dano do tipo.</li>
       <li><strong>Égide:</strong> depois de determinar a categoria inicial pelo dano bruto e antes de Resistência, Vulnerabilidade, Imunidade e outros ajustes por tipo, 1 ponto reduz a categoria em um nível; máximo de 1 ponto por ataque. Se o dano final for 0, nenhum PV é perdido.</li>
-      <li><strong>Evasão Inicial:</strong> valor concedido pelo Caminho no Capítulo 2. Fontes específicas podem modificá-lo quando o efeito declarar expressamente.</li>
+      <li><strong>Evasão:</strong> valor definido pelo Caminho e pela Sequência atual, conforme o Capítulo 5. Fontes específicas podem modificá-lo quando o efeito declarar expressamente.</li>
       <li>Use os Limiares de Dano correspondentes ao Caminho e à Sequência atual; aplique modificações específicas quando estiverem expressamente indicadas.</li>
     </ul>
   </section>
@@ -810,7 +811,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
       <li><strong>PV máximo:</strong> valor fixo concedido pelo Caminho (Capítulo 2), sem acréscimo por VIG ou avanço de Sequência. Ameaças sem Caminho usam o valor definido em seu perfil.</li>
       <li><strong>0 PV ou menos:</strong> fica Inconsciente e inicia o Relógio da Morte.</li>
       <li><strong>Relógio da Morte:</strong> limite fixo de 4 marcadores; começa com marcadores iniciais iguais ao nível de Ferido (0 a 3). Recebe +1 ao final de cada ciclo se continuar com 0 PV ou menos e não estiver estabilizado, e +1 ao sofrer dano enquanto estiver Inconsciente nessa condição. Morre ao atingir 4 marcadores.</li>
-      <li><strong>Sobreviver ao Relógio da Morte:</strong> estabilização ou cura que eleve os PV acima de 0 encerra o relógio e remove seus marcadores; a sobrevivência concede 1 nível de Ferido, até 3. Ferido acrescenta marcadores iniciais ao próximo Relógio e é removido em 1 nível por Descanso Completo acompanhado de tratamento médico especializado bem-sucedido.</li>
+      <li><strong>Sobreviver ao Relógio da Morte:</strong> estabilização ou cura que eleve os PV acima de 0 encerra o relógio e remove seus marcadores; a sobrevivência concede 1 nível de Ferido, até 3. Ferido acrescenta marcadores iniciais ao próximo Relógio. Reduz 1 nível após auxílio médico adequado e Descanso Completo; o Mestre pode exigir teste e definir Atributos, Proficiências e CD conforme a situação. Feitiços, poderes Beyonder, itens ou outros meios também podem remover Ferido quando seus efeitos permitirem expressamente.</li>
       <li><strong>Espiritualidade:</strong> custos e recuperação seguem os poderes e os Descansos dos Capítulos 3 e 6.</li>
       <li><strong>Lucidez 0:</strong> o jogador perde permanentemente o direito de conduzir esse participante, conforme o Capítulo 3.</li>
     </ul>
