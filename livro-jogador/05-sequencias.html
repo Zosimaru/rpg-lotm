@@ -592,6 +592,212 @@ a{color:#315f9f;text-decoration:underline;text-underline-offset:2px}a:hover{colo
 @media(max-width:700px){.mysticism-chapter{padding:.8rem .85rem 2rem}.mysticism-chapter h1{font-size:1.65rem}.power-grid{grid-template-columns:1fr}.mysticism-chapter .toc ol{columns:1}.reference-table{font-size:.86rem}.reference-table th,.reference-table td{padding:.45rem}}
 @media print{body{background:#fff}.mysticism-chapter{max-width:none;padding:.5cm;color:#222}.mysticism-chapter a{color:inherit;text-decoration:none}.book-nav{display:none}.power-card,.pathway-banner,.rule-panel{box-shadow:none;background:#fff;break-inside:avoid}.power-grid{gap:8px}.mysticism-chapter h2{break-after:avoid}.sequence-heading{break-after:avoid}}
 
+
+/* Redesign editorial das cartas Beyonder — identidade do Caminho do Louco. */
+.mysticism-chapter .power-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1rem;
+  margin:1rem 0 1.5rem;
+  align-items:stretch;
+}
+.mysticism-chapter .power-card {
+  --power-accent:#76609a;
+  --power-ink:#403451;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  padding:1.05rem 1.1rem 1rem;
+  border:1px solid #d5c9df;
+  border-radius:10px 10px 10px 3px;
+  background:linear-gradient(155deg,#fffefd 0%,#f5f1f8 100%);
+  box-shadow:0 4px 14px rgba(45,34,58,.07);
+  overflow:hidden;
+  break-inside:avoid;
+}
+.mysticism-chapter .power-card::before {
+  content:"";
+  display:block;
+  height:5px;
+  margin:-1.05rem -1.1rem .9rem;
+  background:linear-gradient(90deg,#4d3a68,#8b75a7 68%,#c7b9d7);
+}
+.mysticism-chapter .power-card h4 {
+  display:flex;
+  align-items:flex-start;
+  gap:.5rem;
+  margin:0 0 .65rem;
+  padding:0 0 .62rem;
+  border-bottom:1px solid #ded5e7;
+  color:#382c49;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:1.22rem;
+  line-height:1.2;
+}
+.mysticism-chapter .power-card h4::first-letter { color:#80649b; }
+.mysticism-chapter .power-meta {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.32rem;
+  margin:0 0 .7rem;
+}
+.mysticism-chapter .power-tag {
+  display:inline-flex;
+  align-items:center;
+  padding:.2rem .48rem;
+  border:1px solid #d4c8e0;
+  border-radius:4px;
+  background:#f1edf6;
+  color:#57446e;
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:.7rem;
+  font-weight:750;
+  line-height:1.25;
+}
+.mysticism-chapter .power-card > p:first-of-type {
+  margin:.1rem 0 .65rem;
+  color:#4c4652;
+  font-size:.94rem;
+  line-height:1.48;
+}
+.mysticism-chapter .power-card ul {
+  display:grid;
+  gap:.42rem;
+  margin:.2rem 0 .75rem;
+  padding:0;
+  list-style:none;
+}
+.mysticism-chapter .power-card li {
+  margin:0;
+  padding:.42rem .52rem;
+  border-left:2px solid #b6a6c9;
+  background:rgba(255,255,255,.72);
+  font-size:.88rem;
+  line-height:1.42;
+}
+.mysticism-chapter .field-label { color:#5a456f; font-weight:800; }
+.mysticism-chapter .power-card .distinction {
+  margin:auto 0 0;
+  padding:.65rem .72rem;
+  border:1px solid #ded5e7;
+  border-left:3px solid #80649b;
+  border-radius:4px;
+  background:#f0ebf5;
+  color:#463951;
+  font-size:.86rem;
+  line-height:1.42;
+}
+.card-print-tools {
+  display:flex; flex-wrap:wrap; align-items:center; gap:.65rem .9rem;
+  margin:1rem 0 1.1rem; padding:.8rem 1rem;
+  border:1px solid #c9d2dc; border-radius:7px; background:#f5f7fa;
+}
+.card-print-button {
+  appearance:none; border:1px solid #4d3a68; border-radius:5px;
+  padding:.65rem 1rem; background:#4d3a68; color:#fff;
+  font-family:inherit; font-size:.92rem; font-weight:700; cursor:pointer;
+}
+.card-print-button:hover { background:#38294d; }
+.card-print-tools span { color:#5b6470; font-size:.82rem; }
+#print-deck { display:none; }
+
+@media(max-width:760px) {
+  .mysticism-chapter .power-grid { grid-template-columns:minmax(0,1fr); }
+}
+
+/* Impressão: nove cartas por folha A4, cada uma com 62,5 × 87 mm. */
+@page { size:A4 portrait; margin:0; }
+@media print {
+  html,body {
+    width:210mm !important; margin:0 !important; padding:0 !important;
+    background:#fff !important;
+  }
+  body { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .mysticism-chapter {
+    width:210mm !important; max-width:none !important; margin:0 !important; padding:0 !important;
+  }
+  .mysticism-chapter > :not(#print-deck) { display:none !important; }
+  #print-deck { display:block !important; width:210mm !important; margin:0 !important; padding:0 !important; }
+  .print-sheet {
+    display:grid !important;
+    grid-template-columns:repeat(3,62.5mm) !important;
+    grid-template-rows:repeat(3,87mm) !important;
+    column-gap:2mm !important; row-gap:2mm !important;
+    box-sizing:border-box !important;
+    width:210mm !important; height:297mm !important;
+    margin:0 !important; padding:16mm 9.25mm !important;
+    page-break-after:always !important; break-after:page !important;
+    overflow:hidden !important;
+  }
+  .print-sheet:last-child { page-break-after:auto !important; break-after:auto !important; }
+  .print-card {
+    --accent:#80649b; --pale:#f7f3fa; --ink:#4d3567;
+    display:flex !important; flex-direction:column !important; position:relative !important;
+    box-sizing:border-box !important; width:62.5mm !important; height:87mm !important;
+    min-width:62.5mm !important; min-height:87mm !important;
+    max-width:62.5mm !important; max-height:87mm !important;
+    margin:0 !important; padding:2mm !important;
+    border:.55mm double var(--accent) !important; border-radius:1.6mm !important;
+    background:var(--pale) !important; color:#24202a !important;
+    font-family:Arial,Helvetica,sans-serif !important; overflow:hidden !important;
+    break-inside:avoid !important; page-break-inside:avoid !important;
+  }
+  .print-card::before {
+    content:""; display:block; flex:0 0 1.2mm; height:1.2mm;
+    margin:-2mm -2mm 1.35mm;
+    background:repeating-linear-gradient(90deg,var(--accent) 0 2mm,transparent 2mm 3mm);
+  }
+  .print-card__header { flex:0 0 auto; min-width:0; padding:0 0 1mm; border-bottom:.2mm solid #d4c8e0; }
+  .print-card__eyebrow {
+    margin:0 0 .8mm; color:var(--accent); font-size:5pt; font-weight:850;
+    line-height:1.05; letter-spacing:.1em; text-transform:uppercase;
+  }
+  .print-card__title {
+    margin:0 0 1mm !important; padding:0 !important; border:0 !important;
+    color:var(--ink) !important; background:transparent !important;
+    font-family:Georgia,"Times New Roman",serif !important;
+    font-size:12pt !important; font-weight:700 !important; line-height:1.05 !important;
+    overflow-wrap:anywhere;
+  }
+  .print-card__tags { display:flex; flex-wrap:wrap; gap:.55mm; }
+  .print-card__tag {
+    display:inline-block; max-width:100%; padding:.35mm .75mm;
+    border:.15mm solid #cfc2dc; border-radius:1mm; background:#fff;
+    color:#554268; font-size:4.55pt; font-weight:750; line-height:1.05;
+    overflow-wrap:anywhere;
+  }
+  .print-card__body {
+    flex:1 1 auto; min-height:0; overflow:hidden;
+    padding-top:1.1mm; font-size:5.75pt; line-height:1.08;
+  }
+  .print-card__intro {
+    margin:0 0 1mm; padding:0 0 .8mm; border-bottom:.18mm dotted #c8bfd0;
+    color:#38333d; font-size:inherit; line-height:inherit; font-style:italic;
+  }
+  .print-card__rules {
+    display:grid; gap:.65mm; margin:0 0 .8mm;
+  }
+  .print-card__rule {
+    margin:0 !important; padding:.5mm .65mm !important;
+    border-left:.55mm solid #b6a6c9; background:#fff !important;
+    color:#25212a !important; font:inherit !important; line-height:inherit !important;
+    overflow-wrap:anywhere;
+  }
+  .print-card__rule b { color:var(--ink); font-weight:850; }
+  .print-card__detail {
+    margin:.7mm 0 0 !important; padding:0 !important;
+    color:#39343e !important; font:inherit !important; line-height:inherit !important;
+  }
+  .print-card__footer {
+    flex:0 0 auto; margin-top:.8mm; padding: .75mm .8mm 0;
+    border-top:.2mm solid var(--accent); color:#45384f;
+    font-size:4.8pt; line-height:1.08; overflow-wrap:anywhere;
+  }
+  .print-card__footer strong { color:var(--ink); }
+  * { box-shadow:none !important; text-shadow:none !important; }
+}
+
 </style>
 </head>
 <body>
@@ -658,6 +864,10 @@ a{color:#315f9f;text-decoration:underline;text-underline-offset:2px}a:hover{colo
     </div>
     <p>O Vidente começa a perceber aspectos do mundo que permanecem ocultos aos sentidos comuns. Sua intuição torna-se sensível a sinais de perigo, enquanto práticas simples de adivinhação permitem interpretar possibilidades e vestígios sobrenaturais. Seus poderes favorecem reconhecimento, investigação e preparação, mas não oferecem conhecimento absoluto nem garantem o futuro.</p>
 
+    <div class="card-print-tools" aria-label="Ferramentas de impressão">
+      <button class="card-print-button" type="button" onclick="window.print()">Imprimir cartas</button>
+      <span>Folhas A4 · até 9 cartas por página · 62,5 × 87 mm · impressão em escala de 100%</span>
+    </div>
     <div class="power-grid">
       <article class="power-card" id="poder-visao-espiritual">
         <h4>1. Visão Espiritual</h4>
@@ -755,6 +965,116 @@ a{color:#315f9f;text-decoration:underline;text-underline-offset:2px}a:hover{colo
     <a href="06-atuacao.html">Capítulo 6 — Progressão no RPG →</a>
   </nav>
   <p class="small-note" style="text-align:center;margin-top:1.2rem">Senhor dos Mistérios RPG · Capítulo 5 — Sequências &amp; Poderes</p>
+  <div id="print-deck" aria-label="Cartas prontas para impressão" data-generated="false"></div>
 </main>
+<script>
+(function () {
+  'use strict';
+
+  function make(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function createPrintCard(source, index) {
+    var card = make('article', 'print-card print-card--seer');
+    card.setAttribute('aria-label', source.querySelector('h4').textContent.trim());
+
+    var header = make('header', 'print-card__header');
+    header.appendChild(make('div', 'print-card__eyebrow', 'CAMINHO DO LOUCO · SEQUÊNCIA 9'));
+    header.appendChild(make('h2', 'print-card__title', source.querySelector('h4').textContent.replace(/^\\d+\\.\\s*/, '').trim()));
+
+    var meta = source.querySelector('.power-meta');
+    if (meta) {
+      var tags = make('div', 'print-card__tags');
+      Array.prototype.forEach.call(meta.querySelectorAll('.power-tag'), function (tag) {
+        tags.appendChild(make('span', 'print-card__tag', tag.textContent.trim()));
+      });
+      header.appendChild(tags);
+    }
+    card.appendChild(header);
+
+    var body = make('div', 'print-card__body');
+    var paragraphs = source.querySelectorAll(':scope > p:not(.distinction)');
+    if (paragraphs.length) {
+      body.appendChild(make('p', 'print-card__intro', paragraphs[0].textContent.trim()));
+    }
+
+    var list = source.querySelector(':scope > ul');
+    if (list) {
+      var rules = make('div', 'print-card__rules');
+      Array.prototype.forEach.call(list.querySelectorAll('li'), function (li) {
+        var row = make('p', 'print-card__rule');
+        var label = li.querySelector('.field-label');
+        var labelText = label ? label.textContent.trim() : '';
+        var value = li.textContent.replace(labelText, '').trim();
+        if (labelText) row.appendChild(make('b', '', labelText));
+        row.appendChild(document.createTextNode(' ' + value));
+        rules.appendChild(row);
+      });
+      body.appendChild(rules);
+    }
+
+    Array.prototype.slice.call(paragraphs, 1).forEach(function (p) {
+      var detail = make('p', 'print-card__detail', p.textContent.trim());
+      body.appendChild(detail);
+    });
+
+    card.appendChild(body);
+
+    var distinction = source.querySelector('.distinction');
+    if (distinction) {
+      var footer = make('footer', 'print-card__footer');
+      footer.innerHTML = distinction.innerHTML;
+      card.appendChild(footer);
+    }
+
+    if (card.scrollHeight > 0) card.dataset.cardIndex = String(index + 1);
+    return card;
+  }
+
+  function buildPrintDeck() {
+    var deck = document.getElementById('print-deck');
+    if (!deck || deck.dataset.generated === 'true') return;
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.power-grid > .power-card'));
+    deck.textContent = '';
+    cards.forEach(function (source, index) {
+      if (index % 9 === 0) {
+        var sheet = make('section', 'print-sheet');
+        sheet.setAttribute('aria-label', 'Folha A4 ' + (Math.floor(index / 9) + 1));
+        deck.appendChild(sheet);
+      }
+      deck.lastElementChild.appendChild(createPrintCard(source, index));
+    });
+    deck.dataset.generated = 'true';
+  }
+
+  function fitPrintCards() {
+    buildPrintDeck();
+    document.querySelectorAll('.print-card').forEach(function (card) {
+      var body = card.querySelector('.print-card__body');
+      if (!body) return;
+      var size = 5.75;
+      body.style.fontSize = size + 'pt';
+      body.style.lineHeight = '1.08';
+      for (var i = 0; i < 24 && body.scrollHeight > body.clientHeight + 1 && size > 4.25; i++) {
+        size -= 0.06;
+        body.style.fontSize = size.toFixed(2) + 'pt';
+      }
+      card.dataset.printFontSize = size.toFixed(2) + 'pt';
+      if (body.scrollHeight > body.clientHeight + 1) card.dataset.printOverflow = 'true';
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', fitPrintCards, { once: true });
+  } else {
+    fitPrintCards();
+  }
+  window.addEventListener('beforeprint', fitPrintCards);
+})();
+</script>
 </body>
 </html>
