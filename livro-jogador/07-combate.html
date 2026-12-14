@@ -113,7 +113,9 @@
   <div class="toc-title">Neste capítulo</div>
   <ol>
     <li><a href="#fundamentos">Fundamentos dos Conflitos</a></li>
-    <li><a href="#foco">Foco</a></li>
+    <li><a href="#foco">Foco</a>
+      <ol><li><a href="#relogio-de-ciclo">Relógio de Ciclo</a></li></ol>
+    </li>
     <li><a href="#acoes">Movimentos e Ações durante o Foco</a></li>
     <li><a href="#ataques">Ataques</a></li>
     <li><a href="#resistencia">Resistência a Poderes</a></li>
@@ -234,6 +236,17 @@ mais da metade dos testes do jogador fracassa; se várias ameaças resistirem ao
   </div>
   <p>O ciclo termina depois que todos os jogadores tiverem recebido o Foco ao menos uma vez e o Mestre resolver o Foco final com uma ameaça — ou pular esse Foco por não ter uma ameaça elegível (que não tenha uma marcador). Retire todos os marcadores ao encerrar o ciclo. As Fichas de Interrupção não são reiniciadas.</p>
 </div>
+
+<section id="relogio-de-ciclo" class="rule-box">
+  <h3>Relógio de Ciclo</h3>
+  <p>Um efeito, uma habilidade ou um acontecimento narrativo pode criar um <strong>Relógio de Ciclo</strong> para indicar quanto falta para ele terminar ou acontecer. Todo relógio deve começar com um valor numérico definido, apresentado junto ao nome, como <strong>Relógio de Ciclo 2</strong>.</p>
+  <ul>
+    <li><strong>Contagem:</strong> ao final de cada Ciclo de Conflito, reduza o valor do relógio em 1.</li>
+    <li><strong>Efeito contínuo:</strong> se a descrição indicar que o efeito dura durante a contagem, ele permanece ativo enquanto o relógio tiver valor acima de 0. Quando o valor chegar a 0, o efeito termina.</li>
+    <li><strong>Efeito adiado:</strong> se a descrição indicar que o efeito acontece ao final da contagem, ele é ativado quando o relógio chega a 0.</li>
+  </ul>
+  <p>A descrição que criar o relógio deve indicar qual desses comportamentos se aplica. Quando o valor chegar a 0, resolva o término ou a ativação conforme indicado e remova o relógio.</p>
+</section>
 
 <div class="note-box">
   <strong>Exemplo — fluxo do jogador:</strong> Ana conclui seu turno e passa o Foco para Dmitri. Dmitri começa e conclui seu turno; ao final, o Mestre recebe 1 Ficha de Interrupção. Se o Mestre não 
@@ -651,7 +664,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
   </table>
   <p>A condição possui máximo de 3 níveis. Mesmo gravemente Ferido, o participante ainda pode iniciar um novo Relógio da Morte, embora esteja extremamente próximo da morte.</p>
   <p><strong>Exemplo:</strong> um participante com Ferido 2 chega a 0 PV ou menos e inicia seu Relógio com 2 dos 4 marcadores preenchidos. Ele precisa receber apenas mais 2 marcadores para morrer. Se sofrer dano enquanto Inconsciente, recebe imediatamente mais 1 marcador; se permanecer sem estabilização ao final do Ciclo de Conflito, recebe outro.</p>
-  <p><strong>Remoção:</strong> Ferido não é permanente. Após receber auxílio médico adequado e concluir um Descanso Completo, o participante reduz Ferido em 1 nível. O Mestre define se é necessário um teste, quais Atributos e Proficiências se aplicam e a CD, conforme a natureza e a gravidade do ferimento. Feitiços, poderes Beyonder, itens ou outros meios podem remover níveis de Ferido quando seus efeitos permitirem expressamente. Descanso sem tratamento adequado não remove Ferido.</p>
+  <p><strong>Remoção:</strong> Ferido não é permanente. Após receber auxílio médico adequado e concluir um Descanso Completo, o participante reduz Ferido em 1 nível. O Mestre define se é necessário um teste, quais Atributos e Proficiências se aplicam e a CD, conforme a natureza e a gravidade do ferimento. Manifestações de Domínio, Poderes Beyonder, itens ou outros meios podem remover níveis de Ferido quando seus efeitos permitirem expressamente. Descanso sem tratamento adequado não remove Ferido.</p>
 </div>
 <p>Um participante estabilizado que ainda esteja com 0 PV ou menos permanece Inconsciente. Se receber dano novamente, perde a estabilização e inicia um novo Relógio da Morte com os marcadores iniciais de seu nível atual de Ferido. O dano recebido nessa situação concede imediatamente 1 marcador do Relógio da Morte, além dos marcadores iniciais.</p>
 
@@ -782,6 +795,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
       <li><strong>Fichas:</strong> o Mestre começa com 0 e pode guardar até 2. Recebe fichas apenas pelas transferências voluntárias entre jogadores; não há ganho automático no início de um ciclo.</li>
       <li><strong>Interrupção:</strong> 1 ficha insere uma ameaça que ainda não recebeu o Foco no ciclo; 2 fichas permitem o segundo turno de uma ameaça que já teve um turno. Uma habilidade pode alterar esses custos.</li>
       <li><strong>Encerramento:</strong> normalmente, após todos os jogadores receberem Foco, o ciclo termina com um turno de ameaça. No fim, o Mestre escolhe um jogador para o próximo ciclo. Se não houver ameaça elegível nem Fichas de Interrupção ou habilidade que permita um segundo turno, pule o Foco final e inicie um novo ciclo.</li>
+      <li><strong>Relógio de Ciclo:</strong> começa com o valor indicado e perde 1 ao final de cada Ciclo de Conflito. A descrição determina se o efeito permanece ativo durante a contagem ou se é ativado quando o relógio chega a 0.</li>
       <li><strong>Última ameaça:</strong> no Foco final, 1 ficha pode inserir uma segunda ameaça que ainda não recebeu o Foco no ciclo antes da primeira; depois do turno da segunda, a primeira retoma e conclui seu turno.</li>
       <li><strong>Reações:</strong> cada participante dispõe de uma Reação, recuperada no início do turno. Reações não contam como participação no ciclo.</li>
     </ul>
@@ -810,7 +824,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
       <li><strong>PV máximo:</strong> valor fixo concedido pelo Caminho (Capítulo 2), sem acréscimo por VIG ou avanço de Sequência. Ameaças sem Caminho usam o valor definido em seu perfil.</li>
       <li><strong>0 PV ou menos:</strong> fica Inconsciente e inicia o Relógio da Morte.</li>
       <li><strong>Relógio da Morte:</strong> limite fixo de 4 marcadores; começa com marcadores iniciais iguais ao nível de Ferido (0 a 3). Recebe +1 ao final de cada ciclo se continuar com 0 PV ou menos e não estiver estabilizado, e +1 ao sofrer dano enquanto estiver Inconsciente nessa condição. Morre ao atingir 4 marcadores.</li>
-      <li><strong>Sobreviver ao Relógio da Morte:</strong> estabilização ou cura que eleve os PV acima de 0 encerra o relógio e remove seus marcadores; a sobrevivência concede 1 nível de Ferido, até 3. Ferido acrescenta marcadores iniciais ao próximo Relógio. Reduz 1 nível após auxílio médico adequado e Descanso Completo; o Mestre pode exigir teste e definir Atributos, Proficiências e CD conforme a situação. Feitiços, poderes Beyonder, itens ou outros meios também podem remover Ferido quando seus efeitos permitirem expressamente.</li>
+      <li><strong>Sobreviver ao Relógio da Morte:</strong> estabilização ou cura que eleve os PV acima de 0 encerra o relógio e remove seus marcadores; a sobrevivência concede 1 nível de Ferido, até 3. Ferido acrescenta marcadores iniciais ao próximo Relógio. Reduz 1 nível após auxílio médico adequado e Descanso Completo; o Mestre pode exigir teste e definir Atributos, Proficiências e CD conforme a situação. Manifestações de Domínio, Poderes Beyonder, itens ou outros meios também podem remover Ferido quando seus efeitos permitirem expressamente.</li>
       <li><strong>Espiritualidade:</strong> custos e recuperação seguem os poderes e os Descansos dos Capítulos 3 e 6.</li>
       <li><strong>Lucidez 0:</strong> o jogador perde permanentemente o direito de conduzir esse participante, conforme o Capítulo 3.</li>
     </ul>
