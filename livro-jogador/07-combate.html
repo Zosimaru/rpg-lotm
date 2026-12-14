@@ -120,7 +120,7 @@
     <li><a href="#ataques">Ataques</a></li>
     <li><a href="#resistencia">Resistência a Poderes</a></li>
     <li><a href="#dano">Dano e Limiares</a></li>
-    <li><a href="#vestimentas">Proteção e Égide</a></li>
+    <li><a href="#vestimentas">Proteção</a></li>
     <li><a href="#condicoes">Condições</a></li>
     <li><a href="#pv-morte">Incapacitação, Morte e Cura</a></li>
     <li><a href="#poderes">Poderes Beyonder em Conflitos</a></li>
@@ -426,7 +426,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 
 <section id="dano">
 <h2>6. Dano e Limiares</h2>
-<p>O dano bruto é o resultado dos dados e bônus indicados pela arma ou pelo poder. Quando uma fonte conceder <strong>Passos de Dano</strong>, ajuste primeiro os dados afetados conforme a tabela abaixo e, em seguida, realize a rolagem. Compare o resultado aos Limiares de Dano do alvo para determinar a categoria inicial. Depois, aplique a Égide, quando utilizada, <strong>antes</strong> de Resistência, Vulnerabilidade, Imunidade e outros ajustes por tipo de dano. Após esses ajustes, recalcule o valor final e sua categoria.</p>
+<p>O dano bruto é o resultado dos dados e bônus indicados pela arma ou pelo poder. Quando uma fonte conceder <strong>Passos de Dano</strong>, ajuste primeiro os dados afetados conforme a tabela abaixo e, em seguida, realize a rolagem. Depois, aplique os ajustes específicos do efeito, incluindo Resistência, Vulnerabilidade e Imunidade. Compare o dano final aos Limiares de Dano do alvo para determinar a categoria do ferimento.</p>
 
 <h3>Bônus de dano derivado do Teste de Ataque</h3>
 <p>Quando a fórmula de dano indicar <strong>+ Teste de dano</strong>, some os bônus fixos que participaram do Teste de Ataque que gerou aquele acerto — Atributos, Proficiências e demais bônus aplicáveis —, sem incluir o resultado do d20. Esse total é acrescentado aos dados de dano. Exemplo: um ataque realizado com <strong>1d20 + DES (+2) + Pontaria (+3)</strong> e que cause <strong>1d6</strong> causa <strong>1d6 + 5</strong> de dano. Se a fórmula já listar esses bônus diretamente, não os some novamente.</p>
@@ -570,33 +570,22 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 
 <h3>Ordem de resolução do dano</h3>
 <ol>
-  <li>Se houver Passos de Dano, avance os dados afetados na tabela da seção <strong>Passos de Dano</strong>. Role os dados ajustados e acrescente os bônus fixos previstos. Para armas, some os mesmos bônus de Atributo e Proficiência utilizados no teste de ataque, conforme a linha da arma no Capítulo 8.</li>
-  <li>Compare o dano bruto aos Limiares de Dano do alvo e determine a categoria inicial: Menor, Maior ou Severo. Se o dano bruto já for 0, não gaste Égide e nenhum PV será marcado.</li>
-  <li><strong>Antes dos ajustes por tipo de dano</strong>, se o dano bruto for maior que 0, o alvo pode gastar 1 ponto de Égide para reduzir a categoria inicial em um nível. O limite é de 1 ponto por ataque.</li>
-  <li>Aplique os ajustes específicos do efeito, incluindo Resistência, Vulnerabilidade e Imunidade. Recalcule o valor final e confira a categoria correspondente aos Limiares do alvo; não aplique Égide novamente. A Égide gasta não é recuperada caso algum ajuste posterior reduza o dano a 0.</li>
-  <li>Se o dano final for igual a <strong>0</strong>, o alvo não perde PV, mesmo que o valor esteja abaixo do primeiro limiar e normalmente fosse classificado como Dano Menor.</li>
-  <li>Marque os PV correspondentes à categoria final, após a aplicação dos ajustes.</li>
+  <li>Se houver Passos de Dano, avance os dados afetados na tabela da seção <strong>Passos de Dano</strong>. Role os dados ajustados e acrescente os bônus fixos previstos. Para armas, some os mesmos modificadores de Atributo e Proficiência utilizados no teste de ataque, conforme a linha da arma no Capítulo 8.</li>
+  <li>Aplique os ajustes específicos do efeito, incluindo Resistência, Vulnerabilidade e Imunidade, conforme o tipo de dano. Determine o dano final depois de todos os ajustes.</li>
+  <li>Se o dano final for igual a <strong>0</strong>, o alvo não perde PV e a resolução termina.</li>
+  <li>Compare o dano final aos Limiares de Dano do alvo e determine a categoria: Menor, Maior ou Severo.</li>
+  <li>Marque os PV correspondentes à categoria final: 1 PV para Dano Menor, 2 PV para Dano Maior ou 3 PV para Dano Severo.</li>
 </ol>
 <div class="example-box">
   <div class="box-title">Exemplo — aplicação dos limiares</div>
-  <p>Considere um personagem cujos limiares atuais sejam L1 e L2, consultados na tabela do Capítulo 5. Um dano abaixo de L1 é Menor e marca 1 PV; um dano igual ou superior a L1, mas inferior a L2, é Maior e marca 2 PV; um dano igual ou superior a L2 é Severo e marca 3 PV. Se o defensor gastar 1 ponto de Égide contra um dano Maior, a categoria inicial cai para Menor e ele marca 1 PV, antes dos ajustes por tipo de dano.</p>
+  <p>Considere um personagem cujos limiares atuais sejam L1 e L2, consultados na tabela do Capítulo 5. Depois de aplicar todos os ajustes pertinentes, um dano abaixo de L1 é Menor e marca 1 PV; um dano igual ou superior a L1, mas inferior a L2, é Maior e marca 2 PV; um dano igual ou superior a L2 é Severo e marca 3 PV. O valor final, após Resistência, Vulnerabilidade e Imunidade, é o utilizado para classificar o ferimento.</p>
 </div>
 </section>
 
 <section id="vestimentas">
-<h2>7. Proteção e Égide</h2>
-<p><strong>Proteção</strong> abrange recursos e efeitos que reduzem a exposição do participante a ferimentos ou alteram a forma como ele suporta o dano. Pode vir de equipamentos, poderes Beyonder, rituais ou outras fontes; não está restrita a equipamentos. <strong>Égide</strong> é um recurso defensivo consumível que uma fonte de Proteção pode conceder. Na resolução de um ataque, primeiro se determina a categoria inicial pelo dano bruto; antes de aplicar Resistência, Vulnerabilidade, Imunidade ou outros ajustes por tipo de dano, o alvo pode gastar 1 ponto de Égide para reduzir essa categoria em um nível. Depois, aplicam-se os ajustes e recalcula-se a categoria final, sem reaplicar Égide. O limite é de um ponto por ataque. Uma fonte de Proteção pode modificar os Limiares de Dano ou a Evasão quando seu efeito indicar isso expressamente. Não existe bônus genérico de Proteção à Evasão: qualquer alteração precisa estar indicada na descrição da fonte.</p>
-<div class="rule-box">
-  <div class="box-title">Uso de Égide</div>
-  <ul>
-    <li>Depois de determinar a categoria inicial pelo dano bruto e <strong>antes de aplicar Resistência, Vulnerabilidade, Imunidade ou outros ajustes por tipo</strong>, o participante pode gastar <strong>1 ponto de Égide</strong> para reduzi-la em um nível. Após os ajustes, recalcule a categoria final; não aplique Égide novamente. A Égide gasta não é recuperada se os ajustes posteriores reduzirem o dano a 0.</li>
-    <li>A redução segue a ordem: Severo → Maior → Menor → Nenhum dano.</li>
-    <li>O limite é de <strong>1 ponto de Égide por ataque sofrido</strong>, independentemente da quantidade total disponível.</li>
-    <li>Se a categoria for reduzida a Nenhum dano, nenhum PV é marcado por aquele ataque.</li>
-  </ul>
-</div>
-<p>A descrição de cada fonte de Proteção deve informar se concede Égide, quantos pontos concede, quais são seus requisitos e limitações e se altera a Evasão ou os Limiares de Dano. Utilize sempre os valores correspondentes ao Caminho e à Sequência atual, aplicando modificações específicas somente conforme os termos da fonte.</p>
-<p class="small">Os efeitos de Proteção concedidos por equipamentos são detalhados no Capítulo 8; outras fontes são descritas em suas próprias regras. Se, após todos os ajustes, o dano final for igual a 0, nenhum PV é marcado, mesmo que o valor esteja abaixo do primeiro limiar. Esta seção estabelece como a Proteção interage com Evasão e Égide; os Limiares são determinados pelo Caminho e pela Sequência atual.</p>
+<h2>7. Proteção</h2>
+<p><strong>Proteção</strong> abrange recursos e efeitos que reduzem a exposição do participante a ferimentos ou alteram a forma como ele suporta o dano. Pode vir de equipamentos, poderes Beyonder, rituais ou outras fontes; não está restrita a equipamentos. Cada fonte deve descrever expressamente seus efeitos, requisitos e limitações. Uma fonte de Proteção só modifica a Evasão ou os Limiares de Dano quando declarar essa alteração; não existe bônus genérico de Proteção à Evasão nem uma regra universal de redução de categoria de dano.</p>
+<p class="small">Os efeitos de Proteção concedidos por equipamentos são detalhados no Capítulo 8; outras fontes são descritas em suas próprias regras. Os Limiares de Dano continuam determinados pelo Caminho e pela Sequência atual.</p>
 </section>
 
 <section id="condicoes">
@@ -667,6 +656,9 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
   <p><strong>Remoção:</strong> Ferido não é permanente. Após receber auxílio médico adequado e concluir um Descanso Completo, o participante reduz Ferido em 1 nível. O Mestre define se é necessário um teste, quais Atributos e Proficiências se aplicam e a CD, conforme a natureza e a gravidade do ferimento. Manifestações de Domínio, Poderes Beyonder, itens ou outros meios podem remover níveis de Ferido quando seus efeitos permitirem expressamente. Descanso sem tratamento adequado não remove Ferido.</p>
 </div>
 <p>Um participante estabilizado que ainda esteja com 0 PV ou menos permanece Inconsciente. Se receber dano novamente, perde a estabilização e inicia um novo Relógio da Morte com os marcadores iniciais de seu nível atual de Ferido. O dano recebido nessa situação concede imediatamente 1 marcador do Relógio da Morte, além dos marcadores iniciais.</p>
+<h3>Estabilização com Kit de Primeiros Socorros</h3>
+<p>Utilizar um Kit de Primeiros Socorros para estabilizar um participante sob o Relógio da Morte exige uma <strong>Ação Principal</strong> e um teste de <strong>2d10 + INT + Medicina</strong>, contra <strong>CD 10 + número de Ferimentos do alvo</strong>. Em caso de sucesso, o alvo é estabilizado: o Relógio da Morte é encerrado, mas seus PV não são restaurados e ele permanece Inconsciente enquanto estiver com 0 PV ou menos.</p>
+<p class="small"><strong>Pendente de definição:</strong> a consequência adicional de uma falha e se a tentativa consome uma utilização do kit ainda não foram especificadas.</p>
 
 <h3>Outras formas de recuperação</h3>
 <ul>
@@ -813,7 +805,6 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
       <li><strong>Passos de Dano:</strong> localize a fórmula na coluna Normal e aplique o deslocamento de −2 a +3 Passos na mesma linha da tabela. O resultado máximo indicado é 4d12. Bônus fixos não mudam.</li>
     <li><strong>Menor:</strong> 1 PV; <strong>Maior:</strong> 2 PV; <strong>Severo:</strong> 3 PV.</li>
       <li><strong>Resistência:</strong> −1 dano; <strong>Vulnerabilidade:</strong> +1 dano; <strong>Imunidade:</strong> nenhum dano do tipo.</li>
-      <li><strong>Égide:</strong> depois de determinar a categoria inicial pelo dano bruto e antes de Resistência, Vulnerabilidade, Imunidade e outros ajustes por tipo, 1 ponto reduz a categoria em um nível; máximo de 1 ponto por ataque. Se o dano final for 0, nenhum PV é perdido.</li>
       <li><strong>Evasão:</strong> valor definido pelo Caminho e pela Sequência atual, conforme o Capítulo 5. Fontes específicas podem modificá-lo quando o efeito declarar expressamente.</li>
       <li>Use os Limiares de Dano correspondentes ao Caminho e à Sequência atual; aplique modificações específicas quando estiverem expressamente indicadas.</li>
     </ul>
