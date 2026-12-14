@@ -163,11 +163,11 @@ body h6 {
     <li>
   <a href="#estatisticas-derivadas">
     <strong>Estatísticas Derivadas:</strong>
-    recursos do personagem, Lucidez e Âncoras, Evasão, Égide e Limiares de Dano.
+    recursos do personagem, Lucidez e Âncoras, Evasão e Limiares de Dano.
   </a>
   <ul>
     <li><a href="#recursos-personagem"><strong>Recursos e Integridade:</strong> Pontos de Vida, Espiritualidade, Lucidez, Âncoras e Perda de Controle.</a></li>
-    <li><a href="#evasao-protecao"><strong>Evasão e Proteção:</strong> Evasão definida pelo Caminho e pela Sequência atual, fontes de Proteção, Égide e Limiares de Dano.</a></li>
+    <li><a href="#evasao-protecao"><strong>Evasão e Proteção:</strong> Evasão definida pelo Caminho e pela Sequência atual, fontes de Proteção e Limiares de Dano.</a></li>
   </ul>
 </li>
     <li><a href="#resumo"><strong>Resumo Rápido de Referência:</strong> consulta concentrada das principais fórmulas e regras.</a></li>
@@ -208,9 +208,11 @@ body h6 {
     Pontos.(FOR) 1 fornece −1; 2 fornece +0; 3 fornece +1; 4 fornece +2; e 5 fornece +3.
   </p>
   <p>
-    Em testes, some o bônus derivado, não a quantidade bruta de Pontos. Uma regra que
-    utilizar diretamente os Pontos de um Atributo indicará isso expressamente; nesses
-    casos, use o valor registrado na ficha, sem convertê-lo em bônus de teste.
+    <strong>Convenção geral:</strong> sempre que uma regra, fórmula ou efeito mencionar
+    um Atributo ou uma Proficiência para resolver um teste ou calcular um efeito, utilize
+    o respectivo <strong>modificador</strong> registrado na ficha. Os Pontos representam
+    apenas o nível do Atributo ou da Proficiência e não são somados diretamente; não há
+    cálculos de teste que utilizem os Pontos brutos.
   </p>
 </div>
 
@@ -1001,12 +1003,12 @@ body h6 {
   <div class="box-title">PV máximo por Caminho</div>
   <p style="text-align:center; font-size:1.15em;"><strong>PV máximo = valor concedido pelo Caminho (Capítulo 2)</strong></p>
   <p>
-    Cada Caminho concede um valor fixo de PV, que permanece igual durante o avanço
-    de Sequência. Somente um efeito específico que declare expressamente uma alteração
-    pode modificar o máximo concedido.
+    O Caminho concede o PV inicial na Sequência 9. A progressão dos PV nas Sequências
+    seguintes é definida pela carta <strong>“Caminho do Divino: [Nome do Caminho]”</strong>,
+    apresentada no Capítulo 5. Sempre que avançar de Sequência, consulte nessa carta o
+    valor correspondente à nova etapa. Não aplique fórmula geral nem aumentos que não
+    estejam indicados na carta.
   </p>
-  <p><strong>Exemplo:</strong> um Vidente recebe <strong>5 PV</strong> e continua com
-    esse máximo mesmo ao avançar para a Sequência 8, 7, 6 ou 5.</p>
 </div>
 <h4 id="espiritualidade">Espiritualidade</h4>
 <p>
@@ -1350,7 +1352,7 @@ body h6 {
 <h3 id="evasao-protecao" class="stats-topic-heading">Evasão e Proteção</h3>
 <p>
   Este bloco reúne as regras para evitar ataques e reduzir ou classificar os ferimentos
-  recebidos: Evasão, Proteção, Égide e Limiares de Dano.
+  recebidos: Evasão, Proteção e Limiares de Dano.
 </p>
 
 <h4 id="esquiva">Evasão</h4>
@@ -1360,24 +1362,13 @@ body h6 {
   final iguala ou supera a Evasão do alvo. A Evasão é determinada pelo Caminho e pela Sequência atual. Na criação, utilize o valor da Sequência 9; ao avançar, consulte o valor específico da nova Sequência na tabela do Capítulo 5. Não aplique uma fórmula ou aumento universal além dos valores dessa tabela.
 </p>
 
-<h4 id="blindagem-limiares">Proteção, Égide e Limiares de Dano</h4>
+<h4 id="blindagem-limiares">Proteção e Limiares de Dano</h4>
 <p>
-  <strong>Proteção</strong> é a categoria que reúne recursos e efeitos capazes de reduzir a exposição do participante a ferimentos ou alterar a forma como ele suporta o dano. Pode ser concedida por equipamentos, poderes Beyonder, rituais ou outras fontes; portanto, não se limita a uma peça de equipamento. <strong>Égide</strong> é um recurso defensivo consumível que uma fonte de Proteção pode conceder. Cada ponto de Égide permite reduzir em um nível a categoria de dano de um ataque, respeitando o limite de uso por ataque.
+  <strong>Proteção</strong> é a categoria que reúne recursos e efeitos capazes de reduzir a exposição do participante a ferimentos ou alterar a forma como ele suporta o dano. Pode ser concedida por equipamentos, poderes Beyonder, rituais ou outras fontes; portanto, não se limita a uma peça de equipamento. Cada fonte de Proteção deve descrever expressamente seu efeito, seus requisitos e suas limitações.
 </p>
 <p>
-  Os Limiares de Dano são definidos pelo Caminho e pela Sequência atual do personagem. Cada fonte de Proteção deve indicar seus efeitos, requisitos e limitações, inclusive se concede Égide, altera a Evasão ou modifica os Limiares de Dano. Não existe quantidade inicial de Égide: o personagem só recebe esse recurso quando uma fonte o concede expressamente.
+  Os Limiares de Dano são definidos pelo Caminho e pela Sequência atual do personagem. Uma fonte de Proteção só altera a Evasão ou os Limiares de Dano quando declarar expressamente essa modificação.
 </p>
-<div class="box box-note">
-  <div class="box-title">Registro de Égide na ficha</div>
-  <p>
-    Ao receber pontos de Égide, conte os quadrados destinados ao recurso e registre a
-    quantidade total seguida de uma barra (/). Por exemplo, uma fonte que conceda
-    3 pontos deve ser registrada como <strong>3/</strong>. Marque os quadrados
-    gastos quando utilizar pontos de Égide. A fonte que concede o recurso determina
-    eventuais condições especiais de obtenção ou recuperação.
-  </p>
-</div>
-
 <div class="box box-rule">
   <div class="box-title">Como determinar a categoria de dano</div>
   <p>
@@ -1433,47 +1424,18 @@ body h6 {
   </table>
 </div>
 
-<div class="box box-rule">
-  <div class="box-title">Uso de Égide</div>
-  <p>
-    Primeiro, compare o dano bruto aos Limiares do alvo e determine a categoria inicial. Se o dano bruto já for 0, não gaste Égide e nenhum PV será perdido.
-    <strong>Antes de aplicar Resistência, Vulnerabilidade, Imunidade ou outros ajustes por tipo
-    de dano</strong>, o defensor pode gastar <strong>1 ponto de Égide</strong> para reduzir a
-    categoria inicial em um nível. Em seguida, aplique os ajustes pertinentes e recalcule o
-    valor e a categoria finais; não aplique Égide novamente. A redução segue esta ordem:
-  </p>
-  <table>
-    <thead><tr><th>Dano recebido</th><th>Após gastar 1 ponto de Égide</th></tr></thead>
-    <tbody>
-      <tr><td>Dano Severo</td><td>Dano Maior</td></tr>
-      <tr><td>Dano Maior</td><td>Dano Menor</td></tr>
-      <tr><td>Dano Menor</td><td>Nenhum dano</td></tr>
-    </tbody>
-  </table>
-  <p>
-    O limite é de <strong>1 ponto de Égide por ataque sofrido</strong>,
-    independentemente da quantidade total que o personagem possua. Não é possível
-    gastar vários pontos para reduzir o mesmo ataque em mais de um nível. Se, após todos
-    os ajustes, o dano final for igual a 0, nenhum PV é marcado, mesmo que o valor esteja
-    abaixo do primeiro limiar. A Égide gasta não é recuperada caso Resistência, Imunidade
-    ou outro ajuste reduza posteriormente o dano a 0.
-  </p>
-</div>
-
 <div class="box box-example">
   <div class="box-title">Exemplo — Vidente na Sequência 9</div>
   <p>
-    Um Vidente na Sequência 9 possui Limiares de Dano <strong>5/12</strong>. Assim,
-    um ataque que cause 4 pontos de dano provoca Dano Menor; com 5 pontos, provoca
-    Dano Maior; com 12 pontos, provoca Dano Severo. O primeiro limiar é inclusivo:
+    Um Vidente na Sequência 9 possui Limiares de Dano <strong>8/13</strong>. Assim,
+    um ataque que cause 7 pontos de dano provoca Dano Menor; com 8 pontos, provoca
+    Dano Maior; com 13 pontos, provoca Dano Severo. O primeiro limiar é inclusivo:
     ao alcançá-lo, o ferimento já passa para Dano Maior. Para outra Sequência, utilize
     os valores específicos definidos para o Caminho naquela etapa.
   </p>
   <p>
-    Se o personagem receber 6 pontos de dano, o resultado será Dano Maior, que
-    normalmente marcaria 2 PV. Caso gaste 1 ponto de Égide, o ferimento cai
-    para Dano Menor e ele marca apenas 1 PV. Se sofrer Dano Menor e gastar 1 ponto,
-    o dano é reduzido a Nenhum dano e não marca PV.
+    Se o personagem receber 6 pontos de dano, o resultado será Dano Menor e ele marcará
+    1 PV. Se receber 8 pontos, marcará 2 PV; com 13 pontos, marcará 3 PV.
   </p>
 </div>
 
@@ -1529,7 +1491,6 @@ body h6 {
         <div class="quickref-rows">
           <div class="quickref-row"><span class="quickref-label">Evasão</span><span class="quickref-value">Valor definido pelo Caminho e pela Sequência atual, conforme a tabela do Capítulo 5; fontes específicas podem modificá-lo quando indicarem expressamente.</span></div>
           <div class="quickref-row"><span class="quickref-label">Limiares de Dano</span><span class="quickref-value">Utilize os valores correspondentes ao Caminho e à Sequência atual; efeitos específicos podem modificá-los quando indicados.</span></div>
-          <div class="quickref-row"><span class="quickref-label">Égide</span><span class="quickref-value">reduz a categoria inicial em um nível antes dos ajustes de Resistência, Vulnerabilidade e Imunidade; máximo de 1 ponto por ataque. Dano final 0 não marca PV.</span></div>
           <div class="quickref-row"><span class="quickref-label">Velocidade inicial</span><span class="quickref-value">9 metros</span></div>
         </div>
       </section>
