@@ -307,7 +307,7 @@
 <li><strong>Aplique os ajustes de dano:</strong> depois de calcular o dano bruto, aplique Resistência, Vulnerabilidade, Imunidade e os demais ajustes específicos do efeito. O valor restante é o dano final.</li>
 <li><strong>Determine a categoria:</strong> se o dano final for maior que 0, compare-o aos Limiares de Dano do alvo e identifique Dano Menor, Maior ou Severo.</li>
 <li><strong>Dano final igual a 0:</strong> se, após todos os ajustes, o dano final for 0, o alvo não perde PV, mesmo que o valor esteja abaixo do primeiro limiar e normalmente fosse classificado como Dano Menor.</li>
-<li><strong>Marque o ferimento:</strong> marque os PV correspondentes à categoria determinada pelo dano final. Se o dano final for 0, não marque PV.</li>
+<li><strong>Marque o ferimento:</strong> marque os PV correspondentes à categoria determinada pelo dano final. Para Dano Severo, aplique a perda progressiva de PV definida no Capítulo 7: 3 PV mais 1 PV por intervalo completo de 10 pontos de dano final acima do segundo limiar. Se o dano final for 0, não marque PV.</li>
 </ol>
 <p class="small">Um ataque com arma normalmente utiliza uma Ação Principal. Usos especiais, manobras, Reações e poderes que alterem essa regra precisam declarar isso expressamente.</p>
 </div>
@@ -494,6 +494,7 @@
 <h3>Proteção e primeiros socorros</h3>
 <ul>
 <li>Os Limiares de Dano são os correspondentes ao Caminho e à Sequência atual. Modificações específicas devem constar expressamente na descrição do efeito ou da fonte.</li>
+<li><strong>Dano Severo:</strong> causa a perda inicial de 3 PV, acrescida de 1 PV por intervalo completo de 10 pontos de dano final acima do segundo limiar. A classificação continua sendo Dano Severo; consulte o Capítulo 7 para a fórmula e os exemplos.</li>
 <li>Equipamentos mundanos de Proteção não concedem bônus numérico à Evasão; suas limitações e características narrativas estão descritas na tabela desta seção.</li>
 <li>Kit de primeiros socorros possui 3 utilizações. Estabilizar alguém sob o Relógio da Morte exige uma Ação Principal e um teste de 2d10 + INT + Medicina contra CD 10 + número de Ferimentos do alvo. Em caso de sucesso, o Relógio é encerrado, mas o alvo não recupera PV nem consciência. A consequência adicional de uma falha e o consumo de uma utilização do kit em caso de falha ainda aguardam definição.</li>
 </ul>
