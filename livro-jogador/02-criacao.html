@@ -144,6 +144,28 @@
     .pathway-stat { padding: 5px 6px; }
     .pathway-domains { padding-top: 6px; }
   }
+
+
+  /* Organização visual da seção de Especializações */
+  .specialization-section { margin: .75rem 0 1rem; }
+  .specialization-section .specialization-intro { margin: 0 0 .85rem; }
+  .specialization-section .specialization-acquisition,
+  .specialization-section .specialization-specificity,
+  .specialization-section .specialization-example { margin: .75rem 0; }
+  .specialization-section .specialization-acquisition p:last-child,
+  .specialization-section .specialization-specificity p:last-child,
+  .specialization-section .specialization-example p:last-child { margin-bottom: 0; }
+  .specialization-section .specialization-acquisition p + p { margin-top: .65rem; }
+  .specialization-section .specialization-other-examples {
+    margin-top: .7rem;
+    padding-top: .65rem;
+    border-top: 1px solid rgba(90, 75, 48, .18);
+  }
+  @media print {
+    .specialization-section .specialization-acquisition,
+    .specialization-section .specialization-specificity,
+    .specialization-section .specialization-example { break-inside: avoid; page-break-inside: avoid; }
+  }
 </style>
 </head>
 <body>
@@ -383,8 +405,7 @@
   funcional, e pode chegar a <strong>4 pontos</strong> durante a criação.
 </p>
 <h3>Categorias de Atributos</h3>
-<div class="box box-note">
-<div class="box-title">As três dimensões dos Atributos</div>
+
 <p>
     Os Atributos também são organizados pelas dimensões <strong>Potência</strong>,
     <strong>Refinamento</strong> e <strong>Resistência</strong>. Elas indicam,
@@ -484,11 +505,6 @@
     diferentes ações realizadas com a mesma Proficiência.
   </p>
 </div>
-<p>
-  As abordagens sugeridas nas tabelas ajudam a orientar a escolha do Atributo, mas não
-  são associações obrigatórias. Uma mesma Proficiência pode ser utilizada com Atributos
-  diferentes quando a abordagem justificar essa escolha.
-</p>
 <h3>Grupo de Talentos</h3>
 <p>
   Talentos representam aptidões e capacidades demonstradas na ação, no corpo e na
@@ -496,16 +512,16 @@
   expressão e influência.
 </p>
 <table>
-<thead><tr><th>Proficiência</th><th>Abordagem recomendada</th><th>Descrição</th></tr></thead>
+<thead><tr><th>Proficiência</th><th>Descrição</th></tr></thead>
 <tbody>
-<tr><td><strong>Acrobacia</strong></td><td>Destreza</td><td>Equilíbrio, cambalhotas, saltos controlados e manobras corporais em superfícies ou espaços difíceis.</td></tr>
-<tr><td><strong>Atletismo</strong></td><td>Força ou Vigor</td><td>Corrida, escalada, natação, saltos, travessias e esforço físico prolongado.</td></tr>
-<tr><td><strong>Empatia</strong></td><td>Raciocínio ou Autocontrole</td><td>Interpretar emoções, perceber mudanças de comportamento e compreender motivações, sem ler pensamentos ou descobrir automaticamente a verdade.</td></tr>
-<tr><td><strong>Furtividade</strong></td><td>Destreza</td><td>Ocultar a própria presença, mover-se silenciosamente, aproveitar cobertura e evitar ser percebido.</td></tr>
-<tr><td><strong>Intimidação</strong></td><td>Autocontrole ou Força</td><td>Ameaçar, coagir e impor respeito por meio de pressão, postura, autoridade ou demonstração de força.</td></tr>
-<tr><td><strong>Percepção</strong></td><td>Raciocínio ou Determinação</td><td>Notar detalhes do ambiente, identificar movimentos ou sinais incomuns, perceber riscos imediatos e manter atenção ao que acontece ao redor.</td></tr>
-<tr><td><strong>Performance</strong></td><td>Carisma ou Autocontrole</td><td>Atuação, música, dança, oratória, entretenimento e apresentações que buscam envolver ou prender a atenção de uma plateia.</td></tr>
-<tr><td><strong>Persuasão</strong></td><td>Carisma ou Manipulação</td><td>Convencer, negociar, argumentar e influenciar decisões por meio da conversa, de apelos ou de argumentos estratégicos.</td></tr>
+<tr><td><strong>Acrobacia</strong></td><td>Equilíbrio, cambalhotas, saltos controlados e manobras corporais em superfícies ou espaços difíceis.</td></tr>
+<tr><td><strong>Atletismo</strong></td><td>Corrida, escalada, natação, saltos, travessias e esforço físico prolongado.</td></tr>
+<tr><td><strong>Empatia</strong></td><td>Interpretar emoções, perceber mudanças de comportamento e compreender motivações, sem ler pensamentos ou descobrir automaticamente a verdade.</td></tr>
+<tr><td><strong>Furtividade</strong></td><td>Ocultar a própria presença, mover-se silenciosamente, aproveitar cobertura e evitar ser percebido.</td></tr>
+<tr><td><strong>Intimidação</strong></td><td>Ameaçar, coagir e impor respeito por meio de pressão, postura, autoridade ou demonstração de força.</td></tr>
+<tr><td><strong>Percepção</strong></td><td>Notar detalhes do ambiente, identificar movimentos ou sinais incomuns, perceber riscos imediatos e manter atenção ao que acontece ao redor.</td></tr>
+<tr><td><strong>Performance</strong></td><td>Atuação, música, dança, oratória, entretenimento e apresentações que buscam envolver ou prender a atenção de uma plateia.</td></tr>
+<tr><td><strong>Persuasão</strong></td><td>Convencer, negociar, argumentar e influenciar decisões por meio da conversa, de apelos ou de argumentos estratégicos.</td></tr>
 </tbody>
 </table>
 <h3>Grupo de Perícias</h3>
@@ -515,16 +531,16 @@
   concretas.
 </p>
 <table>
-<thead><tr><th>Proficiência</th><th>Abordagem recomendada</th><th>Descrição</th></tr></thead>
+<thead><tr><th>Proficiência</th><th>Descrição</th></tr></thead>
 <tbody>
-<tr><td><strong>Combate</strong></td><td>Força ou Destreza</td><td>Combate desarmado, técnicas corporais de confronto e manejo de armas de combate próximo. Também abrange armas arremessáveis, inclusive quando lançadas contra alvos à distância.</td></tr>
-<tr><td><strong>Etiqueta</strong></td><td>Inteligência ou Autocontrole</td><td>Conhecer e aplicar protocolos, costumes, hierarquias e códigos de conduta em ambientes sociais e institucionais.</td></tr>
-<tr><td><strong>Investigação</strong></td><td>Raciocínio ou Inteligência</td><td>Buscar e analisar pistas, examinar locais, comparar depoimentos, pesquisar registros e reconstruir acontecimentos.</td></tr>
-<tr><td><strong>Ofícios</strong></td><td>Manipulação ou Inteligência</td><td>Executar atividades técnicas e artesanais, fabricar, reparar, adaptar e manter objetos, ferramentas, mecanismos e produtos especializados.</td></tr>
-<tr><td><strong>Pontaria</strong></td><td>Destreza</td><td>Mira e precisão no uso de armas de longo alcance que disparam projéteis, incluindo armas de fogo, arcos, bestas e fundas. Não abrange armas arremessáveis manualmente, que utilizam Combate.</td></tr>
-<tr><td><strong>Prestidigitação</strong></td><td>Destreza</td><td>Realizar movimentos manuais discretos e precisos, manipular ou ocultar pequenos objetos, executar truques de mãos e praticar carteirismo ou furtos discretos; não se limita à magia de palco.</td></tr>
-<tr><td><strong>Sobrevivência</strong></td><td>Raciocínio ou Vigor</td><td>Orientar-se e permanecer vivo em ambientes hostis, obter alimento e água, rastrear, preparar abrigo e reconhecer riscos ambientais.</td></tr>
-<tr><td><strong>Subterfúgio</strong></td><td>Manipulação</td><td>Mentir, dissimular intenções, blefar, sustentar álibis e manter identidades ou histórias falsas sob questionamento.</td></tr>
+<tr><td><strong>Combate</strong></td><td>Combate desarmado, técnicas corporais de confronto e manejo de armas de combate próximo. Também abrange armas arremessáveis, inclusive quando lançadas contra alvos à distância.</td></tr>
+<tr><td><strong>Etiqueta</strong></td><td>Conhecer e aplicar protocolos, costumes, hierarquias e códigos de conduta em ambientes sociais e institucionais.</td></tr>
+<tr><td><strong>Investigação</strong></td><td>Buscar e analisar pistas, examinar locais, comparar depoimentos, pesquisar registros e reconstruir acontecimentos.</td></tr>
+<tr><td><strong>Ofícios</strong></td><td>Executar atividades técnicas e artesanais, fabricar, reparar, adaptar e manter objetos, ferramentas, mecanismos e produtos especializados.</td></tr>
+<tr><td><strong>Pontaria</strong></td><td>Mira e precisão no uso de armas de longo alcance que disparam projéteis, incluindo armas de fogo, arcos, bestas e fundas. Não abrange armas arremessáveis manualmente, que utilizam Combate.</td></tr>
+<tr><td><strong>Prestidigitação</strong></td><td>Realizar movimentos manuais discretos e precisos, manipular ou ocultar pequenos objetos, executar truques de mãos e praticar carteirismo ou furtos discretos; não se limita à magia de palco.</td></tr>
+<tr><td><strong>Sobrevivência</strong></td><td>Orientar-se e permanecer vivo em ambientes hostis, obter alimento e água, rastrear, preparar abrigo e reconhecer riscos ambientais.</td></tr>
+<tr><td><strong>Subterfúgio</strong></td><td>Mentir, dissimular intenções, blefar, sustentar álibis e manter identidades ou histórias falsas sob questionamento.</td></tr>
 </tbody>
 </table>
 <h3>Grupo de Conhecimentos</h3>
@@ -535,68 +551,81 @@
   ainda não tenha obtido.
 </p>
 <table>
-<thead><tr><th>Proficiência</th><th>Abordagem recomendada</th><th>Descrição</th></tr></thead>
+<thead><tr><th>Proficiência</th><th>Descrição</th></tr></thead>
 <tbody>
-<tr><td><strong>Ciências</strong></td><td>Inteligência ou Raciocínio</td><td>Química, física, biologia, matemática, engenharia e conhecimentos científicos aplicados ao mundo industrial do cenário.</td></tr>
-<tr><td><strong>História</strong></td><td>Inteligência</td><td>Épocas, povos, reinos, dinastias, guerras, personagens, tradições e transformações políticas e sociais.</td></tr>
-<tr><td><strong>Medicina</strong></td><td>Inteligência ou Raciocínio</td><td>Anatomia, doenças, ferimentos, diagnósticos, tratamentos, envenenamentos e procedimentos médicos.</td></tr>
-<tr><td><strong>Misticismo</strong></td><td>Inteligência</td><td>Tradições esotéricas, símbolos, fórmulas ritualísticas, entidades, artefatos selados e fenômenos sobrenaturais conhecidos pelo personagem.</td></tr>
-<tr><td><strong>Natureza</strong></td><td>Inteligência ou Raciocínio</td><td>Fauna, flora, ecossistemas, clima, habitats, recursos e perigos naturais, com foco na identificação e compreensão do ambiente.</td></tr>
-<tr><td><strong>Navegação</strong></td><td>Inteligência ou Raciocínio</td><td>Orientação terrestre e marítima, leitura de mapas e cartas náuticas, uso de bússolas e identificação de rotas por astros e referências geográficas.</td></tr>
-<tr><td><strong>Submundo</strong></td><td>Raciocínio ou Manipulação</td><td>Redes criminosas e clandestinas, gangues, contrabandistas, informantes, mercados ilegais, códigos de rua e relações entre facções marginais.</td></tr>
-<tr><td><strong>Teologia</strong></td><td>Inteligência</td><td>Religiões e instituições religiosas: doutrinas, textos sagrados, símbolos, ritos, hierarquias clericais, ordens, jurisdições e influência social e política das Igrejas.</td></tr>
+<tr><td><strong>Ciências</strong></td><td>Química, física, biologia, matemática, engenharia e conhecimentos científicos aplicados ao mundo industrial do cenário.</td></tr>
+<tr><td><strong>História</strong></td><td>Épocas, povos, reinos, dinastias, guerras, personagens, tradições e transformações políticas e sociais.</td></tr>
+<tr><td><strong>Medicina</strong></td><td>Anatomia, doenças, ferimentos, diagnósticos, tratamentos, envenenamentos e procedimentos médicos.</td></tr>
+<tr><td><strong>Misticismo</strong></td><td>Tradições esotéricas, símbolos, fórmulas ritualísticas, entidades, artefatos selados e fenômenos sobrenaturais conhecidos pelo personagem.</td></tr>
+<tr><td><strong>Natureza</strong></td><td>Fauna, flora, ecossistemas, clima, habitats, recursos e perigos naturais, com foco na identificação e compreensão do ambiente.</td></tr>
+<tr><td><strong>Navegação</strong></td><td>Orientação terrestre e marítima, leitura de mapas e cartas náuticas, uso de bússolas e identificação de rotas por astros e referências geográficas.</td></tr>
+<tr><td><strong>Submundo</strong></td><td>Redes criminosas e clandestinas, gangues, contrabandistas, informantes, mercados ilegais, códigos de rua e relações entre facções marginais.</td></tr>
+<tr><td><strong>Teologia</strong></td><td>Religiões e instituições religiosas: doutrinas, textos sagrados, símbolos, ritos, hierarquias clericais, ordens, jurisdições e influência social e política das Igrejas.</td></tr>
 </tbody>
 </table>
 <h3>Especializações</h3>
-<p>
-  Uma especialização representa um <strong>campo específico de conhecimento, técnica,
-  prática ou experiência</strong> desenvolvido pelo personagem. Ela não é uma
-  Proficiência separada, não recebe pontos próprios e não fica vinculada a uma única
-  Proficiência ou categoria de teste: pode contribuir para ações diferentes quando sua
-  aplicação for direta e claramente demonstrável.
-</p>
-<p>
-  Cada personagem recebe <strong>uma especialização inicial durante a criação</strong>.
-  O jogador deve discuti-la com o Mestre para definir um campo coerente com sua história,
-  ocupação e experiências. Cada especialização estabelece uma <strong>Âncora de Reconhecimento própria</strong>,
-  que concede +1 nos testes de Lucidez enquanto o personagem mantiver coerência com a
-  competência e com a experiência que ela representa. Especializações adicionais
-  concedidas pelo Mestre após grandes feitos ou momentos memoráveis da campanha também
-  estabelecem novas Âncoras de Reconhecimento, sujeitas à mesma condição de coerência.
-</p>
-<div class="box box-note">
-<div class="box-title">A especialização deve ser específica</div>
-<p>
-    A especialização precisa identificar uma área delimitada de conhecimento,
-    técnica ou prática. Termos amplos como <strong>Medicina</strong>,
-    <strong>Investigação</strong>, <strong>Misticismo</strong> ou
-    <strong>Combate</strong> não são específicos o bastante. Prefira campos como
-    <strong>Cirurgia de Campo</strong>, <strong>Toxicologia</strong>,
-    <strong>Documentoscopia</strong>, <strong>Cartografia Costeira</strong>,
-    <strong>Falsificação de Documentos</strong>, <strong>História da Nobreza</strong>
-    ou <strong>Rituais de Proteção</strong>.
+<div class="specialization-section">
+  <p class="specialization-intro">
+    Uma especialização representa um <strong>campo específico de conhecimento, técnica,
+    prática ou experiência</strong> desenvolvido pelo personagem. Ela não é uma
+    Proficiência separada, não recebe pontos próprios e não fica vinculada a uma única
+    Proficiência ou categoria de teste: pode contribuir para ações diferentes quando sua
+    aplicação for direta e claramente demonstrável.
   </p>
+
+  <div class="box box-rule specialization-acquisition">
+    <div class="box-title">Obtenção e Âncora de Reconhecimento</div>
+    <p>
+      Cada personagem recebe <strong>uma especialização inicial durante a criação</strong>.
+      O jogador deve discuti-la com o Mestre para definir um campo coerente com sua história,
+      ocupação e experiências.
+    </p>
+    <p>
+      Cada especialização estabelece uma <strong>Âncora de Reconhecimento própria</strong>,
+      que concede <strong>+1 nos testes de Lucidez</strong> enquanto o personagem mantiver
+      coerência com a competência e com a experiência que ela representa. Especializações
+      adicionais concedidas pelo Mestre após grandes feitos ou momentos memoráveis da campanha
+      também estabelecem novas Âncoras de Reconhecimento, sujeitas à mesma condição de coerência.
+    </p>
+  </div>
+
+  <div class="box box-note specialization-specificity">
+    <div class="box-title">Escolha um campo específico</div>
+    <p>
+      A especialização precisa identificar uma área delimitada de conhecimento, técnica ou
+      prática. Termos amplos como <strong>Medicina</strong>, <strong>Investigação</strong>,
+      <strong>Misticismo</strong> ou <strong>Combate</strong> não são específicos o bastante.
+      Prefira campos como <strong>Cirurgia de Campo</strong>, <strong>Toxicologia</strong>,
+      <strong>Documentoscopia</strong>, <strong>Cartografia Costeira</strong>,
+      <strong>Falsificação de Documentos</strong>, <strong>História da Nobreza</strong> ou
+      <strong>Rituais de Proteção</strong>.
+    </p>
+  </div>
+
+  <div class="box box-example specialization-example">
+    <div class="box-title">Exemplo de escolha e aplicação</div>
+    <p>
+      Um personagem que investiga uma substância venenosa encontrada em uma planta
+      desconhecida pode ter <strong>Botânica Medicinal</strong> como especialização
+      para identificar a espécie ou <strong>Toxicologia</strong> para compreender os
+      efeitos da substância. A escolha deve refletir a experiência específica que o
+      personagem desenvolveu. As regras para aplicar o bônus de uma especialização
+      estão no <strong>Capítulo 3 — Atributos, Proficiências e Sistema de Testes</strong>.
+    </p>
+    <p class="specialization-other-examples">
+      <strong>Outros exemplos:</strong> Caligrafia de Arquivos Oficiais, Anatomia Forense,
+      Herbologia Medicinal, Rastreamento Urbano, Identificação de Selos e Lacres,
+      Astrologia Natal, Liturgia das Igrejas Ortodoxas, Manutenção de Autômatos e
+      Criptografia de Correspondências.
+    </p>
+  </div>
 </div>
-<div class="box box-example">
-<div class="box-title">Exemplo de escolha de especialização</div>
-<p>
-    Um personagem que investiga uma substância venenosa encontrada em uma planta
-    desconhecida pode ter <strong>Botânica Medicinal</strong> como especialização
-    para identificar a espécie ou <strong>Toxicologia</strong> para compreender os
-    efeitos da substância. A escolha deve refletir a experiência específica que o
-    personagem desenvolveu. As regras para aplicar o bônus de uma especialização
-    estão no <strong>Capítulo 3 — Atributos, Proficiências e Sistema de Testes</strong>.
-  </p>
-</div>
-<ul>
-<li><strong>Outros exemplos:</strong> Caligrafia de Arquivos Oficiais, Anatomia Forense, Herbologia Medicinal, Rastreamento Urbano, Identificação de Selos e Lacres, Astrologia Natal, Liturgia das Igrejas Ortodoxas, Manutenção de Autômatos e Criptografia de Correspondências.</li>
-</ul>
 <div class="box box-rule">
 <div class="box-title">Regras de Distribuição de Proficiências</div>
 <ul>
 <li>Nenhuma Proficiência pode exceder <strong>3</strong> durante a distribuição inicial.</li>
 <li>Os dois pontos concedidos pelo Antecedente são aplicados depois da distribuição inicial. Cada Proficiência pode chegar a 4 por meio desses pontos, mas nenhum deles pode elevá-la acima de 4.</li>
-<li>O Mestre escolhe o Atributo de acordo com a abordagem descrita pelo jogador. Quando a tabela apresenta duas opções, utiliza-se aquela que melhor representa a forma como a ação é realizada.</li>
+<li>O Mestre escolhe o Atributo de acordo com a abordagem descrita pelo jogador e com a forma como a ação é realizada.</li>
 </ul>
 </div>
 <div class="box box-example">
@@ -652,13 +681,15 @@
   Sequência 9, conforme apresentados no cartão do Caminho. A Evasão determina o valor
   que os ataques precisam igualar ou superar para acertar o personagem; os Limiares definem
   quando o dano passa de Menor para Maior e de Maior para Severo. Para as Sequências
-  seguintes, consulte os valores correspondentes no <strong>Capítulo 5</strong>. Na criação, a Espiritualidade atual e a máxima
-  começam iguais ao valor indicado no cartão do Caminho.
+  seguintes, consulte os valores correspondentes no <strong>Capítulo 5</strong>.
 </p>
 <p>
   Além desses valores, a escolha do Caminho também concede ao personagem as
-  <strong>cartas de Poderes Beyonder disponíveis para a Sequência 9 correspondente</strong>.
-  A quantidade de poderes não é fixa e varia conforme o Caminho e a Sequência. As cartas disponíveis para cada etapa estão descritas no <strong>Capítulo 5 — Sequências &amp; Poderes</strong>; consulte esse capítulo para conhecer os efeitos, custos e condições de uso dos poderes correspondentes ao personagem.
+  <strong>cartas de Poderes Beyonder disponíveis para a Sequência 9 correspondente e três
+  Manifestações de Domínio que estejam na lista do Caminho</strong>. As cartas disponíveis
+  para cada etapa estão descritas no <strong>Capítulo 5 — Sequências &amp; Poderes</strong>;
+  consulte esse capítulo para conhecer os efeitos, custos e condições de uso dos poderes
+  correspondentes ao personagem.
 </p>
 <div class="box box-rule" id="manifestacoes-iniciais">
   <div class="box-title">Manifestações de Domínio iniciais</div>
