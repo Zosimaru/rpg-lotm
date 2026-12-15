@@ -123,36 +123,25 @@ body h6 {
 </blockquote>
 
 <p>
-  Este capítulo explica como utilizar os <strong>Atributos</strong> e as
-  <strong>Proficiências</strong> da ficha, como resolver testes e como calcular as
-  estatísticas derivadas do personagem. As regras seguem a estrutura de criação
-  apresentada no Capítulo 2: nove Atributos e <strong>24 Proficiências</strong>,
-  divididas em oito Talentos, oito Perícias e oito Conhecimentos, além de testes com
-  <span class="dice">1d20 para ataques e 2d10 para os demais testes</span>, bônus totais e Classe de Dificuldade (CD).
+  Os <strong>Atributos</strong> representam as capacidades fundamentais do personagem,
+  definindo suas aptidões físicas, mentais e espirituais. As <strong>Proficiências</strong>
+  complementam essas capacidades, refletindo seus conhecimentos, treinamentos e experiências.
+  Este capítulo apresenta como utilizar os 9 Atributos e as <strong>24 Proficiências</strong>
+  da ficha, organizadas em 8 Talentos, 8 Perícias e 8 Conhecimentos, além de explicar o cálculo
+  das estatísticas derivadas do personagem.
 </p>
-
 <p>
-  Os valores registrados na ficha são os <strong>Pontos</strong> de cada Atributo e
-  Proficiência. Todo teste utiliza os bônus derivados desses valores, nunca os Pontos
-  brutos, salvo quando uma regra solicitar expressamente seu uso. Nas fórmulas, os
-  Atributos aparecem por suas siglas em maiúsculas (FOR, DES, VIG, CAR, MAN, ACO, INT,
-  RAC e DET), e as Proficiências pelo nome completo. Por exemplo,
-  <strong>Pontos.(DES) = 3</strong> fornece <strong>bônus de DES = +1</strong>.
+  O <strong>Sistema de Testes</strong> determina como essas capacidades são aplicadas para
+  resolver ações cujos resultados sejam incertos. Os ataques utilizam <strong>1d20</strong>,
+  enquanto os testes de Atributo, Lucidez e Resistência utilizam <strong>2d10</strong>,
+  somando os bônus pertinentes e comparando o resultado com a Dificuldade. Ao longo do capítulo,
+  são apresentadas as fórmulas e condições de cada modalidade de teste. É importante distinguir
+  os Pontos registrados na ficha dos bônus derivados: salvo quando uma regra determinar
+  expressamente o contrário, os testes utilizam os bônus, nunca os Pontos brutos. Nas fórmulas,
+  os Atributos são identificados por suas siglas (FOR, DES, VIG, CAR, MAN, ACO, INT, RAC e DET),
+  enquanto as Proficiências são representadas por seus nomes completos (Acrobacia, Ciências,
+  Etiqueta etc.).
 </p>
-
-<div class="box box-note">
-  <div class="box-title">Compatibilidade com a ficha</div>
-  <p>
-    A ficha atual possui nove Atributos e 24 Proficiências, divididas em três grupos de oito.
-    <strong>Talentos:</strong> Acrobacia, Atletismo, Empatia, Furtividade, Intimidação, Percepção,
-    Performance e Persuasão. <strong>Perícias:</strong> Combate, Etiqueta, Investigação, Ofícios,
-    Pontaria, Prestidigitação, Sobrevivência e Subterfúgio. <strong>Conhecimentos:</strong> Ciências,
-    História, Medicina, Misticismo, Natureza, Navegação, Submundo e Teologia. Quando uma
-    ação não corresponder diretamente a uma descrição, o Mestre escolhe a Proficiência
-    mais próxima da abordagem apresentada pelo jogador; não é necessário criar uma
-    Proficiência nova para cada atividade específica.
-  </p>
-</div>
 
 <div class="box box-rule">
   <div class="box-title">Resumo das Seções</div>
@@ -1413,29 +1402,51 @@ body h6 {
 
 <div class="box box-note">
   <div class="box-title">Categorias de ferimento e marcação de PV</div>
-  <p>Depois de determinar a categoria do dano, marque os Pontos de Vida correspondentes:</p>
+  <p>
+    Depois de determinar o dano final e compará-lo aos Limiares de Dano do alvo, marque
+    os Pontos de Vida correspondentes à categoria do ferimento:
+  </p>
   <table>
-    <thead><tr><th>Categoria</th><th>PV marcados</th></tr></thead>
+    <thead><tr><th>Categoria</th><th>PV perdidos</th></tr></thead>
     <tbody>
       <tr><td>Dano Menor</td><td>1 PV</td></tr>
       <tr><td>Dano Maior</td><td>2 PV</td></tr>
-      <tr><td>Dano Severo</td><td>3 PV</td></tr>
+      <tr><td>Dano Severo</td><td>3 PV, acrescidos de +1 para cada intervalo completo de 10 pontos de dano acima do segundo limiar.</td></tr>
     </tbody>
   </table>
+  <p>
+    <strong>Progressão do Dano Severo:</strong> os 3 PV são a perda inicial dessa categoria,
+    não um limite máximo. Quando o dano final alcançar ou superar o segundo limiar (L2),
+    continue classificando o ferimento como <strong>Dano Severo</strong>. Para calcular os PV
+    perdidos, some 1 PV adicional para cada grupo completo de 10 pontos pelos quais o dano
+    final exceder L2. Um excesso inferior a 10 pontos não acrescenta PV.
+  </p>
+  <p style="text-align:center;">
+    <strong>PV perdidos = 3 + ⌊(D − L2) / 10⌋</strong>
+  </p>
+  <p>
+    Nessa fórmula, <strong>D</strong> é o dano final após Resistência, Vulnerabilidade,
+    Imunidade e quaisquer outros ajustes aplicáveis; <strong>L2</strong> é o segundo
+    Limiar de Dano do alvo. Considere somente intervalos completos de 10 pontos.
+  </p>
 </div>
 
 <div class="box box-example">
-  <div class="box-title">Exemplo — Vidente na Sequência 9</div>
+  <div class="box-title">Exemplos — aplicação dos limiares</div>
   <p>
-    Um Vidente na Sequência 9 possui Limiares de Dano <strong>8/13</strong>. Assim,
-    um ataque que cause 7 pontos de dano provoca Dano Menor; com 8 pontos, provoca
-    Dano Maior; com 13 pontos, provoca Dano Severo. O primeiro limiar é inclusivo:
-    ao alcançá-lo, o ferimento já passa para Dano Maior. Para outra Sequência, utilize
-    os valores específicos definidos para o Caminho naquela etapa.
+    Um Vidente na Sequência 9 possui Limiares de Dano <strong>8/13</strong>. Um ataque
+    que cause 7 pontos de dano provoca Dano Menor e marca 1 PV; com 8 pontos, provoca
+    Dano Maior e marca 2 PV; com 13 pontos, provoca Dano Severo e marca 3 PV. O primeiro
+    limiar é inclusivo: ao alcançá-lo, o ferimento já passa para Dano Maior.
   </p>
   <p>
-    Se o personagem receber 6 pontos de dano, o resultado será Dano Menor e ele marcará
-    1 PV. Se receber 8 pontos, marcará 2 PV; com 13 pontos, marcará 3 PV.
+    A perda de PV por Dano Severo pode ultrapassar 3. Considere outro personagem com
+    Limiares de Dano <strong>15/31</strong>: se sofrer 41 pontos de dano final, continuará
+    recebendo a classificação de Dano Severo, mas perderá <strong>4 PV</strong>, pois o
+    dano excedeu o segundo limiar em um intervalo completo de 10 pontos. Se sofrer
+    54 pontos, perderá <strong>5 PV</strong>, pois há dois intervalos completos de 10 pontos
+    acima de 31. Com 40 pontos, ainda perderia 3 PV, pois o excesso sobre L2 seria de apenas
+    9 pontos.
   </p>
 </div>
 
@@ -1491,6 +1502,7 @@ body h6 {
         <div class="quickref-rows">
           <div class="quickref-row"><span class="quickref-label">Evasão</span><span class="quickref-value">Valor definido pelo Caminho e pela Sequência atual, conforme a tabela do Capítulo 5; fontes específicas podem modificá-lo quando indicarem expressamente.</span></div>
           <div class="quickref-row"><span class="quickref-label">Limiares de Dano</span><span class="quickref-value">Utilize os valores correspondentes ao Caminho e à Sequência atual; efeitos específicos podem modificá-los quando indicados.</span></div>
+          <div class="quickref-row"><span class="quickref-label">Dano Severo</span><span class="quickref-value">3 PV +1 para cada intervalo completo de 10 pontos de dano final acima do segundo limiar; a categoria continua sendo Severo.</span></div>
           <div class="quickref-row"><span class="quickref-label">Velocidade inicial</span><span class="quickref-value">9 metros</span></div>
         </div>
       </section>
