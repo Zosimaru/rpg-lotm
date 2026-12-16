@@ -106,7 +106,7 @@
 </blockquote>
 
 <div class="intro-panel">
-  <p>Em <strong>Senhor dos Mistérios RPG</strong>, um conflito não se limita à violência: uma negociação, um interrogatório ou uma disputa de vontades podem ser tão decisivos quanto enfrentar um monstro. Este capítulo apresenta a estrutura de Foco e resolução de ações usada nesses confrontos, além das regras específicas para ataques, ferimentos, proteção, condições e poderes Beyonder. <strong>Testes de ataque que exigem acertar diretamente um alvo usam 1d20; resistências, manobras e os demais testes continuam utilizando 2d10</strong>, conforme o Capítulo 3.</p>
+  <p>Em <strong>Senhor dos Mistérios RPG</strong>, um conflito não se limita à violência: uma negociação, um interrogatório ou uma disputa de vontades podem ser tão decisivos quanto enfrentar um monstro. Este capítulo apresenta a estrutura de Foco e resolução de ações usada nesses confrontos, além das regras específicas para ataques, ferimentos, proteção, condições e poderes Beyonder. <strong>O sistema possui quatro tipos de teste: Ataque (1d20), Habilidade (2d10), Lucidez (2d10) e Resistência (2d10)</strong>, conforme o Capítulo 3. Nos conflitos, ataques diretos são Testes de Ataque; manobras e disputas de capacidades são normalmente Testes de Habilidade; efeitos que precisam ser suportados exigem Testes de Resistência. Testes de Lucidez seguem sua regra própria quando forem exigidos.</p>
 </div>
 
 <nav class="toc" aria-label="Sumário do capítulo">
@@ -136,6 +136,8 @@
 <p>Estes termos identificam quem participa do conflito e como as oportunidades de agir são organizadas.</p>
 <div class="two-col">
   <div class="mini-card"><strong>Conflito</strong><br>Situação em que objetivos, interesses ou vontades se opõem e podem produzir consequências relevantes. Pode envolver negociação, interrogatório, disputa social, confronto físico ou ameaça sobrenatural.</div>
+  <div class="mini-card"><strong>Cena</strong><br>Unidade contínua da narrativa concentrada em uma situação específica: o que está acontecendo, quem está envolvido e qual questão imediata está em foco. Uma cena começa quando essa situação passa a ser acompanhada em jogo e termina quando sua questão central se resolve, os personagens se afastam dela ou uma mudança significativa de tempo, lugar, participantes ou objetivo estabelece uma nova situação. A cena não tem duração fixa e não é definida pela quantidade de rolagens ou turnos. Pode envolver exploração, interação, investigação, viagem ou conflito; nem toda cena exige testes ou regras de combate.</div>
+  <div class="mini-card"><strong>Sessão</strong><br>Encontro de jogo em que os participantes se reúnem para jogar. Uma sessão pode conter várias cenas, e uma cena pode continuar em outra sessão se a mesma situação permanecer em andamento. Sessão e cena não são a mesma unidade: limites de recompensa expressos por sessão são contados por encontro de jogo, não pelo número de cenas.</div>
   <div class="mini-card"><strong>Jogador</strong><br>Pessoa que participa da mesa e toma decisões por um dos lados envolvidos no conflito. Cada jogador pode receber o Foco até duas vezes por ciclo, respeitando as regras de transferência.</div>
   <div class="mini-card"><strong>Ameaça</strong><br>Oponente, criatura, grupo ou força conduzida pelo Mestre que cria obstáculos ou riscos aos jogadores. Cada ameaça controlada separadamente conta como um participante distinto.</div>
   <div class="mini-card"><strong>Participantes</strong><br>Conjunto formado pelos jogadores e pelas ameaças que podem receber o Foco e agir durante o conflito.</div>
@@ -150,6 +152,13 @@
   
   
 </div>
+<p>
+  Uma <strong>Cena</strong> pode conter um conflito inteiro, apenas parte dele ou nenhum
+  conflito. Quando as regras de conflito são ativadas, os <strong>Turnos</strong> e os
+  <strong>Ciclos de conflito</strong> organizam as ações dentro dessa situação; eles não
+  determinam, por si só, quando a Cena começa ou termina. Uma mudança de turno ou o
+  encerramento de um ciclo não cria automaticamente uma nova Cena.
+</p>
 <p>O <strong>Foco</strong> alterna as oportunidades de agir entre jogadores e ameaças, sem uma ordem pré-definida. Os turnos são organizados em <strong>ciclos de conflito</strong>. Normalmente, o ciclo se encerra com um turno de ameaça depois que todos os jogadores tiverem recebido o Foco ao menos uma vez. Quando uma ação favorece as ameaças, o Foco passa ao Mestre ao final do turno do jogador. <strong>Fichas de Interrupção</strong> permitem inserir ameaças ou autorizar um segundo turno de uma ameaça.</p>
 
 <div class="rule-box">
@@ -315,7 +324,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 <ul>
   <li>A distância que o participante pode percorrer normalmente durante o turno é determinada por sua <strong>Velocidade</strong>, salvo alteração concedida por Atributo, poder, condição ou equipamento.</li>
   <li>O deslocamento disponível pode ser dividido antes e depois da Ação Principal, mas não aumenta apenas por ser descrito como parte dela. Percorrer uma distância maior, atravessar uma área perigosa ou alcançar uma posição difícil pode exigir outro teste ou permitir que uma ameaça intervenha.</li>
-  <li>Terreno difícil reduz pela metade a distância percorrida em um mesmo movimento. Obstáculos, escaladas e travessias perigosas podem exigir testes de Atributo e Proficiência.</li>
+  <li>Terreno difícil reduz pela metade a distância percorrida em um mesmo movimento. Obstáculos, escaladas e travessias perigosas podem exigir Testes de Habilidade, utilizando Atributo e, quando pertinente, Proficiência.</li>
   <li>Levantar-se quando estiver Derrubado consome metade da <strong>Velocidade do Personagem</strong>, mas não exige uma Ação Principal separada.</li>
 </ul>
 
@@ -365,7 +374,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 
 <section id="ataques">
 <h2>4. Ataques</h2>
-<p>Os testes de ataque não seguem uma combinação universal de Atributo e Proficiência. Eles são definidos pela <strong>fonte que realiza o ataque</strong>, como uma arma, uma técnica ou um poder Beyonder. A descrição da fonte determina quais Atributos e Proficiências compõem o teste; quando a finalidade for acertar diretamente o alvo, a resolução é sempre <strong>1d20 contra a Evasão</strong>. Efeitos que peçam uma resistência, uma disputa ou outro teste próprio não são testes de ataque e conservam a resolução em 2d10. Nas fórmulas, os Atributos são indicados por suas siglas em maiúsculas (FOR, DES, VIG, CAR, MAN, ACO, INT, RAC e DET), e as Proficiências por seus nomes completos. Esses termos representam bônus derivados dos Pontos registrados na ficha, não os Pontos brutos.</p>
+<p>Os testes de ataque não seguem uma combinação universal de Atributo e Proficiência. Eles são definidos pela <strong>fonte que realiza o ataque</strong>, como uma arma, uma técnica ou um poder Beyonder. A descrição da fonte determina quais Atributos e Proficiências compõem o teste; quando a finalidade for acertar diretamente o alvo, a resolução é sempre um <strong>Teste de Ataque com 1d20 contra a Evasão</strong>. Quando o efeito exigir que o alvo suporte ou resista a uma consequência, utiliza-se um <strong>Teste de Resistência com 2d10</strong>. Disputas de capacidades e manobras que não exijam resistência contra um efeito são normalmente <strong>Testes de Habilidade com 2d10</strong>. Nas fórmulas, os Atributos são indicados por suas siglas em maiúsculas (FOR, DES, VIG, CAR, MAN, ACO, INT, RAC e DET), e as Proficiências por seus nomes completos. Esses termos representam bônus derivados dos Pontos registrados na ficha, não os Pontos brutos.</p>
 <div class="rule-box">
   <div class="box-title">Regra dos testes de ataque — 1d20</div>
   <p>Quando uma arma, técnica ou poder exigir que o usuário acerte diretamente um alvo, realize um teste de ataque: <strong>1d20 + Atributo + Proficiência + Bônus aplicáveis ≥ Evasão do alvo</strong>. A fonte do ataque determina a combinação de Atributo e Proficiência. A mesma regra vale para personagens jogadores e ameaças controladas pelo Mestre.</p>
@@ -376,7 +385,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
   </ul>
   <p>A seleção do d20 ocorre antes de verificar 1 ou 20 natural. Apenas o dado mantido determina o resultado crítico.</p>
 </div>
-<p>Considere ataque a ação ofensiva cuja finalidade seja acertar diretamente um alvo, causando dano ou aplicando um efeito que dependa desse acerto. Um poder que imponha ao alvo um teste de resistência, ou que resolva uma disputa, não exige por isso um teste de ataque: o alvo continua utilizando 2d10. Agarrar, empurrar, derrubar, desarmar, imobilizar e outras manobras conservam suas regras próprias e não se tornam ataques automaticamente.</p>
+<p>Considere Ataque a ação ofensiva cuja finalidade seja acertar diretamente um alvo, causando dano ou aplicando um efeito que dependa desse acerto. Um poder que imponha ao alvo um Teste de Resistência não exige por isso uma rolagem de ataque: o alvo utiliza 2d10 com a fórmula de Resistência. Quando uma disputa opuser diretamente as capacidades dos participantes, utilizam-se Testes de Habilidade disputados com 2d10. Agarrar, empurrar, derrubar, desarmar, imobilizar e outras manobras conservam suas regras próprias e, quando não indicarem outro procedimento, são resolvidas como Testes de Habilidade; não se tornam ataques automaticamente.</p>
 
 <h3>Exemplos de testes definidos pela fonte</h3>
 <table>
@@ -400,8 +409,8 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 <p>O texto de cada poder deve indicar o teste utilizado e como seu efeito é resolvido:</p>
 <ul>
   <li><strong>Ataque direto contra Evasão:</strong> quando o poder precisar acertar diretamente o alvo, o usuário rola <strong>1d20 + Atributo + Proficiência + Bônus aplicáveis</strong>. Se o total igualar ou superar a Evasão, o ataque acerta. 20 natural é acerto crítico automático e dobra os dados de dano; 1 natural é falha automática.</li>
-  <li><strong>Resistência contra CD:</strong> quando o poder permitir que o alvo resista ao efeito, o alvo faz um teste com <strong>2d10 + um entre VIG, ACO ou DET + outro Atributo apropriado + Bônus aplicáveis</strong>, conforme o Capítulo 3. Se igualar ou superar a CD, resiste ao efeito. Isso não é uma rolagem de ataque.</li>
-  <li><strong>Teste disputado:</strong> quando o poder opuser diretamente o usuário e o alvo por uma disputa de capacidades ou manobra, ambos rolam os testes indicados com <strong>2d10</strong> e comparam os resultados. Não há críticos automáticos em testes disputados.</li>
+  <li><strong>Teste de Resistência contra CD:</strong> quando o poder permitir que o alvo resista ao efeito, o alvo faz um Teste de Resistência com <strong>2d10 + um entre VIG, ACO ou DET + outro Atributo apropriado + Bônus aplicáveis</strong>, sem Proficiência, conforme o Capítulo 3. Se igualar ou superar a CD, resiste ao efeito. Isso não é uma rolagem de ataque.</li>
+  <li><strong>Teste de Habilidade disputado:</strong> quando o poder opuser diretamente o usuário e o alvo por uma disputa de capacidades ou manobra, ambos realizam os Testes de Habilidade indicados com <strong>2d10</strong> e comparam os resultados. Não há críticos automáticos em testes disputados.</li>
 </ul>
 <p>O poder deve indicar seu dano, tipo de dano, alcance, alvos, duração, custo e consequências de sucesso ou falha. Não se presume que todo poder seja um ataque ou que todo efeito possa ser evitado com Evasão.</p>
 </section>
@@ -410,7 +419,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 <h2>5. Resistência a Poderes</h2>
 <p>Os efeitos podem ser classificados como corporais, mentais ou espirituais. Essas categorias descrevem a natureza do poder; não são estatísticas separadas nem possuem bônus universais próprios.</p>
 <div class="rule-box">
-  <div class="box-title">Teste de resistência</div>
+  <div class="box-title">Teste de Resistência (2d10)</div>
   <span class="formula">2d10 + (VIG, ACO ou DET) + outro Atributo apropriado + Bônus aplicáveis ≥ CD</span>
 </div>
 <table>
@@ -421,7 +430,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
     <tr><td data-label="Natureza do efeito"><strong>Espiritual</strong></td><td data-label="Abordagens possíveis">ACO ou DET para preservar a própria vontade; o segundo Atributo deve refletir a capacidade específica necessária para resistir à influência.</td><td data-label="Exemplos">Maldições, possessão, drenagem espiritual e ataques à alma.</td></tr>
   </tbody>
 </table>
-<p class="note-box">Todo Teste de Resistência utiliza dois Atributos: um deles deve ser obrigatoriamente VIG, ACO ou DET; o segundo é escolhido conforme a natureza do efeito. Testes de Resistência utilizam exclusivamente Atributos e nunca recebem bônus de Proficiência. A fonte deve indicar a combinação sempre que possível; se não indicar, o Mestre define a combinação apropriada, mantendo a exigência do primeiro Atributo. A rolagem segue as regras gerais do Capítulo 3.</p>
+<p class="note-box">Todo Teste de Resistência utiliza exatamente dois Atributos: um deles deve ser obrigatoriamente VIG, ACO ou DET; o segundo é escolhido conforme a natureza do efeito. Testes de Resistência utilizam exclusivamente Atributos e nunca recebem bônus de Proficiência. A fonte deve indicar a combinação sempre que possível; se não indicar, o Mestre define a combinação apropriada, mantendo a exigência do primeiro Atributo. A rolagem segue as regras gerais do Capítulo 3.</p>
 </section>
 
 <section id="dano">
@@ -635,7 +644,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
     <tr><td data-label="Condição"><strong>Cego</strong></td><td data-label="Impacto mecânico">Não pode ver e falha automaticamente em testes que dependam exclusivamente da visão. Seus ataques recebem <strong>Desvantagem</strong>, e ataques contra ele recebem <strong>Vantagem</strong>.</td></tr>
     <tr><td data-label="Condição"><strong>Derrubado</strong></td><td data-label="Impacto mecânico">Seus ataques recebem <strong>Desvantagem</strong>. Ataques corpo a corpo contra ele recebem <strong>Vantagem</strong> quando o atacante está a até 1,5 m; a distâncias maiores, recebem <strong>Desvantagem</strong>. Pode rastejar, gastando o dobro do deslocamento, ou gastar metade da Velocidade para se levantar. Se sua Velocidade for 0, não pode se levantar.</td></tr>
     <tr><td data-label="Condição"><strong>Enfeitiçado</strong></td><td data-label="Impacto mecânico">Não pode atacar a fonte do encantamento nem escolhê-la como alvo de poderes ou efeitos que causem dano diretamente. A fonte recebe <strong>Vantagem</strong> em testes de interação social dirigidos ao participante enfeitiçado.</td></tr>
-    <tr><td data-label="Condição"><strong>Envenenado</strong></td><td data-label="Impacto mecânico">Tem <strong>Desvantagem</strong> em testes de Atributo e Proficiência e em testes de ataque. Dano contínuo, agravamento e duração dependem da substância, criatura ou poder responsável.</td></tr>
+    <tr><td data-label="Condição"><strong>Envenenado</strong></td><td data-label="Impacto mecânico">Tem <strong>Desvantagem</strong> em Testes de Habilidade (que utilizam Atributos e/ou Proficiências) e em Testes de Ataque. Dano contínuo, agravamento e duração dependem da substância, criatura ou poder responsável.</td></tr>
     <tr><td data-label="Condição"><strong>Exaustão</strong></td><td data-label="Impacto mecânico">Acumula até <strong>6 níveis</strong>. Cada nível reduz em 2 o resultado final de todos os testes e em 1,5 m a <strong>Velocidade do Personagem</strong>, até o mínimo de 0. Ao atingir 6 níveis, o participante morre. Um Descanso Completo remove 1 nível, salvo indicação diferente da fonte.</td></tr>
     <tr><td data-label="Condição"><strong>Impedido</strong></td><td data-label="Impacto mecânico">Sua <strong>Velocidade é reduzida a 0</strong> e não pode ser aumentada. Seus ataques recebem <strong>Desvantagem</strong>, ataques contra ele recebem <strong>Vantagem</strong> e seus testes de resistência baseados em Destreza recebem <strong>Desvantagem</strong>.</td></tr>
     <tr><td data-label="Condição"><strong>Incapacitado</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>. Sua Concentração é encerrada e ele não pode falar. A condição, por si só, não reduz sua Velocidade nem impede o deslocamento.</td></tr>
@@ -690,7 +699,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 </div>
 <p>Um participante estabilizado que ainda esteja com 0 PV ou menos permanece Inconsciente. Se receber dano novamente, perde a estabilização e inicia um novo Relógio da Morte com os marcadores iniciais de seu nível atual de Ferido. O dano recebido nessa situação concede imediatamente 1 marcador do Relógio da Morte, além dos marcadores iniciais.</p>
 <h3>Estabilização com Kit de Primeiros Socorros</h3>
-<p>Utilizar um Kit de Primeiros Socorros para estabilizar um participante sob o Relógio da Morte exige uma <strong>Ação Principal</strong> e um teste de <strong>2d10 + INT + Medicina</strong>, contra <strong>CD 10 + número de Ferimentos do alvo</strong>. Em caso de sucesso, o alvo é estabilizado: o Relógio da Morte é encerrado, mas seus PV não são restaurados e ele permanece Inconsciente enquanto estiver com 0 PV ou menos.</p>
+<p>Utilizar um Kit de Primeiros Socorros para estabilizar um participante sob o Relógio da Morte exige uma <strong>Ação Principal</strong> e um <strong>Teste de Habilidade</strong> com <strong>2d10 + INT + Medicina</strong>, contra <strong>CD 10 + número de Ferimentos do alvo</strong>. Em caso de sucesso, o alvo é estabilizado: o Relógio da Morte é encerrado, mas seus PV não são restaurados e ele permanece Inconsciente enquanto estiver com 0 PV ou menos.</p>
 <p class="small"><strong>Pendente de definição:</strong> a consequência adicional de uma falha e se a tentativa consome uma utilização do kit ainda não foram especificadas.</p>
 
 <h3>Outras formas de recuperação</h3>
@@ -713,7 +722,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
 
 <h3>Concentração</h3>
 <p>Um participante pode manter apenas <strong>um poder que exija Concentração</strong> por vez. Ativar outro poder que também exija Concentração encerra o anterior, salvo se um dos poderes disser expressamente o contrário.</p>
-<p>Quando sofrer dano enquanto mantém Concentração, o participante realiza um teste de 2d10 com <strong>ACO + DET</strong>: <strong>2d10 + ACO + DET ≥ CD</strong>. A Classe de Dificuldade depende da quantidade de Pontos de Vida perdidos pelo dano:</p>
+<p>Quando sofrer dano enquanto mantém Concentração, o participante realiza um <strong>Teste de Resistência</strong> com ACO + DET: <strong>2d10 + ACO + DET ≥ CD</strong>. Como esse teste utiliza dois Atributos e não exige Proficiência, segue a modalidade de Resistência definida no Capítulo 3. A Classe de Dificuldade depende da quantidade de Pontos de Vida perdidos pelo dano:</p>
 <table>
   <thead><tr><th>PV perdidos</th><th>CD</th></tr></thead>
   <tbody>
@@ -829,7 +838,7 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
     <h3>Ataques e testes</h3>
     <ul>
       <li><strong>Testes de ataque:</strong> toda ação ofensiva que precise acertar diretamente o alvo usa 1d20 + Atributo + Proficiência + Bônus aplicáveis contra a Evasão. Armas usam a combinação fixa indicada no Capítulo 8; essa mesma combinação é somada aos Dados da arma para determinar o dano. Poderes e outras fontes indicam o Atributo e a Proficiência aplicáveis.</li>
-      <li><strong>Outros efeitos:</strong> quando a fonte exigir resistência contra CD, disputa ou manobra, não se trata de teste de ataque; mantenha a resolução própria em 2d10. Testes de Resistência usam <strong>2d10 + um entre VIG, ACO ou DET + outro Atributo apropriado + Bônus aplicáveis</strong> contra a CD, conforme o Capítulo 3.</li>
+      <li><strong>Outros tipos de teste:</strong> manobras e disputas de capacidades são normalmente Testes de Habilidade com 2d10, usando Atributo e, quando pertinente, Proficiência. Quando a fonte exigir que o alvo resista a um efeito, use Teste de Resistência com <strong>2d10 + um entre VIG, ACO ou DET + outro Atributo apropriado + Bônus aplicáveis</strong>, sem Proficiência. Testes de Lucidez também usam 2d10 e seguem sua fórmula própria no Capítulo 3.</li>
     </ul>
   </section>
   <section>
