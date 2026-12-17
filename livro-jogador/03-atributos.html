@@ -132,10 +132,11 @@ body h6 {
 </p>
 <p>
   O <strong>Sistema de Testes</strong> determina como essas capacidades são aplicadas para
-  resolver ações cujos resultados sejam incertos. Os ataques utilizam <strong>1d20</strong>,
-  enquanto os testes de Atributo, Lucidez e Resistência utilizam <strong>2d10</strong>,
-  somando os bônus pertinentes e comparando o resultado com a Dificuldade. Ao longo do capítulo,
-  são apresentadas as fórmulas e condições de cada modalidade de teste. É importante distinguir
+  resolver ações cujos resultados sejam incertos. Existem quatro tipos de teste:
+  <strong>Testes de Ataque</strong>, que utilizam <strong>1d20</strong>, e
+  <strong>Testes de Habilidade</strong>, <strong>Testes de Lucidez</strong> e
+  <strong>Testes de Resistência</strong>, que utilizam <strong>2d10</strong>.
+  Cada modalidade possui uma finalidade e uma fórmula próprias. É importante distinguir
   os Pontos registrados na ficha dos bônus derivados: salvo quando uma regra determinar
   expressamente o contrário, os testes utilizam os bônus, nunca os Pontos brutos. Nas fórmulas,
   os Atributos são identificados por suas siglas (FOR, DES, VIG, CAR, MAN, ACO, INT, RAC e DET),
@@ -148,7 +149,7 @@ body h6 {
   <ul>
     <li><a href="#atributos"><strong>Atributos:</strong> escalas, categorias, dimensões e bônus.</a></li>
     <li><a href="#pericias"><strong>Proficiências:</strong> Talentos, Perícias e Conhecimentos, distribuição, aplicações e especializações.</a></li>
-    <li><a href="#sistema-testes"><strong>Sistema de Testes:</strong> ataques com 1d20; demais testes com 2d10; Classes de Dificuldade, resultados críticos, Vantagem, Desvantagem e testes disputados.</a></li>
+    <li><a href="#sistema-testes"><strong>Sistema de Testes:</strong> Ataque (1d20), Habilidade (2d10), Lucidez (2d10) e Resistência (2d10); Classes de Dificuldade, resultados críticos, Vantagem, Desvantagem e testes disputados.</a></li>
     <li>
   <a href="#estatisticas-derivadas">
     <strong>Estatísticas Derivadas:</strong>
@@ -161,6 +162,26 @@ body h6 {
 </li>
     <li><a href="#resumo"><strong>Resumo Rápido de Referência:</strong> consulta concentrada das principais fórmulas e regras.</a></li>
   </ul>
+</div>
+
+<h3 id="testes-resistencia">Testes de Resistência (2d10)</h3>
+<div class="box box-rule">
+  <div class="box-title">Fórmula do Teste de Resistência</div>
+  <p style="text-align:center; font-size:1.15em;">
+    <strong>Resultado = 2d10 + (VIG, ACO ou DET) + outro Atributo apropriado + Bônus aplicáveis</strong>
+  </p>
+  <p>
+    Todo Teste de Resistência utiliza <strong>exatamente dois Atributos</strong>. Um deles
+    deve ser obrigatoriamente <strong>VIG, ACO ou DET</strong>; o segundo é escolhido de
+    acordo com a capacidade específica exigida pelo efeito. O resultado é comparado à CD
+    indicada pelo efeito ou determinada pelo Mestre.
+  </p>
+  <p>
+    Testes de Resistência utilizam exclusivamente Atributos e <strong>nunca recebem bônus
+    de Proficiência</strong>. Bônus adicionais só podem ser incluídos quando uma regra,
+    condição ou efeito os conceder expressamente. Se a fonte não indicar a combinação,
+    o Mestre escolhe os dois Atributos, respeitando a exigência de VIG, ACO ou DET.
+  </p>
 </div>
 
 <div class="separator"></div>
@@ -178,7 +199,7 @@ body h6 {
 
 <h3 id="escala-atributos">Escala de Atributos</h3>
 <table>
-  <thead><tr><th>Pontos</th><th>Representação</th><th>Nível</th><th>Bônus para testes</th><th>Referência</th></tr></thead>
+  <thead><tr><th>Pontos</th><th>Representação</th><th>Nível</th><th>Bônus-base para testes</th><th>Referência</th></tr></thead>
   <tbody>
     <tr><td>1</td><td><span class="dots"><span class="dot-filled"></span><span class="dot-empty"></span><span class="dot-empty"></span><span class="dot-empty"></span><span class="dot-empty"></span></span></td><td>Abaixo da média</td><td>−1</td><td>Capacidade inferior à média humana naquela área, com limitações perceptíveis, mas sem significar incapacidade.</td></tr>
     <tr><td>2</td><td><span class="dots"><span class="dot-filled"></span><span class="dot-filled"></span><span class="dot-empty"></span><span class="dot-empty"></span><span class="dot-empty"></span></span></td><td>Média humana</td><td>+0</td><td>Capacidade comum e funcional, representativa da média de uma pessoa adulta.</td></tr>
@@ -189,49 +210,41 @@ body h6 {
 </table>
 
 <div class="box box-rule">
-  <div class="box-title">Cálculo do Bônus de Atributo</div>
-  <p style="text-align:center; font-size:1.15em;"><strong>Bônus de Atributo = Pontos.(Atributo) − 2</strong></p>
+  <div class="box-title">Cálculo do Bônus-base de Atributo</div>
+  <p style="text-align:center; font-size:1.15em;"><strong>Bônus-base de Atributo = Pontos.(Atributo) − 2</strong></p>
   <p>
     A notação <strong>Pontos.(ATR)</strong> indica a quantidade registrada no
-    Atributo. O <strong>Bônus de Atributo</strong> é o valor utilizado nas rolagens:
+    Atributo. O <strong>Bônus-base de Atributo</strong> é o valor derivado dos Pontos e utilizado nas rolagens:
     Pontos.(FOR) 1 fornece −1; 2 fornece +0; 3 fornece +1; 4 fornece +2; e 5 fornece +3.
   </p>
   <p>
     <strong>Convenção geral:</strong> sempre que uma regra, fórmula ou efeito mencionar
     um Atributo ou uma Proficiência para resolver um teste ou calcular um efeito, utilize
-    o respectivo <strong>modificador</strong> registrado na ficha. Os Pontos representam
-    apenas o nível do Atributo ou da Proficiência e não são somados diretamente; não há
-    cálculos de teste que utilizem os Pontos brutos.
+    o respectivo <strong>Bônus-base</strong>, somado aos bônus adicionais que se aplicarem.
+    Os Pontos representam apenas o nível do Atributo ou da Proficiência e nunca são somados
+    diretamente; não há cálculos de teste que utilizem os Pontos brutos.
+  </p>
+  <p>
+    <strong>Pontos e bônus adicionais:</strong> os Pontos registrados nos círculos da ficha
+    medem o desenvolvimento próprio do personagem. O Bônus-base é calculado exclusivamente
+    a partir desses Pontos, conforme a escala acima. Além dele, itens, Poderes Beyonder,
+    Artes Místicas e outros efeitos podem conceder bônus adicionais a um Atributo ou a uma
+    Proficiência. Registre esses valores na área <strong>Bônus</strong> da ficha, separada
+    dos Pontos, e some-os ao Bônus-base quando a fonte estiver ativa e suas condições forem
+    atendidas. Esses bônus podem ser temporários, condicionais, passivos ou permanentes;
+    mesmo quando forem permanentes, continuam sendo bônus e não aumentam os Pontos.
+  </p>
+  <p>
+    Um bônus adicional pode fazer o modificador efetivo ultrapassar <strong>+3</strong>,
+    que é o maior Bônus-base apresentado nas escalas, sem alterar o limite de
+    <strong>5 Pontos</strong> de cada Atributo ou Proficiência. Por exemplo, um Atributo
+    com 5 Pontos fornece Bônus-base +3; se um item conceder +1 a esse Atributo, o modificador
+    aplicável será +4, mas o Atributo continuará registrado com 5 Pontos. O mesmo princípio
+    vale para as Proficiências.
   </p>
 </div>
 
 <h3 id="categorias-atributos">Categorias de Atributos</h3>
-<div class="box box-note">
-  <div class="box-title">As três dimensões dos Atributos</div>
-  <p>
-    Os Atributos também são organizados pelas dimensões <strong>Potência</strong>,
-    <strong>Refinamento</strong> e <strong>Resistência</strong>. Elas indicam,
-    respectivamente, impacto, precisão e capacidade de sustentar uma ação em cada
-    categoria.
-  </p>
-  <table>
-    <thead><tr><th>Dimensão</th><th>Físicos</th><th>Sociais</th><th>Mentais</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Potência</strong></td><td>Força (FOR)</td><td>Carisma (CAR)</td><td>Inteligência (INT)</td></tr>
-      <tr><td><strong>Refinamento</strong></td><td>Destreza (DES)</td><td>Manipulação (MAN)</td><td>Raciocínio (RAC)</td></tr>
-      <tr><td><strong>Resistência</strong></td><td>Vigor (VIG)</td><td>Autocontrole (ACO)</td><td>Determinação (DET)</td></tr>
-    </tbody>
-  </table>
-  <ul>
-    <li><strong>Potência:</strong> o impacto que o personagem consegue produzir — força física, influência social ou capacidade intelectual.</li>
-    <li><strong>Refinamento:</strong> a precisão e o controle com que age — coordenação, técnica social ou análise.</li>
-    <li><strong>Resistência:</strong> a capacidade de manter o desempenho sob esforço, pressão ou influência.</li>
-  </ul>
-  <p>
-    Nenhuma dimensão é superior às demais. O Atributo utilizado depende da forma
-    como o personagem descreve a ação.
-  </p>
-</div>
 <table>
   <thead><tr><th>Categoria</th><th>Atributo</th><th>Sigla</th><th>Função principal</th></tr></thead>
   <tbody>
@@ -375,7 +388,7 @@ body h6 {
 <h3 id="escala-pericias">Escala de Proficiências</h3>
 <table>
   <thead>
-    <tr><th>Pontos</th><th>Nível</th><th>Bônus para testes</th><th>Descrição</th></tr>
+    <tr><th>Pontos</th><th>Nível</th><th>Bônus-base para testes</th><th>Descrição</th></tr>
   </thead>
   <tbody>
     <tr><td>0</td><td>Não treinado</td><td>−2</td><td>Não possui treinamento ou experiência relevante naquela área.</td></tr>
@@ -388,14 +401,16 @@ body h6 {
 </table>
 
 <div class="box box-rule">
-  <div class="box-title">Cálculo do Bônus de Proficiência</div>
-  <p style="text-align:center;"><strong>Bônus de Proficiência = Pontos da Proficiência − 2</strong></p>
+  <div class="box-title">Cálculo do Bônus-base de Proficiência</div>
+  <p style="text-align:center;"><strong>Bônus-base de Proficiência = Pontos da Proficiência − 2</strong></p>
   <p>
-    O valor registrado pelos círculos da ficha determina o bônus usado nos testes:
-    0 ponto corresponde a −2; 1 a −1; 2 a +0; 3 a +1; 4 a +2; e 5 a +3.
-    A coluna <strong>Bônus</strong> da ficha registra esse valor. O campo Total soma
-    o Bônus de Proficiência ao Bônus de Atributo escolhido para a ação e aos demais
-    bônus aplicáveis. Como a abordagem pode variar, esse total também pode mudar.
+    O valor registrado pelos círculos da ficha determina o <strong>Bônus-base</strong>
+    usado nos testes: 0 ponto corresponde a −2; 1 a −1; 2 a +0; 3 a +1; 4 a +2; e
+    5 a +3. Some a esse valor os bônus adicionais anotados na área
+    <strong>Bônus</strong> da ficha e os demais bônus aplicáveis. O campo Total reúne o
+    Bônus-base de Proficiência, o Bônus-base de Atributo escolhido para a ação e os bônus
+    adicionais pertinentes. Como a abordagem e as fontes aplicáveis podem variar, esse
+    total também pode mudar.
   </p>
   <p>
     Ter 0 ponto não significa que o personagem não possa tentar nenhuma ação:
@@ -652,7 +667,7 @@ body h6 {
 <div class="box box-note">
   <div class="box-title">Condições de aplicação</div>
   <ul>
-    <li>O bônus de +2 não se aplica a testes de ataque. Em testes de Lucidez, a Especialização contribui por meio de sua Âncora de Reconhecimento própria (+1), enquanto ela estiver ativa.</li>
+    <li>O bônus de +2 não se aplica a Testes de Ataque nem a Testes de Resistência. Em Testes de Lucidez, a Especialização contribui por meio de sua Âncora de Reconhecimento própria (+1), enquanto ela estiver ativa.</li>
     <li>A especialização precisa contribuir diretamente para a ação; uma relação apenas temática ou vagamente relacionada não é suficiente.</li>
     <li>O bônus não altera a natureza fundamental da ação, não substitui o Atributo ou a Proficiência exigidos e não permite ignorar requisitos necessários para realizar a atividade.</li>
     <li>O Mestre tem a decisão final sobre a pertinência da aplicação. Uma mesma especialização concede no máximo um bônus por teste, e os bônus de especializações diferentes não se acumulam.</li>
@@ -677,20 +692,48 @@ body h6 {
 
 <p>
   Um teste é realizado quando o resultado de uma ação é incerto e o fracasso pode
-  produzir consequências relevantes. O sistema utiliza dois métodos: <strong>1d20
-  exclusivamente para testes de ataque</strong>, quando o personagem precisa acertar
-  diretamente um alvo, e <strong>2d10 para todos os demais testes</strong>. Nos testes
-  gerais, Atributo e Proficiência representam os bônus específicos da ação. Quando a
-  fórmula for apresentada para um caso concreto, use a sigla do Atributo, como RAC,
-  e o nome completo da Proficiência, como Investigação. Os testes gerais são comparados
+  produzir consequências relevantes. O sistema possui <strong>quatro tipos de teste</strong>:
+  <strong>Testes de Ataque</strong>, que utilizam 1d20, e <strong>Testes de Habilidade</strong>,
+  <strong>Testes de Lucidez</strong> e <strong>Testes de Resistência</strong>, que utilizam 2d10.
+  Cada tipo possui uma finalidade e uma fórmula próprias.
+</p>
+<table>
+  <thead><tr><th>Tipo de teste</th><th>Dados</th><th>Quando utilizar</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><strong>Ataque</strong></td>
+      <td>1d20</td>
+      <td>Quando o personagem precisa acertar diretamente um alvo. O resultado é comparado à Evasão do alvo.</td>
+    </tr>
+    <tr>
+      <td><strong>Habilidade</strong></td>
+      <td>2d10</td>
+      <td>Quando o personagem realiza uma ação incerta usando uma capacidade, conhecimento ou treinamento. Soma-se o Bônus de Atributo e, quando pertinente, o Bônus de Proficiência; ações que não dependam de uma Proficiência podem utilizar apenas um Atributo.</td>
+    </tr>
+    <tr>
+      <td><strong>Lucidez</strong></td>
+      <td>2d10</td>
+      <td>Quando precisa preservar sua identidade e estabilidade diante de uma influência ou situação que exija um teste de Lucidez. Soma-se o bônus das Âncoras ativas e o bônus de circunstância aplicável.</td>
+    </tr>
+    <tr>
+      <td><strong>Resistência</strong></td>
+      <td>2d10</td>
+      <td>Quando precisa suportar ou resistir a um efeito. Soma-se exatamente dois Atributos, sendo um deles obrigatoriamente VIG, ACO ou DET. Não se utiliza Proficiência.</td>
+    </tr>
+  </tbody>
+</table>
+<p>
+  Nos Testes de Habilidade, o Atributo e a Proficiência representam os bônus específicos
+  da ação. Quando a fórmula for apresentada para um caso concreto, use a sigla do Atributo,
+  como RAC, e o nome completo da Proficiência, como Investigação. Os testes são comparados
   à Classe de Dificuldade (CD) ou, quando houver oposição direta, ao total do outro participante.
 </p>
 
-<h3 id="teste-basico">Teste básico</h3>
+<h3 id="teste-basico">Testes de Habilidade (2d10)</h3>
 <div class="box box-rule">
-  <div class="box-title">Fórmula dos testes não ofensivos (2d10)</div>
+  <div class="box-title">Fórmula do Teste de Habilidade</div>
   <p style="text-align:center; font-size:1.2em;">
-    <strong>Resultado = 2d10 + Atributo + Proficiência + Bônus aplicáveis</strong>
+    <strong>Resultado = 2d10 + Bônus de Atributo + Bônus de Proficiência (quando pertinente) + demais bônus aplicáveis</strong>
   </p>
   <p style="text-align:center;">
     <strong>Exemplo:</strong> 2d10 (7 + 8) + DES (+1) + Acrobacia (+1) = <strong>17</strong>.
@@ -698,14 +741,14 @@ body h6 {
   <p>
     A parcela <strong>DES</strong> representa o bônus do Atributo escolhido; a parcela <strong>Acrobacia</strong> representa o bônus da Proficiência pertinente. Some também os bônus concedidos por regras, equipamentos ou habilidades.
     Uma ou mais Especializações diretamente pertinentes podem conceder um bônus único
-    de <strong>+2</strong>, exceto em testes de ataque ou de Lucidez; bônus de
+    de <strong>+2</strong>, exceto em Testes de Ataque, de Lucidez ou de Resistência; bônus de
     Especializações diferentes não se acumulam.
   </p>
   <p>
-    O Mestre escolhe o Atributo e a Proficiência que melhor representam a abordagem do
-    jogador. Quando a ação depender apenas de uma capacidade geral, pode solicitar um
-    teste puro de Atributo. Salvo regra específica, utiliza-se apenas um Atributo e uma
-    Proficiência por teste.
+    O Mestre escolhe o Atributo e, quando a ação exigir treinamento ou conhecimento
+    específico, a Proficiência que melhor representam a abordagem do jogador. Quando a
+    ação depender apenas de uma capacidade geral, pode solicitar um teste puro de Atributo.
+    Salvo regra específica, utiliza-se apenas um Atributo e uma Proficiência por teste.
   </p>
 </div>
 
@@ -734,22 +777,23 @@ body h6 {
 </p>
 <p>
   Testes para agarrar, empurrar, derrubar, desarmar, imobilizar, escapar de contenção
-  ou executar outras manobras não se tornam testes de ataque apenas por ocorrerem em
-  combate: preservam a resolução já prevista para a manobra, normalmente em 2d10,
-  salvo indicação expressa em contrário. Testes de resistência contra poderes ou
-  efeitos, testes disputados e poderes que não exijam uma rolagem de ataque também
-  mantêm seus procedimentos próprios com 2d10.
+  ou executar outras manobras não se tornam Testes de Ataque apenas por ocorrerem em
+  combate: normalmente são Testes de Habilidade com 2d10, salvo se a manobra indicar
+  expressamente outra modalidade. Quando o personagem precisa suportar ou resistir a
+  um poder ou efeito, realiza um Teste de Resistência com 2d10. Disputas de capacidades
+  são normalmente Testes de Habilidade disputados; Testes de Lucidez seguem sua fórmula
+  própria quando forem exigidos.
 </p>
 
-<h3 id="resolucao-teste">Como resolver um teste geral (2d10)</h3>
-<div class="box box-rule"><div class="box-title">Testes de Resistência</div><p>Um Teste de Resistência utiliza <strong>2d10 + um entre VIG, ACO ou DET (obrigatório) + outro Atributo apropriado à situação + bônus aplicáveis</strong>, contra a CD do efeito. A fonte deve indicar os dois Atributos sempre que possível. Se não indicar, o Mestre escolhe a combinação adequada, mantendo obrigatoriamente VIG, ACO ou DET como um deles. O segundo Atributo representa a capacidade específica exigida para resistir. <strong>Testes de Resistência utilizam exclusivamente Atributos e nunca recebem bônus de Proficiência.</strong></p></div>
+<h3 id="resolucao-teste">Como resolver um Teste de Habilidade (2d10)</h3>
+
 <ol>
   <li><strong>Declare a intenção:</strong> o jogador explica o que deseja alcançar e como pretende agir.</li>
-  <li><strong>Defina a abordagem:</strong> o Mestre escolhe o Atributo e a Proficiência adequados à descrição.</li>
+  <li><strong>Defina a abordagem:</strong> o Mestre escolhe o Atributo e, quando a ação depender de treinamento ou conhecimento específico, a Proficiência adequada à descrição.</li>
   <li><strong>Estabeleça a dificuldade:</strong> o Mestre determina uma CD ou define quem fará o teste oposto.</li>
   <li><strong>Calcule o bônus total:</strong> some o Bônus de Atributo, o Bônus de Proficiência e os demais bônus que realmente se aplicarem.</li>
   <li><strong>Compare as fontes:</strong> cada fonte de Vantagem cancela uma fonte de Desvantagem, uma a uma. Se restarem fontes de apenas um tipo, aplique uma única condição; fontes excedentes do mesmo tipo não acumulam dados adicionais.</li>
-  <li><strong>Role os dados:</strong> para estes testes gerais, role 2d10 sem Vantagem ou Desvantagem; com Vantagem, role 3d10 e mantenha os dois maiores; com Desvantagem, role 3d10 e mantenha os dois menores.</li>
+  <li><strong>Role os dados:</strong> em um Teste de Habilidade, role 2d10 sem Vantagem ou Desvantagem; com Vantagem, role 3d10 e mantenha os dois maiores; com Desvantagem, role 3d10 e mantenha os dois menores.</li>
   <li><strong>Some e compare:</strong> some os dois dados selecionados, acrescente o bônus total e compare o resultado à CD ou, em um teste disputado, ao total do oponente.</li>
   <li><strong>Verifique os críticos:</strong> apenas em testes contra CD, <strong>10 + 10</strong> é Sucesso Crítico quando o total obtido for bem-sucedido; <strong>1 + 1</strong> é Falha Crítica quando o total for malsucedido. Se a soma e os bônus produzirem o resultado oposto, o teste mantém seu resultado normal, sem crítico. Em testes disputados, não há críticos automáticos.</li>
   <li><strong>Interprete o resultado:</strong> descreva o sucesso, a falha e, quando houver, o efeito crítico ou a complicação adicional.</li>
@@ -786,9 +830,9 @@ body h6 {
 
 <h3 id="criticos">Resultados críticos nos testes com 2d10</h3>
 <p>
-  Em testes gerais contra CD, primeiro some os dois dados selecionados aos bônus e
-  determine se o teste foi bem-sucedido ou malsucedido. Só então classifique um possível
-  crítico: <strong>10 + 10</strong> produz Sucesso Crítico se o teste tiver sido bem-sucedido;
+  Em qualquer Teste de Habilidade, Lucidez ou Resistência realizado com 2d10 contra uma CD,
+  some primeiro os dois dados selecionados aos bônus e determine se o teste foi bem-sucedido
+  ou malsucedido. Só então classifique um possível crítico: <strong>10 + 10</strong> produz Sucesso Crítico se o teste tiver sido bem-sucedido;
   <strong>1 + 1</strong> produz Falha Crítica se o teste tiver sido malsucedido. Uma dupla
   10 + 10 que não alcance a CD é uma falha normal; uma dupla 1 + 1 cujo total alcance a CD
   é um sucesso normal. Duplas de outros valores não geram críticos. Em testes disputados,
@@ -847,7 +891,7 @@ body h6 {
   contexto e para o impacto que o resultado pode produzir na história.
 </p>
 <p>
-  Nos testes gerais contra CD, a dupla natural só se torna crítica quando o total final
+  Nos testes com 2d10 contra CD, a dupla natural só se torna crítica quando o total final
   corresponde ao resultado da rolagem: 10 + 10 exige sucesso; 1 + 1 exige falha.
   Em testes disputados, permanece a regra própria: compare os totais normalmente, e o maior
   resultado vence; em caso de empate, prevalece o defensor.
@@ -856,9 +900,9 @@ body h6 {
 <h3 id="testes-disputados">Testes disputados</h3>
 <p>
   Quando dois participantes se opõem diretamente — por exemplo, um tenta enganar e o
-  outro tenta perceber a mentira — cada um realiza seu teste a partir da rolagem-base de
-  2d10, aplicando as fontes de Vantagem e Desvantagem que se justificarem para sua própria
-  abordagem. Cada participante soma os dois dados selecionados ao respectivo bônus total.
+  outro tenta perceber a mentira — cada um realiza um <strong>Teste de Habilidade disputado</strong>
+  a partir da rolagem-base de 2d10, aplicando as fontes de Vantagem e Desvantagem que se
+  justificarem para sua própria abordagem. Cada participante soma os dois dados selecionados ao respectivo bônus total.
   O maior resultado vence. Em caso de empate, prevalece
   o defensor: quem está resistindo, reagindo ou tentando manter a situação como está.
 </p>
@@ -893,13 +937,12 @@ body h6 {
   </p>
   <ul>
     <li><strong>Testes de Ataque (1d20):</strong> sem predominância, role 1d20; com Vantagem, role 2d20 e mantenha o maior; com Desvantagem, role 2d20 e mantenha o menor.</li>
-    <li><strong>Demais testes (2d10):</strong> sem predominância, role 2d10; com Vantagem, role 3d10 e some os dois maiores; com Desvantagem, role 3d10 e some os dois menores.</li>
+    <li><strong>Testes de Habilidade, Lucidez e Resistência (2d10):</strong> sem predominância, role 2d10; com Vantagem, role 3d10 e some os dois maiores; com Desvantagem, role 3d10 e some os dois menores.</li>
   </ul>
   <p>
     A seleção do resultado acontece antes de verificar um possível crítico. Em ataques,
-    apenas o d20 mantido é verificado para 1 ou 20 natural; nos testes gerais, os dois d10
-    selecionados são verificados para 10 + 10 ou 1 + 1, sempre respeitando se o teste passou
-    ou falhou contra a CD.
+    apenas o d20 mantido é verificado para 1 ou 20 natural; nos testes com 2d10, os dois dados selecionados são verificados para 10 + 10 ou 1 + 1,
+    sempre respeitando se o teste passou ou falhou contra a CD.
   </p>
 </div>
 <div class="box box-example">
@@ -918,7 +961,7 @@ body h6 {
     Uma personagem possui três fontes de Vantagem — preparação prévia, auxílio eficaz
     e uma posição favorável —, mas sofre uma fonte de Desvantagem por estar ferida.
     Uma fonte de cada tipo se cancela. Embora ainda restem duas fontes de Vantagem,
-    elas não se acumulam: em um teste geral, a personagem recebe apenas <strong>Vantagem</strong>,
+    elas não se acumulam: em um Teste de Habilidade, a personagem recebe apenas <strong>Vantagem</strong>,
     rola <strong>3d10</strong> e mantém os dois maiores resultados. Se obtiver 2, 7 e 9,
     utiliza 7 + 9 = 16. Com bônus total +2, alcança <strong>18</strong> contra CD 13.
     Se a mesma contagem de fontes fosse aplicada a um ataque, ela rolaria apenas
@@ -931,7 +974,7 @@ body h6 {
     Em outra tentativa, uma personagem possui uma fonte de Vantagem, mas sofre três
     fontes de Desvantagem. Uma fonte de cada tipo se cancela e ainda restam duas fontes
     de Desvantagem. Como fontes excedentes não se acumulam, ela recebe apenas
-    <strong>Desvantagem</strong>: rola <strong>3d10</strong> e mantém os dois menores.
+    <strong>Desvantagem</strong>: em seu Teste de Habilidade, rola <strong>3d10</strong> e mantém os dois menores.
     Se obtiver 2, 7 e 9, utiliza 2 + 7 = 9. Com bônus total +2, alcança
     <strong>11</strong> contra CD 13 e falha.
   </p>
@@ -940,9 +983,9 @@ body h6 {
 <h3 id="testes-grupo">Testes em grupo</h3>
 <p>
   Quando todos os integrantes precisam realizar a mesma tarefa em conjunto, o Mestre
-  pode pedir um teste em grupo. Cada participante realiza seu próprio teste a partir da
-  rolagem-base de 2d10, aplicando Vantagem ou Desvantagem conforme as fontes presentes
-  em sua própria situação. Fontes opostas se cancelam, e apenas uma condição pode afetar
+  pode pedir um <strong>Teste de Habilidade em grupo</strong>. Cada participante realiza seu
+  próprio teste a partir da rolagem-base de 2d10, aplicando Vantagem ou Desvantagem conforme
+  as fontes presentes em sua própria situação. Fontes opostas se cancelam, e apenas uma condição pode afetar
   a rolagem de cada participante.
   O grupo é bem-sucedido quando <strong>mais da metade</strong> dos participantes
   obtém sucesso. Em grupos com número par de participantes, metade exata não é suficiente.
@@ -1178,7 +1221,7 @@ body h6 {
 </p>
 
 <div class="box box-rule">
-  <div class="box-title">Teste de Lucidez</div>
+  <div class="box-title">Teste de Lucidez (2d10)</div>
   <p style="text-align:center; font-size:1.15em;"><strong>2d10 + Âncoras + Bônus de Circunstância</strong></p>
   <p>
     Quando uma regra ou efeito exigir um teste de Lucidez, some os dois dados, o bônus de
@@ -1462,11 +1505,13 @@ body h6 {
       <section class="quickref-group" aria-label="Fundamentos do teste">
         <h4>Fundamentos do teste</h4>
         <div class="quickref-rows">
-          <div class="quickref-row"><span class="quickref-label">Bônus de Atributo</span><span class="quickref-value">Pontos.(ATR) − 2</span></div>
-          <div class="quickref-row"><span class="quickref-label">Bônus de Proficiência</span><span class="quickref-value">Pontos da Proficiência − 2</span></div>
+          <div class="quickref-row"><span class="quickref-label">Bônus-base de Atributo</span><span class="quickref-value">Pontos.(ATR) − 2</span></div>
+          <div class="quickref-row"><span class="quickref-label">Bônus-base de Proficiência</span><span class="quickref-value">Pontos da Proficiência − 2</span></div>
+          <div class="quickref-row"><span class="quickref-label">Bônus adicionais</span><span class="quickref-value">Somam-se ao Bônus-base quando aplicáveis; não alteram Pontos e podem elevar o modificador acima de +3.</span></div>
           <div class="quickref-row"><span class="quickref-label">Teste de Ataque</span><span class="quickref-value">1d20 + Atributo + Proficiência + Bônus ≥ Evasão; 20 natural: acerto crítico e dados de dano dobrados; 1 natural: falha automática</span></div>
-          <div class="quickref-row"><span class="quickref-label">Teste de Proficiência</span><span class="quickref-value">2d10 + Atributo + Proficiência + Bônus aplicáveis ≥ CD</span></div>
-          <div class="quickref-row"><span class="quickref-label">Teste puro de Atributo</span><span class="quickref-value">2d10 + Atributo + Bônus aplicáveis ≥ CD</span></div>
+          <div class="quickref-row"><span class="quickref-label">Teste de Habilidade</span><span class="quickref-value">2d10 + Bônus de Atributo + Bônus de Proficiência, quando pertinente, + demais bônus aplicáveis ≥ CD</span></div>
+          <div class="quickref-row"><span class="quickref-label">Teste de Lucidez</span><span class="quickref-value">2d10 + bônus das Âncoras ativas + bônus de circunstância ≥ CD</span></div>
+          <div class="quickref-row"><span class="quickref-label">Teste de Resistência</span><span class="quickref-value">2d10 + um entre VIG, ACO ou DET + outro Atributo apropriado + bônus aplicáveis ≥ CD; sem Proficiência</span></div>
           <div class="quickref-row"><span class="quickref-label">Especialização</span><span class="quickref-value">+2 quando diretamente pertinente; consulte as condições de aplicação na seção Especializações</span></div>
         </div>
       </section>
@@ -1474,9 +1519,9 @@ body h6 {
       <section class="quickref-group" aria-label="Vantagem, desvantagem e críticos">
         <h4>Vantagem, desvantagem e críticos</h4>
         <div class="quickref-rows">
-          <div class="quickref-row"><span class="quickref-label">Vantagem</span><span class="quickref-value">fontes cancelam 1 a 1; ataques: 2d20, mantenha o maior; demais testes: 3d10, some os dois maiores</span></div>
-          <div class="quickref-row"><span class="quickref-label">Desvantagem</span><span class="quickref-value">fontes cancelam 1 a 1; ataques: 2d20, mantenha o menor; demais testes: 3d10, some os dois menores</span></div>
-          <div class="quickref-row"><span class="quickref-label">Sem Vantagem ou Desvantagem</span><span class="quickref-value">ataques: 1d20; demais testes: 2d10</span></div>
+          <div class="quickref-row"><span class="quickref-label">Vantagem</span><span class="quickref-value">fontes cancelam 1 a 1; Ataque: 2d20, mantenha o maior; Habilidade, Lucidez e Resistência: 3d10, some os dois maiores</span></div>
+          <div class="quickref-row"><span class="quickref-label">Desvantagem</span><span class="quickref-value">fontes cancelam 1 a 1; Ataque: 2d20, mantenha o menor; Habilidade, Lucidez e Resistência: 3d10, some os dois menores</span></div>
+          <div class="quickref-row"><span class="quickref-label">Sem Vantagem ou Desvantagem</span><span class="quickref-value">Ataque: 1d20; Habilidade, Lucidez e Resistência: 2d10</span></div>
           <div class="quickref-row"><span class="quickref-label">Sucesso Crítico (2d10)</span><span class="quickref-value">10 + 10 nos dados selecionados e resultado final bem-sucedido</span></div>
           <div class="quickref-row"><span class="quickref-label">Falha Crítica (2d10)</span><span class="quickref-value">1 + 1 nos dados selecionados e resultado final malsucedido</span></div>
           <div class="quickref-row"><span class="quickref-label">Crítico de Ataque</span><span class="quickref-value">20 natural: acerto automático e dobra os dados de dano; 1 natural: falha automática sem catástrofe adicional</span></div>
