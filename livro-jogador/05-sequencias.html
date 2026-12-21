@@ -1,351 +1,140 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Capítulo 5 — Sequências e Poderes Beyonder. Acesse os compêndios de poderes organizados pelos nove grupos de Caminhos.">
-  <title>Capítulo 5 — Sequências e Poderes Beyonder | Senhor dos Mistérios RPG</title>
-  <style>
-    :root {
-      --ink: #262733;
-      --muted: #666879;
-      --paper: #fbfaf7;
-      --surface: #ffffff;
-      --line: #e3e0d8;
-      --line-strong: #cbc5b8;
-      --gold: #9a742b;
-      --gold-dark: #725319;
-      --gold-pale: #f5efdf;
-      --blue: #3e6288;
-      --blue-pale: #eff4f8;
-      --green: #426e5c;
-      --green-pale: #edf5f0;
-      --radius: 13px;
-      --shadow: 0 8px 26px rgba(34, 35, 43, .055);
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.58;
-    }
-    a { color: var(--blue); }
-    a:focus-visible { outline: 3px solid #9bb5cf; outline-offset: 3px; border-radius: 4px; }
-    .page-shell { width: min(1120px, calc(100% - 40px)); margin: 0 auto; padding: 28px 0 54px; }
-    .eyebrow { color: var(--gold-dark); font-size: .72rem; font-weight: 850; letter-spacing: .15em; text-transform: uppercase; }
-    .hero {
-      position: relative;
-      overflow: hidden;
-      padding: clamp(27px, 5vw, 54px);
-      border: 1px solid #ded5c2;
-      border-radius: 18px;
-      background: linear-gradient(125deg, #fff 0%, #fbf8f0 72%, #f4ecda 100%);
-      box-shadow: var(--shadow);
-    }
-    .hero::after {
-      content: "";
-      position: absolute;
-      right: -72px; top: -118px;
-      width: 330px; height: 330px;
-      border: 1px solid rgba(154,116,43,.14);
-      border-radius: 50%;
-      box-shadow: 0 0 0 24px rgba(154,116,43,.035), 0 0 0 50px rgba(154,116,43,.025);
-      pointer-events: none;
-    }
-    .hero-topline { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
-    .chapter-mark { color:#77705f; font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; }
-    h1 { position:relative; z-index:1; max-width:760px; margin:14px 0 10px; color:#29251f; font-family:Georgia, "Times New Roman", serif; font-size:clamp(2.15rem, 5.4vw, 3.75rem); line-height:1.04; letter-spacing:-.035em; }
-    .hero-lead { position:relative; z-index:1; max-width:760px; margin:0; color:#555565; font-size:clamp(1rem, 1.8vw, 1.14rem); }
-    .hero-meta { position:relative; z-index:1; display:flex; flex-wrap:wrap; gap:9px; margin-top:24px; }
-    .meta-chip { display:inline-flex; align-items:center; gap:7px; min-height:32px; padding:5px 11px; border:1px solid #e0d7c6; border-radius:999px; background:rgba(255,255,255,.76); color:#655b48; font-size:.78rem; font-weight:750; }
-    .meta-chip strong { color:#3f382e; font-size:.9rem; }
-
-    .section { margin-top:40px; }
-    .section-heading { display:flex; justify-content:space-between; align-items:end; gap:18px; margin-bottom:16px; }
-    .section-heading h2 { margin:4px 0 0; color:#302d29; font-family:Georgia, "Times New Roman", serif; font-size:clamp(1.55rem, 3vw, 2.1rem); line-height:1.15; }
-    .section-heading p { max-width:560px; margin:0; color:var(--muted); font-size:.92rem; }
-
-    .featured-group {
-      display:grid;
-      grid-template-columns:minmax(0, 1.15fr) minmax(270px, .85fr);
-      gap:24px;
-      padding:clamp(20px, 3.5vw, 32px);
-      border:1px solid #d8c9a9;
-      border-top:5px solid var(--gold);
-      border-radius:var(--radius);
-      background:linear-gradient(130deg, #fff 0%, #fffdf8 64%, #f8f1e3 100%);
-      box-shadow:var(--shadow);
-    }
-    .featured-overline { display:flex; align-items:center; flex-wrap:wrap; gap:9px; margin-bottom:9px; }
-    .group-number { display:inline-grid; place-items:center; width:34px; height:34px; border-radius:8px; background:#302d29; color:#f8e6bd; font-weight:900; font-size:.82rem; }
-    .status { display:inline-flex; align-items:center; gap:7px; padding:5px 10px; border:1px solid #c6d9ce; border-radius:999px; background:var(--green-pale); color:#315e49; font-size:.72rem; font-weight:850; letter-spacing:.045em; text-transform:uppercase; }
-    .status-dot { width:7px; height:7px; border-radius:50%; background:#4e896a; }
-    .featured-group h3 { margin:0 0 8px; color:#302920; font-family:Georgia, "Times New Roman", serif; font-size:clamp(1.6rem, 3vw, 2.15rem); line-height:1.12; }
-    .featured-copy { max-width:590px; margin:0; color:#5d5a54; }
-    .path-shortcuts { display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 0; }
-    .path-shortcuts a { display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid #d9d0bf; border-radius:8px; background:#fff; color:#4d493f; font-size:.86rem; font-weight:750; text-decoration:none; transition:background .15s, border-color .15s, transform .15s; }
-    .path-shortcuts a:hover { transform:translateY(-1px); border-color:#b7a57d; background:#fcf8ef; }
-    .path-shortcuts a span { color:var(--gold-dark); }
-    .featured-action { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:22px; border:1px solid #e0d4bc; border-radius:11px; background:rgba(255,255,255,.72); }
-    .featured-action-label { margin-bottom:9px; color:#81745b; font-size:.7rem; font-weight:850; letter-spacing:.13em; text-transform:uppercase; }
-    .primary-link { display:inline-flex; align-items:center; justify-content:center; gap:12px; width:100%; min-height:52px; padding:13px 17px; border:1px solid #725319; border-radius:8px; background:#76571e; color:#fff; font-weight:850; text-align:center; text-decoration:none; box-shadow:0 3px 8px rgba(91,65,20,.16); transition:background .15s, transform .15s; }
-    .primary-link:hover { transform:translateY(-1px); background:#5f4518; }
-    .primary-link .arrow { font-size:1.25rem; line-height:1; }
-    .featured-action-note { margin:11px 0 0; color:#716b5f; font-size:.82rem; }
-
-    .group-grid { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:13px; margin-top:15px; }
-    .group-card { position:relative; min-height:147px; padding:17px 16px 15px; border:1px solid var(--line); border-radius:11px; background:var(--surface); box-shadow:0 3px 12px rgba(34,35,43,.025); }
-    .group-card-top { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:15px; }
-    .group-card-number { color:#8b7c5e; font-size:.75rem; font-weight:900; letter-spacing:.08em; }
-    .group-card-state { padding:4px 7px; border-radius:5px; background:#f1f0ed; color:#77736b; font-size:.63rem; font-weight:850; letter-spacing:.04em; text-transform:uppercase; }
-    .group-card h3 { margin:0; color:#383640; font-family:Georgia, "Times New Roman", serif; font-size:1.06rem; line-height:1.2; }
-    .group-card p { margin:8px 0 0; color:#81808a; font-size:.78rem; }
-
-    .navigation-model { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:10px; margin-top:18px; }
-    .navigation-step { position:relative; min-height:84px; padding:15px 14px; border:1px solid #dce2e8; border-radius:9px; background:var(--blue-pale); }
-    .navigation-step:not(:last-child)::after { content:"›"; position:absolute; top:50%; right:-12px; z-index:2; transform:translateY(-53%); color:#8595a5; font-size:1.45rem; font-weight:500; }
-    .navigation-step small { display:block; margin-bottom:4px; color:#6c7d8e; font-size:.66rem; font-weight:850; letter-spacing:.1em; text-transform:uppercase; }
-    .navigation-step strong { color:#334c64; font-size:.98rem; }
-
-    .sequence-roadmap { padding:22px 24px; border:1px solid #dce0e4; border-radius:12px; background:#fff; }
-    .sequence-roadmap p { max-width:850px; margin:0; color:#626471; font-size:.92rem; }
-    .sequence-track { display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:9px; margin:18px 0 0; }
-    .sequence-node { position:relative; padding:12px 8px; border:1px solid #d9d6cf; border-radius:8px; background:#faf9f6; text-align:center; }
-    .sequence-node strong { display:block; color:#4b4438; font-family:Georgia, "Times New Roman", serif; font-size:1.45rem; line-height:1; }
-    .sequence-node span { display:block; margin-top:6px; color:#7c776d; font-size:.68rem; font-weight:800; letter-spacing:.07em; text-transform:uppercase; }
-    .sequence-node:first-child { border-color:#c8b47f; background:#f8f1df; }
-    .preservation-note { display:flex; gap:12px; align-items:flex-start; margin-top:15px; padding:13px 15px; border-left:3px solid var(--gold); border-radius:0 7px 7px 0; background:#f8f4e9; color:#5e5749; font-size:.86rem; }
-    .preservation-note strong { color:#5c451b; }
-
-    .reading-grid { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px; }
-    .reading-card { padding:17px 18px; border:1px solid var(--line); border-radius:10px; background:#fff; }
-    .reading-card h3 { margin:0 0 7px; color:#45404b; font-size:.96rem; }
-    .reading-card p { margin:0; color:#6e6d79; font-size:.84rem; }
-    .reading-card strong { color:#49414f; }
-
-    .chapter-links { display:flex; justify-content:space-between; gap:15px; margin-top:42px; padding-top:20px; border-top:1px solid var(--line-strong); }
-    .chapter-link { display:flex; flex-direction:column; gap:4px; max-width:48%; padding:12px 15px; border:1px solid #dedbd3; border-radius:9px; background:#fff; color:#4b5360; text-decoration:none; transition:border-color .15s, background .15s; }
-    .chapter-link:hover { border-color:#b9b3a5; background:#fbfaf6; }
-    .chapter-link small { color:#88847a; font-size:.68rem; font-weight:850; letter-spacing:.09em; text-transform:uppercase; }
-    .chapter-link strong { font-size:.88rem; }
-    .chapter-link.next { margin-left:auto; text-align:right; }
-    .footer-note { margin-top:20px; color:#96918a; text-align:center; font-size:.72rem; letter-spacing:.04em; }
-
-    @media (max-width: 900px) {
-      .group-grid { grid-template-columns:repeat(2, minmax(0,1fr)); }
-      .featured-group { grid-template-columns:1fr; }
-      .featured-action { padding:18px; }
-    }
-    @media (max-width: 620px) {
-      .page-shell { width:min(100% - 24px, 1120px); padding-top:12px; }
-      .hero { border-radius:13px; }
-      .section { margin-top:31px; }
-      .section-heading { display:block; }
-      .section-heading p { margin-top:8px; }
-      .group-grid { grid-template-columns:1fr 1fr; gap:9px; }
-      .group-card { min-height:136px; padding:13px 12px; }
-      .group-card h3 { font-size:.97rem; }
-      .navigation-model { grid-template-columns:1fr 1fr; }
-      .navigation-step:not(:last-child)::after { display:none; }
-      .sequence-roadmap { padding:17px 14px; }
-      .sequence-track { gap:5px; }
-      .sequence-node { padding:10px 3px; }
-      .sequence-node strong { font-size:1.2rem; }
-      .sequence-node span { font-size:.55rem; }
-      .reading-grid { grid-template-columns:1fr; }
-      .chapter-links { margin-top:30px; }
-      .chapter-link { padding:10px; }
-      .chapter-link strong { font-size:.77rem; }
-    }
-    @media (max-width: 380px) {
-      .group-grid { grid-template-columns:1fr; }
-      .group-card { min-height:unset; }
-      .sequence-track { grid-template-columns:repeat(5, minmax(0, 1fr)); }
-      .chapter-links { flex-direction:column; }
-      .chapter-link { max-width:100%; }
-      .chapter-link.next { text-align:left; }
-    }
-    @media print {
-      body { background:#fff; }
-      .page-shell { width:100%; padding:0; }
-      .hero,.featured-group,.group-card,.sequence-roadmap,.reading-card { box-shadow:none; break-inside:avoid; }
-      .primary-link { color:#fff !important; }
-      .chapter-links { display:none; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Capítulo 5 — Sequências e Poderes Beyonder. Acesso aos compêndios de poderes organizados pelos nove grupos de Caminhos.">
+<title>Capítulo 5 — Sequências &amp; Poderes Beyonder | Senhor dos Mistérios RPG</title>
+<link rel="stylesheet" href="../assets/css/common.css">
+<link rel="stylesheet" href="../assets/css/print.css">
+<style>
+  /* Complementos discretos para a tabela de navegação, mantendo o padrão do Capítulo 4. */
+  .group-directory td { vertical-align: top; }
+  .group-directory td:first-child { width: 23%; }
+  .group-directory td:nth-child(2) { width: 49%; }
+  .group-directory td:last-child { width: 28%; }
+  .group-directory ul { margin: 0; padding-left: 1.15rem; }
+  .group-directory li { margin: .12rem 0; }
+  .group-status { display: inline-block; margin-bottom: .25rem; font-size: .88rem; }
+  .group-status.available { color: #315e49; font-weight: 700; }
+  .group-status.pending { color: #746b5c; }
+  .group-directory a { font-weight: 700; }
+  .sequence-order { color: #654b1c; font-weight: 700; }
+  @media (max-width: 760px) {
+    .group-directory td:first-child,
+    .group-directory td:nth-child(2),
+    .group-directory td:last-child { width: auto; }
+  }
+</style>
 </head>
 <body>
-  <main class="page-shell" id="topo">
-    <header class="hero" aria-labelledby="chapter-title">
-      <div class="hero-topline">
-        <span class="eyebrow">Senhor dos Mistérios RPG · Compêndio de poderes</span>
-        <span class="chapter-mark">Capítulo 05</span>
-      </div>
-      <h1 id="chapter-title">Sequências &amp; Poderes Beyonder</h1>
-      <p class="hero-lead">Consulte os poderes de cada Caminho nos compêndios organizados por grupo. Escolha um dos nove grupos abaixo para abrir sua página e chegar diretamente ao Caminho, à Sequência e às cartas correspondentes.</p>
-      <div class="hero-meta" aria-label="Estrutura do capítulo">
-        <span class="meta-chip"><strong>09</strong> grupos de Caminhos</span>
-        <span class="meta-chip"><strong>01</strong> página de grupo disponível</span>
-        <span class="meta-chip"><strong>09–05</strong> faixa atual das cartas preservadas</span>
-      </div>
-    </header>
 
-    <section class="section" id="grupos" aria-labelledby="groups-title">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">Catálogo principal</span>
-          <h2 id="groups-title">Escolha um grupo de Caminhos</h2>
-        </div>
-        <p>Cada grupo possui uma página própria. Nela, os Caminhos são apresentados separadamente e os poderes são organizados por Sequência.</p>
-      </div>
+<h1>Capítulo 5 — Sequências &amp; Poderes Beyonder</h1>
 
-      <article class="featured-group" aria-labelledby="group-01-title">
-        <div>
-          <div class="featured-overline">
-            <span class="group-number">01</span>
-            <span class="status"><span class="status-dot"></span> Página disponível</span>
-          </div>
-          <h3 id="group-01-title">Senhor dos Mistérios</h3>
-          <p class="featured-copy">Esta página preserva o material já desenvolvido dos Caminhos do Louco e do Erro. Abra o compêndio completo ou use os atalhos para entrar diretamente em um dos dois Caminhos.</p>
-          <div class="path-shortcuts" aria-label="Atalhos para os Caminhos do grupo Senhor dos Mistérios">
-            <a href="sequencias/01-senhor-dos-misterios.html#caminho-louco"><span>↗</span> Caminho do Louco</a>
-            <a href="sequencias/01-senhor-dos-misterios.html#caminho-erro"><span>↗</span> Caminho do Erro</a>
-          </div>
-        </div>
-        <div class="featured-action">
-          <span class="featured-action-label">Compêndio do grupo 01</span>
-          <a class="primary-link" href="sequencias/01-senhor-dos-misterios.html">
-            Abrir página de poderes <span class="arrow" aria-hidden="true">→</span>
-          </a>
-          <p class="featured-action-note">Caminhos incluídos: O Louco e O Erro · Sequências 9 a 5.</p>
-        </div>
-      </article>
+<p>Este capítulo reúne o acesso aos <strong>compêndios de poderes Beyonder</strong> dos 22 Caminhos. Cada grupo possui uma página própria, na qual os Caminhos são apresentados separadamente e seus poderes são organizados por Sequência.</p>
 
-      <div class="group-grid" aria-label="Demais grupos de Caminhos">
-        <article class="group-card" aria-labelledby="group-02-title">
-          <div class="group-card-top"><span class="group-card-number">GRUPO 02</span><span class="group-card-state">Em preparação</span></div>
-          <h3 id="group-02-title">Deus Todo-Poderoso</h3>
-          <p>Página de poderes ainda não disponibilizada.</p>
-        </article>
-        <article class="group-card" aria-labelledby="group-03-title">
-          <div class="group-card-top"><span class="group-card-number">GRUPO 03</span><span class="group-card-state">Em preparação</span></div>
-          <h3 id="group-03-title">Escuridão Eterna</h3>
-          <p>Página de poderes ainda não disponibilizada.</p>
-        </article>
-        <article class="group-card" aria-labelledby="group-04-title">
-          <div class="group-card-top"><span class="group-card-number">GRUPO 04</span><span class="group-card-state">Em preparação</span></div>
-          <h3 id="group-04-title">Calamidade da Destruição</h3>
-          <p>Página de poderes ainda não disponibilizada.</p>
-        </article>
-        <article class="group-card" aria-labelledby="group-05-title">
-          <div class="group-card-top"><span class="group-card-number">GRUPO 05</span><span class="group-card-state">Em preparação</span></div>
-          <h3 id="group-05-title">Demônio do Conhecimento</h3>
-          <p>Página de poderes ainda não disponibilizada.</p>
-        </article>
-        <article class="group-card" aria-labelledby="group-06-title">
-          <div class="group-card-top"><span class="group-card-number">GRUPO 06</span><span class="group-card-state">Em preparação</span></div>
-          <h3 id="group-06-title">Chave da Luz</h3>
-          <p>Página de poderes ainda não disponibilizada.</p>
-        </article>
-        <article class="group-card" aria-labelledby="group-07-title">
-          <div class="group-card-top"><span class="group-card-number">GRUPO 07</span><span class="group-card-state">Em preparação</span></div>
-          <h3 id="group-07-title">Deusa da Origem</h3>
-          <p>Página de poderes ainda não disponibilizada.</p>
-        </article>
-        <article class="group-card" aria-labelledby="group-08-title">
-          <div class="group-card-top"><span class="group-card-number">GRUPO 08</span><span class="group-card-state">Em preparação</span></div>
-          <h3 id="group-08-title">Pai dos Demônios</h3>
-          <p>Página de poderes ainda não disponibilizada.</p>
-        </article>
-        <article class="group-card" aria-labelledby="group-09-title">
-          <div class="group-card-top"><span class="group-card-number">GRUPO 09</span><span class="group-card-state">Em preparação</span></div>
-          <h3 id="group-09-title">A Anarquia</h3>
-          <p>Página de poderes ainda não disponibilizada.</p>
-        </article>
-      </div>
-    </section>
+<p>Para consultar uma capacidade, escolha o grupo ao qual o Caminho pertence, abra sua página e localize a Sequência correspondente. As cartas apresentam as informações necessárias para compreender e utilizar cada poder.</p>
 
-    <section class="section" aria-labelledby="navigation-title">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">Orientação de consulta</span>
-          <h2 id="navigation-title">Encontre um poder em quatro etapas</h2>
-        </div>
-        <p>A organização das páginas mantém o mesmo percurso de consulta, independentemente do grupo escolhido.</p>
-      </div>
-      <div class="navigation-model" aria-label="Percurso de navegação">
-        <div class="navigation-step"><small>Etapa 01</small><strong>Grupo de Caminhos</strong></div>
-        <div class="navigation-step"><small>Etapa 02</small><strong>Caminho</strong></div>
-        <div class="navigation-step"><small>Etapa 03</small><strong>Sequência</strong></div>
-        <div class="navigation-step"><small>Etapa 04</small><strong>Carta do poder</strong></div>
-      </div>
-    </section>
+<div class="box box-note">
+  <div class="box-title">Organização do capítulo</div>
+  <p>A página principal funciona como índice de acesso. O conteúdo dos poderes fica nos compêndios de cada grupo, e não nesta página. A organização permite consultar diretamente o Caminho e a Sequência desejados sem misturar as cartas de grupos diferentes.</p>
+</div>
 
-    <section class="section" aria-labelledby="roadmap-title">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">Método de desenvolvimento</span>
-          <h2 id="roadmap-title">Ordem de revisão das Sequências</h2>
-        </div>
-      </div>
-      <div class="sequence-roadmap">
-        <p>A criação e a revisão dos novos poderes serão feitas por faixa global: primeiro a Sequência 9 de todos os grupos; somente depois de concluir essa etapa, começa a Sequência 8. O mesmo processo será repetido até a Sequência 5.</p>
-        <div class="sequence-track" aria-label="Ordem de revisão: Sequência 9, 8, 7, 6 e 5">
-          <div class="sequence-node"><strong>09</strong><span>Primeira etapa</span></div>
-          <div class="sequence-node"><strong>08</strong><span>Segunda etapa</span></div>
-          <div class="sequence-node"><strong>07</strong><span>Terceira etapa</span></div>
-          <div class="sequence-node"><strong>06</strong><span>Quarta etapa</span></div>
-          <div class="sequence-node"><strong>05</strong><span>Quinta etapa</span></div>
-        </div>
-        <div class="preservation-note">
-          <span aria-hidden="true">◆</span>
-          <div><strong>Conteúdo preservado:</strong> os poderes já desenvolvidos dos Caminhos do Louco e do Erro permanecem como estão. A nova ordem de trabalho não implica refazer essas cartas.</div>
-        </div>
-      </div>
-    </section>
+<div class="box box-rule" id="grupos">
+  <div class="box-title">Acesso aos compêndios dos nove grupos</div>
+  <table class="group-directory">
+    <thead>
+      <tr>
+        <th>Grupo Acima da Sequência</th>
+        <th>Caminhos</th>
+        <th>Página de poderes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>01 — Senhor dos Mistérios</strong></td>
+        <td>
+          <ul>
+            <li><a href="sequencias/01-senhor-dos-misterios.html#caminho-louco">Caminho do Louco</a></li>
+            <li><a href="sequencias/01-senhor-dos-misterios.html#caminho-erro">Caminho do Erro</a></li>
+            <li>Caminho da Porta <span class="group-status pending">(em preparação)</span></li>
+          </ul>
+        </td>
+        <td>
+          <span class="group-status available">Página disponível</span><br>
+          <a href="sequencias/01-senhor-dos-misterios.html">Abrir compêndio do grupo 01 →</a>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>02 — Deus Todo-Poderoso</strong></td>
+        <td>Visionário, Sol, Tirano, Torre Branca e Enforcado.</td>
+        <td><span class="group-status pending">Página em preparação.</span></td>
+      </tr>
+      <tr>
+        <td><strong>03 — Escuridão Eterna</strong></td>
+        <td>Escuridão, Morte e Gigante do Crepúsculo.</td>
+        <td><span class="group-status pending">Página em preparação.</span></td>
+      </tr>
+      <tr>
+        <td><strong>04 — Calamidade da Destruição</strong></td>
+        <td>Demônia e Sacerdote Vermelho.</td>
+        <td><span class="group-status pending">Página em preparação.</span></td>
+      </tr>
+      <tr>
+        <td><strong>05 — Demônio do Conhecimento</strong></td>
+        <td>Eremita e Paragon.</td>
+        <td><span class="group-status pending">Página em preparação.</span></td>
+      </tr>
+      <tr>
+        <td><strong>06 — Chave da Luz</strong></td>
+        <td>Roda da Fortuna.</td>
+        <td><span class="group-status pending">Página em preparação.</span></td>
+      </tr>
+      <tr>
+        <td><strong>07 — Deusa da Origem</strong></td>
+        <td>Mãe e Lua.</td>
+        <td><span class="group-status pending">Página em preparação.</span></td>
+      </tr>
+      <tr>
+        <td><strong>08 — Pai dos Demônios</strong></td>
+        <td>Abismo e Acorrentado.</td>
+        <td><span class="group-status pending">Página em preparação.</span></td>
+      </tr>
+      <tr>
+        <td><strong>09 — A Anarquia</strong></td>
+        <td>Imperador Negro e Justiciar.</td>
+        <td><span class="group-status pending">Página em preparação.</span></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
-    <section class="section" aria-labelledby="cards-title">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">Leitura das cartas</span>
-          <h2 id="cards-title">O que você encontrará em cada poder</h2>
-        </div>
-        <p>As informações específicas de cada capacidade ficam na própria carta, junto de sua descrição e das condições necessárias para aplicá-la.</p>
-      </div>
-      <div class="reading-grid">
-        <article class="reading-card">
-          <h3>Quantidade por Sequência</h3>
-          <p>A quantidade de poderes varia conforme a Sequência e é indicada na respectiva página. Marcos de Digestão não concedem poderes adicionais automaticamente.</p>
-        </article>
-        <article class="reading-card">
-          <h3>Ficha técnica</h3>
-          <p><strong>Execução</strong> e <strong>Custo</strong> identificam quando e quanto o uso exige. <strong>Alcance</strong>, <strong>Alvo</strong>, <strong>Duração</strong> e <strong>Concentração</strong> delimitam a aplicação do efeito.</p>
-        </article>
-        <article class="reading-card">
-          <h3>Descrição</h3>
-          <p>Apresenta o funcionamento do poder, seus efeitos, limites, condições, exceções e eventuais procedimentos de resolução. Nem todo efeito exige um teste.</p>
-        </article>
-        <article class="reading-card">
-          <h3>Progressão</h3>
-          <p>Registra como o poder se desenvolve nas Sequências seguintes. Aplique os aprimoramentos conforme a indicação da própria carta.</p>
-        </article>
-      </div>
-    </section>
+<div class="separator"></div>
 
-    <nav class="chapter-links" aria-label="Referências entre capítulos">
-      <a class="chapter-link" href="04-pathways.html">
-        <small>Capítulo anterior</small>
-        <strong>← Capítulo 4 — Os 22 Caminhos</strong>
-      </a>
-      <a class="chapter-link next" href="06-atuacao.html">
-        <small>Próximo capítulo</small>
-        <strong>Capítulo 6 — Progressão no RPG →</strong>
-      </a>
-    </nav>
-    <p class="footer-note">Senhor dos Mistérios RPG · Capítulo 5 — Sequências &amp; Poderes Beyonder</p>
-  </main>
+<h2>Como localizar um poder</h2>
+<div class="box box-rule">
+  <ol>
+    <li><strong>Escolha o grupo:</strong> utilize o índice acima para abrir o compêndio correspondente.</li>
+    <li><strong>Escolha o Caminho:</strong> cada compêndio separa os Caminhos pertencentes ao grupo.</li>
+    <li><strong>Localize a Sequência:</strong> os poderes são organizados por estágio de progressão.</li>
+    <li><strong>Consulte a carta:</strong> leia a ficha técnica, a descrição e a progressão do poder.</li>
+  </ol>
+</div>
+
+<h2>Ordem de desenvolvimento</h2>
+<p>A revisão dos poderes será realizada por Sequência, abrangendo todos os grupos antes de avançar para o estágio seguinte. A ordem de trabalho será:</p>
+<p class="sequence-order">Sequência 9 → Sequência 8 → Sequência 7 → Sequência 6 → Sequência 5.</p>
+<div class="box box-note">
+  <div class="box-title">Conteúdo já desenvolvido</div>
+  <p>As cartas existentes dos <strong>Caminhos do Louco e do Erro</strong>, no grupo Senhor dos Mistérios, serão preservadas como estão. A nova organização não implica refazer esse conteúdo.</p>
+</div>
+
+<nav class="book-nav" aria-label="Navegação entre capítulos">
+  <a href="04-pathways.html">← Capítulo 4 — Os 22 Caminhos</a>
+  <a href="06-atuacao.html">Capítulo 6 — Progressão no RPG →</a>
+</nav>
+
+<p class="small-note" style="text-align:center;margin-top:1.2rem">Senhor dos Mistérios RPG · Capítulo 5 — Sequências &amp; Poderes Beyonder</p>
+
 </body>
 </html>
