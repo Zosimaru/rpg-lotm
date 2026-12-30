@@ -1,11 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Capítulo 7 — Conflitos | Senhor dos Mistérios RPG</title>
-<link rel="stylesheet" href="../assets/css/common.css">
-<link rel="stylesheet" href="../assets/css/print.css">
+<link href="../assets/css/common.css" rel="stylesheet"/>
+<link href="../assets/css/print.css" rel="stylesheet"/>
 <style>
   .conflict-chapter { max-width: 1080px; margin: 0 auto; padding: 1rem 1.25rem 2rem; color: #28241e; line-height: 1.62; }
   .conflict-chapter h1 { margin: 0 0 1rem; padding-bottom: .65rem; border-bottom: 3px solid #9a742b; color: #765719; }
@@ -97,60 +98,52 @@
 </head>
 <body>
 <main class="conflict-chapter" id="topo">
-
 <h1>Capítulo 7 — Conflitos</h1>
-
 <blockquote>
   “Em Backlund, os revólveres falam primeiro e as perguntas vêm depois. Mas, diante de um Beyonder, até o silêncio pode se tornar uma ameaça.”
   <span class="cite">— Detetive particular anônimo, distrito de East Borough</span>
 </blockquote>
-
 <div class="intro-panel">
-  <p>Em <strong>Senhor dos Mistérios RPG</strong>, um conflito não se limita à violência: uma negociação, um interrogatório ou uma disputa de vontades podem ser tão decisivos quanto enfrentar um monstro. Este capítulo apresenta a estrutura de Foco e resolução de ações usada nesses confrontos, além das regras específicas para ataques, ferimentos, proteção, condições e poderes Beyonder. <strong>O sistema possui quatro tipos de teste: Ataque (1d20), Habilidade (2d10), Lucidez (2d10) e Resistência (2d10)</strong>, conforme o Capítulo 3. Nos conflitos, ataques diretos são Testes de Ataque; manobras e disputas de capacidades são normalmente Testes de Habilidade; efeitos que precisam ser suportados exigem Testes de Resistência. Testes de Lucidez seguem sua regra própria quando forem exigidos.</p>
+<p>Em <strong>Senhor dos Mistérios RPG</strong>, um conflito não se limita à violência: uma negociação, um interrogatório ou uma disputa de vontades podem ser tão decisivos quanto enfrentar um monstro. Este capítulo apresenta a estrutura de Foco e resolução de ações usada nesses confrontos, além das regras específicas para ataques, ferimentos, proteção, condições e poderes Beyonder. <strong>O sistema possui quatro tipos de teste: Ataque (1d20), Habilidade (1d20), Lucidez (1d20) e Resistência (1d20)</strong>, conforme o Capítulo 3. Nos conflitos, ataques diretos são Testes de Ataque; manobras e disputas de capacidades são normalmente Testes de Habilidade; efeitos que precisam ser suportados exigem Testes de Resistência. Testes de Lucidez seguem sua regra própria quando forem exigidos.</p>
 </div>
-
-<nav class="toc" aria-label="Sumário do capítulo">
-  <div class="toc-title">Neste capítulo</div>
-  <ol>
-    <li><a href="#fundamentos">Fundamentos dos Conflitos</a></li>
-    <li><a href="#foco">Foco</a>
-      <ol><li><a href="#relogio-de-ciclo">Relógio de Ciclo</a></li></ol>
-    </li>
-    <li><a href="#acoes">Movimentos e Ações durante o Foco</a></li>
-    <li><a href="#ataques">Ataques</a></li>
-    <li><a href="#resistencia">Resistência a Poderes</a></li>
-    <li><a href="#dano">Dano e Limiares</a></li>
-    <li><a href="#vestimentas">Proteção</a></li>
-    <li><a href="#condicoes">Condições</a></li>
-    <li><a href="#pv-morte">Incapacitação, Morte e Cura</a></li>
-    <li><a href="#poderes">Poderes Beyonder em Conflitos</a></li>
-    <li><a href="#exemplo">Exemplo de Conflito</a></li>
-    <li><a href="#resumo">Resumo de Referência</a></li>
-  </ol>
+<nav aria-label="Sumário do capítulo" class="toc">
+<div class="toc-title">Neste capítulo</div>
+<ol>
+<li><a href="#fundamentos">Fundamentos dos Conflitos</a></li>
+<li><a href="#foco">Foco</a>
+<ol><li><a href="#relogio-de-ciclo">Relógio de Ciclo</a></li></ol>
+</li>
+<li><a href="#acoes">Movimentos e Ações durante o Foco</a></li>
+<li><a href="#ataques">Ataques</a></li>
+<li><a href="#resistencia">Resistência a Poderes</a></li>
+<li><a href="#dano">Dano e Limiares</a></li>
+<li><a href="#vestimentas">Proteção</a></li>
+<li><a href="#condicoes">Condições</a></li>
+<li><a href="#pv-morte">Incapacitação, Morte e Cura</a></li>
+<li><a href="#poderes">Poderes Beyonder em Conflitos</a></li>
+<li><a href="#exemplo">Exemplo de Conflito</a></li>
+<li><a href="#resumo">Resumo de Referência</a></li>
+</ol>
 </nav>
-
 <section id="fundamentos">
 <h2>1. Fundamentos dos Conflitos</h2>
-
 <h3>Glossário do Conflito</h3>
 <p>Estes termos identificam quem participa do conflito e como as oportunidades de agir são organizadas.</p>
 <div class="two-col">
-  <div class="mini-card"><strong>Conflito</strong><br>Situação em que objetivos, interesses ou vontades se opõem e podem produzir consequências relevantes. Pode envolver negociação, interrogatório, disputa social, confronto físico ou ameaça sobrenatural.</div>
-  <div class="mini-card"><strong>Cena</strong><br>Unidade contínua da narrativa concentrada em uma situação específica: o que está acontecendo, quem está envolvido e qual questão imediata está em foco. Uma cena começa quando essa situação passa a ser acompanhada em jogo e termina quando sua questão central se resolve, os personagens se afastam dela ou uma mudança significativa de tempo, lugar, participantes ou objetivo estabelece uma nova situação. A cena não tem duração fixa e não é definida pela quantidade de rolagens ou turnos. Pode envolver exploração, interação, investigação, viagem ou conflito; nem toda cena exige testes ou regras de combate.</div>
-  <div class="mini-card"><strong>Sessão</strong><br>Encontro de jogo em que os participantes se reúnem para jogar. Uma sessão pode conter várias cenas, e uma cena pode continuar em outra sessão se a mesma situação permanecer em andamento. Sessão e cena não são a mesma unidade: limites de recompensa expressos por sessão são contados por encontro de jogo, não pelo número de cenas.</div>
-  <div class="mini-card"><strong>Jogador</strong><br>Pessoa que participa da mesa e toma decisões por um dos lados envolvidos no conflito. Cada jogador pode receber o Foco até duas vezes por ciclo, respeitando as regras de transferência.</div>
-  <div class="mini-card"><strong>Ameaça</strong><br>Oponente, criatura, grupo ou força conduzida pelo Mestre que cria obstáculos ou riscos aos jogadores. Cada ameaça controlada separadamente conta como um participante distinto.</div>
-  <div class="mini-card"><strong>Participantes</strong><br>Conjunto formado pelos jogadores e pelas ameaças que podem receber o Foco e agir durante o conflito.</div>
-  <div class="mini-card"><strong>Mestre</strong><br>Responsável por conduzir as ameaças, interpretar as consequências das ações e administrar as passagens de Foco e as Fichas de Interrupção.</div>
-  <div class="mini-card"><strong>Foco</strong><br>Determina quem age naquele momento. Quem o recebe conduz seu turno, descrevendo e resolvendo suas ações e deslocamentos. Sua passagem alterna as oportunidades entre jogadores e ameaças conforme as escolhas, os resultados e as interrupções previstas nas regras.</div>
-  <div class="mini-card"><strong>Turno</strong><br>Período em que um participante está com o Foco. Nele, pode realizar uma Ação Principal e seu Movimento, em qualquer ordem, além de uma Ação Bônus quando uma regra a conceder. Reações seguem gatilhos próprios.</div>
-  <div class="mini-card"><strong>Ciclo de conflito</strong><br>Conjunto de turnos que se encerra depois que todos os jogadores envolvidos receberam o Foco e o Mestre resolve o Foco final com uma ameaça elegível — ou o pula quando não puder realizar um turno válido.</div>
-  <div class="mini-card"><strong>Marcador de turno</strong><br>Ficha, moeda ou peça colocada junto a um participante quando ele começa um turno. Registra quantas vezes recebeu o Foco no ciclo e é removida quando o ciclo termina.</div>
-  <div class="mini-card"><strong>Ficha de Interrupção</strong><br>Recurso exclusivo do Mestre, mantido separado dos marcadores de turno. É obtido e gasto conforme as regras de Foco para inserir ameaças ou permitir um segundo turno de uma ameaça no ciclo.</div>
-  <div class="mini-card"><strong>Falha</strong><br>Tentativa de afetar uma ameaça que não alcança o objetivo ou é resistida, evitada ou neutralizada.</div>
-  <div class="mini-card"><strong>Transferência de Foco</strong><br>Passagem do Foco ao final de um turno. O jogador escolhe outro jogador ou o Mestre; quando o Mestre conclui o turno de uma ameaça, escolhe um jogador que ainda possa receber o Foco ou resolve o Foco final do ciclo.</div>
-  
-  
+<div class="mini-card"><strong>Conflito</strong><br/>Situação em que objetivos, interesses ou vontades se opõem e podem produzir consequências relevantes. Pode envolver negociação, interrogatório, disputa social, confronto físico ou ameaça sobrenatural.</div>
+<div class="mini-card"><strong>Cena</strong><br/>Unidade contínua da narrativa concentrada em uma situação específica: o que está acontecendo, quem está envolvido e qual questão imediata está em foco. Uma cena começa quando essa situação passa a ser acompanhada em jogo e termina quando sua questão central se resolve, os personagens se afastam dela ou uma mudança significativa de tempo, lugar, participantes ou objetivo estabelece uma nova situação. A cena não tem duração fixa e não é definida pela quantidade de rolagens ou turnos. Pode envolver exploração, interação, investigação, viagem ou conflito; nem toda cena exige testes ou regras de combate.</div>
+<div class="mini-card"><strong>Sessão</strong><br/>Encontro de jogo em que os participantes se reúnem para jogar. Uma sessão pode conter várias cenas, e uma cena pode continuar em outra sessão se a mesma situação permanecer em andamento. Sessão e cena não são a mesma unidade: limites de recompensa expressos por sessão são contados por encontro de jogo, não pelo número de cenas.</div>
+<div class="mini-card"><strong>Jogador</strong><br/>Pessoa que participa da mesa e toma decisões por um dos lados envolvidos no conflito. Cada jogador pode receber o Foco até duas vezes por ciclo, respeitando as regras de transferência.</div>
+<div class="mini-card"><strong>Ameaça</strong><br/>Oponente, criatura, grupo ou força conduzida pelo Mestre que cria obstáculos ou riscos aos jogadores. Cada ameaça controlada separadamente conta como um participante distinto.</div>
+<div class="mini-card"><strong>Participantes</strong><br/>Conjunto formado pelos jogadores e pelas ameaças que podem receber o Foco e agir durante o conflito.</div>
+<div class="mini-card"><strong>Mestre</strong><br/>Responsável por conduzir as ameaças, interpretar as consequências das ações e administrar as passagens de Foco e as Fichas de Interrupção.</div>
+<div class="mini-card"><strong>Foco</strong><br/>Determina quem age naquele momento. Quem o recebe conduz seu turno, descrevendo e resolvendo suas ações e deslocamentos. Sua passagem alterna as oportunidades entre jogadores e ameaças conforme as escolhas, os resultados e as interrupções previstas nas regras.</div>
+<div class="mini-card"><strong>Turno</strong><br/>Período em que um participante está com o Foco. Nele, pode realizar uma Ação Principal e seu Movimento, em qualquer ordem, além de uma Ação Bônus quando uma regra a conceder. Reações seguem gatilhos próprios.</div>
+<div class="mini-card"><strong>Ciclo de conflito</strong><br/>Conjunto de turnos que se encerra depois que todos os jogadores envolvidos receberam o Foco e o Mestre resolve o Foco final com uma ameaça elegível — ou o pula quando não puder realizar um turno válido.</div>
+<div class="mini-card"><strong>Marcador de turno</strong><br/>Ficha, moeda ou peça colocada junto a um participante quando ele começa um turno. Registra quantas vezes recebeu o Foco no ciclo e é removida quando o ciclo termina.</div>
+<div class="mini-card"><strong>Ficha de Interrupção</strong><br/>Recurso exclusivo do Mestre, mantido separado dos marcadores de turno. É obtido e gasto conforme as regras de Foco para inserir ameaças ou permitir um segundo turno de uma ameaça no ciclo.</div>
+<div class="mini-card"><strong>Falha</strong><br/>Tentativa de afetar uma ameaça que não alcança o objetivo ou é resistida, evitada ou neutralizada.</div>
+<div class="mini-card"><strong>Transferência de Foco</strong><br/>Passagem do Foco ao final de um turno. O jogador escolhe outro jogador ou o Mestre; quando o Mestre conclui o turno de uma ameaça, escolhe um jogador que ainda possa receber o Foco ou resolve o Foco final do ciclo.</div>
 </div>
 <p>
   Uma <strong>Cena</strong> pode conter um conflito inteiro, apenas parte dele ou nenhum
@@ -160,563 +153,533 @@
   encerramento de um ciclo não cria automaticamente uma nova Cena.
 </p>
 <p>O <strong>Foco</strong> alterna as oportunidades de agir entre jogadores e ameaças, sem uma ordem pré-definida. Os turnos são organizados em <strong>ciclos de conflito</strong>. Normalmente, o ciclo se encerra com um turno de ameaça depois que todos os jogadores tiverem recebido o Foco ao menos uma vez. Quando uma ação favorece as ameaças, o Foco passa ao Mestre ao final do turno do jogador. <strong>Fichas de Interrupção</strong> permitem inserir ameaças ou autorizar um segundo turno de uma ameaça.</p>
-
 <div class="rule-box">
-  <div class="box-title">Resolução básica</div>
-  <p>Quando uma ação durante um conflito tiver resultado incerto e consequências relevantes, identifique a combinação de Atributo e Proficiência adequada à abordagem ou à fonte. A rolagem e a aplicação de Vantagem e Desvantagem seguem as regras do Capítulo 3:</p>
-  <span class="formula">Atributo + Proficiência</span>
-  <p>Compare o resultado à Evasão do alvo ou à Classe de Dificuldade (CD) indicada pelo poder ou pela situação. O Mestre escolhe o Atributo conforme a abordagem descrita pelo jogador e acrescenta uma Proficiência quando houver treinamento diretamente pertinente.</p>
-  <p><strong>Como interpretar a fórmula:</strong> nas rolagens, os termos Atributo e Proficiência representam os respectivos bônus derivados dos valores registrados na ficha, e não os Pontos brutos. Os Pontos só são utilizados quando uma regra os mencionar expressamente.</p>
+<div class="box-title">Resolução básica</div>
+<p>Quando uma ação durante um conflito tiver resultado incerto e consequências relevantes, identifique a combinação de Atributo e Proficiência adequada à abordagem ou à fonte. A rolagem e a aplicação de Vantagem e Desvantagem seguem as regras do Capítulo 3:</p>
+<span class="formula">Atributo + Proficiência</span>
+<p>Compare o resultado à Evasão do alvo ou à Classe de Dificuldade (CD) indicada pelo poder ou pela situação. O Mestre escolhe o Atributo conforme a abordagem descrita pelo jogador e acrescenta uma Proficiência quando houver treinamento diretamente pertinente.</p>
+<p><strong>Como interpretar a fórmula:</strong> nas rolagens, os termos Atributo e Proficiência representam os respectivos bônus derivados dos valores registrados na ficha, e não os Pontos brutos. Os Pontos só são utilizados quando uma regra os mencionar expressamente.</p>
 </div>
-
 </section>
-
 <section id="foco">
 <h2>2. Foco e Ciclos de Conflito</h2>
 <p>O <strong>Foco</strong> determina quem age. Quem o recebe inicia seu turno e pode realizar uma Ação Principal, Ação Bônus e seu Movimento, em qualquer ordem. A passagem do Foco segue dois fluxos: quando está com um jogador e quando está com o Mestre.</p>
-
 <h3>Quando o Jogador está com o Foco</h3>
 <p>Ao terminar seu turno, o jogador decide para quem o Foco será passado, observando os limites do ciclo:</p>
 <ol>
-  <li><strong>Passar para outro jogador:</strong> escolha um jogador que ainda não tenha atingido o limite de dois turnos no ciclo. Se o Mestre não interromper, recebe
- <strong>1 Ficha de Interrupção</strong> ao final desse turno.</li>
-  <li><strong>Conceder o segundo turno a um jogador:</strong> por escolha dos jogadores, um jogador pode receber o Foco pela segunda vez no ciclo.
+<li><strong>Passar para outro jogador: </strong>o jogador escolhe outro jogador para receber o Foco. Se o Mestre não interromper a transferência antes do início do turno do destinatário, recebe 1 Ficha de Interrupção ao final do turno do destinatário.</li>
+<li><strong>Conceder o segundo turno a um jogador:</strong> por escolha dos jogadores, um jogador pode receber o Foco pela segunda vez no ciclo.
  Essa ativação concede ao Mestre <strong>2 Fichas de Interrupção</strong>, independentemente de interrupção do Mestre. Apenas um jogador pode receber um segundo turno por ciclo; ninguém pode receber um terceiro.</li>
-  <li><strong>Passar voluntariamente para o Mestre:</strong> o Mestre escolhe uma ameaça elegível para receber o Foco. Essa passagem não gera Ficha de Interrupção.</li>
-  <li><strong>Quando ocorre uma falha:</strong> o jogador conclui seu turno normalmente. Ao final dele, o Foco passa obrigatoriamente ao Mestre, que escolhe uma ameaça elegível. Essa passagem prevalece sobre a escolha de transferir o Foco para outro jogador e não gera Ficha de Interrupção.</li>
+<li><strong>Passar voluntariamente para o Mestre:</strong> o Mestre escolhe uma ameaça elegível para receber o Foco. Essa passagem não gera Ficha de Interrupção.</li>
+<li><strong>Quando ocorre uma falha:</strong> o jogador conclui seu turno normalmente. Ao final dele, o Foco passa obrigatoriamente ao Mestre, que escolhe uma ameaça elegível. Essa passagem prevalece sobre a escolha de transferir o Foco para outro jogador e não gera Ficha de Interrupção.</li>
 </ol>
-
 <h4>O que conta como falha</h4>
 <p>Conta como falha um teste que não alcance a CD, ou tentativa de afetar uma ameaça que não alcança o objetivo, seja resistida, evitada ou neutralizada, mesmo que cause algum dano. Contra vários alvos, só há falha quando 
 mais da metade dos testes do jogador fracassa; se várias ameaças resistirem ao mesmo efeito, quando <strong>mais da metade</strong> obtiver sucesso na resistência. Se houver um caso em que metade resista e metade não, não conta como uma falha.</p>
 <p>Cada turno de jogador gera, no máximo, <strong>uma passagem obrigatória ao Mestre por falha</strong>.</p>
-
 <h3>Quando o Mestre está com o Foco</h3>
 <p>Ao receber o Foco por falha ou por passagem voluntária de um jogador, o Mestre escolhe qual ameaça vai agir. Depois do turno da ameaça, o Foco volta ao grupo de jogadores, seguindo a situação do ciclo:</p>
 <ul>
-  <li><strong>Se ainda houver jogador que não recebeu o Foco no ciclo:</strong> o Mestre escolhe um desses jogadores para iniciar o próximo turno. Nessa passagem, deve escolher alguém que ainda não tenha recebido o Foco no ciclo; o Mestre não concede o segundo turno de um jogador.</li>
-  <li><strong>Se todos os jogadores já receberam o Foco ao menos uma vez:</strong> trata-se do <strong>Foco final do Mestre</strong>. A ameaça conclui seu turno e o ciclo se encerra; em seguida, os marcadores são retirados e o Mestre escolhe um jogador para iniciar o próximo ciclo.</li>
-  <li><strong>Se não houver ameaça elegível ou recursos para autorizar outro turno:</strong> o Mestre não realiza um turno de ameaça. Se ainda houver jogador que não recebeu o Foco, passa-o para um deles e o ciclo continua. Se for o Foco final, pule-o, encerre o ciclo e escolha um jogador para iniciar o próximo.</li>
+<li><strong>Se ainda houver jogador que não recebeu o Foco no ciclo:</strong> o Mestre escolhe um desses jogadores para iniciar o próximo turno. Nessa passagem, deve escolher alguém que ainda não tenha recebido o Foco no ciclo; o Mestre não concede o segundo turno de um jogador.</li>
+<li><strong>Se todos os jogadores já receberam o Foco ao menos uma vez:</strong> trata-se do <strong>Foco final do Mestre</strong>. A ameaça conclui seu turno e o ciclo se encerra; em seguida, os marcadores são retirados e o Mestre escolhe um jogador para iniciar o próximo ciclo.</li>
+<li><strong>Se não houver ameaça elegível ou recursos para autorizar outro turno:</strong> o Mestre não realiza um turno de ameaça. Se ainda houver jogador que não recebeu o Foco, passa-o para um deles e o ciclo continua. Se for o Foco final, pule-o, encerre o ciclo e escolha um jogador para iniciar o próximo.</li>
 </ul>
-
 <h4>Limites das ameaças</h4>
 <p>Cada ameaça pode receber o Foco normalmente <strong>uma vez por ciclo</strong>. Uma segunda participação só é permitida se o Mestre gastar <strong>2 Fichas de Interrupção</strong> ou se uma regra ou habilidade específica autorizar expressamente esse turno adicional. Ameaças conduzidas como uma única unidade compartilham os mesmos marcadores e contam como uma única ameaça; se forem conduzidas separadamente, cada uma conta como participante distinto.</p>
-
 <h3>Fichas de Interrupção</h3>
 <p>O Mestre começa cada conflito com <strong>0 fichas</strong> e pode acumular no máximo <strong>2</strong>. Recebe fichas apenas pelas transferências voluntárias entre jogadores. Fichas excedentes são descartadas; as não gastas permanecem entre os ciclos.</p>
-<div class="interruption-cost-grid" aria-label="Custos das Fichas de Interrupção">
-  <div class="interruption-cost-card">
-    <span class="interruption-cost-number" aria-label="Uma ficha">1</span>
-    <div>
-      <strong>Inserir uma ameaça que ainda não agiu</strong>
-      <p>Gaste 1 ficha para interromper o início de um turno e colocar em Foco uma ameaça que ainda não recebeu o Foco no ciclo atual.</p>
-    </div>
-  </div>
-  <div class="interruption-cost-card">
-    <span class="interruption-cost-number" aria-label="Duas fichas">2</span>
-    <div>
-      <strong>Inserir uma ameaça que já agiu</strong>
-      <p>Gaste 2 fichas para interromper o início de um turno e colocar em Foco uma ameaça que já recebeu o Foco no ciclo. Ela realiza seu segundo turno, como na interrupção de 1 ficha.</p>
-    </div>
-  </div>
+<div aria-label="Custos das Fichas de Interrupção" class="interruption-cost-grid">
+<div class="interruption-cost-card">
+<span aria-label="Uma ficha" class="interruption-cost-number">1</span>
+<div>
+<strong>Inserir uma ameaça que ainda não agiu</strong>
+<p>Gaste 1 ficha para interromper o início de um turno e colocar em Foco uma ameaça que ainda não recebeu o Foco no ciclo atual.</p>
+</div>
+</div>
+<div class="interruption-cost-card">
+<span aria-label="Duas fichas" class="interruption-cost-number">2</span>
+<div>
+<strong>Inserir uma ameaça que já agiu</strong>
+<p>Gaste 2 fichas para interromper o início de um turno e colocar em Foco uma ameaça que já recebeu o Foco no ciclo. Ela realiza seu segundo turno, como na interrupção de 1 ficha.</p>
+</div>
+</div>
 </div>
 <p class="interruption-note">Em ambos os casos, a ameaça inserida age antes do participante interrompido. Depois, o Foco retorna a esse participante, que realiza seu turno normalmente. Uma regra ou habilidade específica pode autorizar uma segunda participação sem custo.</p>
 <ul>
-  <li><strong>Foco de Jogador a Jogador interrompido:</strong> se o Mestre interromper uma transferência entre jogadores, não há geração da Ficha de Interrupção que normalmente ocorreria.</li>
-  <li><strong>Foco final:</strong> o Mestre pode usar as mesmas regras para interromper o Foco final, apenas a última ativação é considerada como Foco final.</li>
+<li><strong>Foco de Jogador a Jogador interrompido: </strong>se o Mestre interromper a transferência antes de o destinatário começar seu turno, a transferência não gera a Ficha de Interrupção que seria concedida ao final desse turno.</li>
+<li><strong>Foco final:</strong> o Mestre pode usar as mesmas regras para interromper o Foco final, apenas a última ativação é considerada como Foco final.</li>
 </ul>
-
 <div class="rule-box">
-  <div class="box-title">Marcadores de turno e encerramento do ciclo</div>
-  <p>Use marcadores para acompanhar quantas vezes cada participante recebeu o Foco. Coloque um marcador quando o turno começar e um segundo marcador distinto quando houver um segundo turno autorizado.</p>
-  <div class="cycle-marker-panel">
-    <span class="cycle-marker-token" aria-label="Marcadores de turno do jogador">J</span>
-    <div>
-      <strong>Jogadores</strong>
-      <p class="small">Um marcador para o primeiro turno e outro, de cor ou formato diferente, para o segundo. Lembrando que apenas um jogador pode agir duas vezes no ciclo.</p>
-    </div>
-  </div>
-  <div class="cycle-marker-panel">
-    <span class="cycle-marker-token" aria-label="Marcadores de turno da ameaça">A</span>
-    <div>
-      <strong>Ameaças</strong>
-      <p class="small">Um marcador para o turno normal e um segundo marcador apenas quando o turno adicional for autorizado por duas fichas ou por uma regra específica.</p>
-    </div>
-  </div>
-  <p>O ciclo termina depois que todos os jogadores tiverem recebido o Foco ao menos uma vez e o Mestre resolver o Foco final com uma ameaça — ou pular esse Foco por não ter uma ameaça elegível (que não tenha uma marcador). Retire todos os marcadores ao encerrar o ciclo. As Fichas de Interrupção não são reiniciadas.</p>
+<div class="box-title">Marcadores de turno e encerramento do ciclo</div>
+<p>Use marcadores para acompanhar quantas vezes cada participante recebeu o Foco. Coloque um marcador quando o turno começar e um segundo marcador distinto quando houver um segundo turno autorizado.</p>
+<div class="cycle-marker-panel">
+<span aria-label="Marcadores de turno do jogador" class="cycle-marker-token">J</span>
+<div>
+<strong>Jogadores</strong>
+<p class="small">Um marcador para o primeiro turno e outro, de cor ou formato diferente, para o segundo. Lembrando que apenas um jogador pode agir duas vezes no ciclo.</p>
 </div>
-
-<section id="relogio-de-ciclo" class="rule-box">
-  <h3>Relógio de Ciclo</h3>
-  <p>Um efeito, uma habilidade ou um acontecimento narrativo pode criar um <strong>Relógio de Ciclo</strong> para indicar quanto falta para ele terminar ou acontecer. Todo relógio deve começar com um valor numérico definido, apresentado junto ao nome, como <strong>Relógio de Ciclo 2</strong>.</p>
-  <ul>
-    <li><strong>Contagem:</strong> ao final de cada Ciclo de Conflito, reduza o valor do relógio em 1.</li>
-    <li><strong>Efeito contínuo:</strong> se a descrição indicar que o efeito dura durante a contagem, ele permanece ativo enquanto o relógio tiver valor acima de 0. Quando o valor chegar a 0, o efeito termina.</li>
-    <li><strong>Efeito adiado:</strong> se a descrição indicar que o efeito acontece ao final da contagem, ele é ativado quando o relógio chega a 0.</li>
-  </ul>
-  <p>A descrição que criar o relógio deve indicar qual desses comportamentos se aplica. Quando o valor chegar a 0, resolva o término ou a ativação conforme indicado e remova o relógio.</p>
+</div>
+<div class="cycle-marker-panel">
+<span aria-label="Marcadores de turno da ameaça" class="cycle-marker-token">A</span>
+<div>
+<strong>Ameaças</strong>
+<p class="small">Um marcador para o turno normal e um segundo marcador apenas quando o turno adicional for autorizado por duas fichas ou por uma regra específica.</p>
+</div>
+</div>
+<p>O ciclo termina depois que todos os jogadores tiverem recebido o Foco ao menos uma vez e o Mestre resolver o Foco final com uma ameaça — ou pular esse Foco por não ter uma ameaça elegível (que não tenha uma marcador). Retire todos os marcadores ao encerrar o ciclo. As Fichas de Interrupção não são reiniciadas.</p>
+</div>
+<section class="rule-box" id="relogio-de-ciclo">
+<h3>Relógio de Ciclo</h3>
+<p>Um efeito, uma habilidade ou um acontecimento narrativo pode criar um <strong>Relógio de Ciclo</strong> para indicar quanto falta para ele terminar ou acontecer. Todo relógio deve começar com um valor numérico definido, apresentado junto ao nome, como <strong>Relógio de Ciclo 2</strong>.</p>
+<ul>
+<li><strong>Contagem:</strong> ao final de cada Ciclo de Conflito, reduza o valor do relógio em 1.</li>
+<li><strong>Efeito contínuo:</strong> se a descrição indicar que o efeito dura durante a contagem, ele permanece ativo enquanto o relógio tiver valor acima de 0. Quando o valor chegar a 0, o efeito termina.</li>
+<li><strong>Efeito adiado:</strong> se a descrição indicar que o efeito acontece ao final da contagem, ele é ativado quando o relógio chega a 0.</li>
+</ul>
+<p>A descrição que criar o relógio deve indicar qual desses comportamentos se aplica. Quando o valor chegar a 0, resolva o término ou a ativação conforme indicado e remova o relógio.</p>
 </section>
-
 <div class="note-box">
-  <strong>Exemplo — fluxo do jogador:</strong> Ana conclui seu turno e passa o Foco para Dmitri. Dmitri começa e conclui seu turno; ao final, o Mestre recebe 1 Ficha de Interrupção. Se o Mestre não 
+<strong>Exemplo — fluxo do jogador:</strong> Ana conclui seu turno e passa o Foco para Dmitri. Dmitri começa e conclui seu turno; ao final, o Mestre recebe 1 Ficha de Interrupção. Se o Mestre não 
 interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo continua entre os jogadores. Se Ana tiver falhado durante seu turno, em vez de escolher outro jogador, ela termina o turno e o Foco passa ao Mestre.
 </div>
 <div class="note-box">
-  <strong>Exemplo — fluxo do Mestre:</strong> após uma falha, o Mestre recebe o Foco e escolhe uma ameaça que ainda não agiu no ciclo. Depois do turno dela, se houver jogador que ainda não recebeu o Foco,
+<strong>Exemplo — fluxo do Mestre:</strong> após uma falha, o Mestre recebe o Foco e escolhe uma ameaça que ainda não agiu no ciclo. Depois do turno dela, se houver jogador que ainda não recebeu o Foco,
  o Mestre escolhe um desses jogadores. Se todos já tiverem recebido o Foco, a ameaça realiza o Foco final e o ciclo termina.
 </div>
 </section>
-
 <section id="acoes">
 <h2>3. Movimentos e Ações durante o Foco</h2>
 <p>Durante o turno, o participante pode realizar <strong>uma Ação Principal</strong> e se deslocar até o limite de sua <strong>Velocidade</strong>, em qualquer ordem. O deslocamento pode ser dividido antes e depois da Ação Principal. A <strong>Ação Bônus</strong> só fica disponível quando uma habilidade, poder ou item a concede expressamente; Reações dependem de gatilhos próprios.</p>
-
 <div class="four-col">
-  <div class="mini-card"><strong>Ação Principal</strong><br>Atividade significativa. Cada turno permite uma Ação Principal, como atacar, ajudar, procurar ou executar uma manobra.</div>
-  <div class="mini-card"><strong>Ação Bônus</strong><br>Opção adicional concedida por uma regra específica. O participante pode usar no máximo uma por turno e não recebe uma automaticamente.</div>
-  <div class="mini-card"><strong>Movimento</strong><br>Deslocamento limitado pela Velocidade do Personagem. Pode ser dividido ao longo do turno e sofrer alterações pelo terreno ou por efeitos.</div>
-  <div class="mini-card"><strong>Reação</strong><br>Resposta imediata a um gatilho definido por um poder, uma preparação ou outra regra. Cada participante dispõe de uma Reação, recuperada no início do turno.</div>
+<div class="mini-card"><strong>Ação Principal</strong><br/>Atividade significativa. Cada turno permite uma Ação Principal, como atacar, ajudar, procurar ou executar uma manobra.</div>
+<div class="mini-card"><strong>Ação Bônus</strong><br/>Opção adicional concedida por uma regra específica. O participante pode usar no máximo uma por turno e não recebe uma automaticamente.</div>
+<div class="mini-card"><strong>Movimento</strong><br/>Deslocamento limitado pela Velocidade do Personagem. Pode ser dividido ao longo do turno e sofrer alterações pelo terreno ou por efeitos.</div>
+<div class="mini-card"><strong>Reação</strong><br/>Resposta imediata a um gatilho definido por um poder, uma preparação ou outra regra. Cada participante dispõe de uma Reação, recuperada no início do turno.</div>
 </div>
-
 <h3>Ações disponíveis</h3>
 <p>Cada opção abaixo consome a Ação Principal do turno, salvo quando a descrição de uma habilidade ou efeito determinar outro tipo de ação.</p>
 <table>
-  <thead><tr><th>Ação Principal</th><th>Como funciona</th></tr></thead>
-  <tbody>
-    <tr><td data-label="Ação Principal"><strong>Atacar</strong></td><td data-label="Como funciona">Realizar um ataque corpo a corpo ou à distância. O teste e o dano seguem as seções correspondentes.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Correr</strong></td><td data-label="Como funciona">Receber deslocamento adicional igual à sua Velocidade neste turno. Some-o ao deslocamento normal e distribua a distância antes e/ou depois de usar Correr.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Esquivar</strong></td><td data-label="Como funciona">Adotar uma postura defensiva. Até o início do seu próximo turno, ataques contra você recebem Desvantagem; testes de Destreza para evitar perigos físicos também podem receber Vantagem quando a esquiva for pertinente.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Ajudar</strong></td><td data-label="Como funciona">Auxiliar um aliado em uma tarefa específica. Quando a ajuda for viável e relevante, ele recebe Vantagem no próximo teste diretamente beneficiado. Fontes excedentes não acumulam.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Esconder-se</strong></td><td data-label="Como funciona">Usar cobertura, sombras ou distração para ocultar sua presença. Quando houver risco de ser descoberto, faça um teste de Furtividade contra a percepção dos observadores.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Influenciar</strong></td><td data-label="Como funciona">Tentar alterar a atitude de alguém por persuasão, intimidação, empatia ou performance. O Mestre define o teste conforme a abordagem e a situação.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Usar Poder</strong></td><td data-label="Como funciona">Ativar um poder Beyonder. A descrição informa custo de Espiritualidade, alcance, alvos, duração, preparação, concentração e tipo de ação. Se indicar Ação Bônus ou Reação, essa indicação prevalece.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Preparar-se</strong></td><td data-label="Como funciona">Declarar uma ação e um gatilho claro e perceptível. Quando o gatilho ocorrer, você pode executar a ação preparada como uma Reação, se ainda for possível. A preparação termina se o gatilho não ocorrer antes do início do seu próximo turno.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Procurar</strong></td><td data-label="Como funciona">Examinar uma área, criatura ou objeto em busca de pistas, rastros, perigos ou elementos ocultos. O Mestre define o teste adequado à abordagem, como Investigação ou Sobrevivência.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Estudar</strong></td><td data-label="Como funciona">Analisar ou recordar informações, documentos, símbolos, criaturas ou fenômenos. Utilize o Conhecimento pertinente, como História, Ciências, Misticismo ou Teologia.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Utilizar Item</strong></td><td data-label="Como funciona">Manipular um objeto ou equipamento de forma significativa, como operar uma ferramenta, abrir uma fechadura ou usar um item que não possa ser ativado por uma interação simples. Itens especiais seguem suas próprias descrições.</td></tr>
-    <tr><td data-label="Ação Principal"><strong>Executar uma manobra</strong></td><td data-label="Como funciona">Agarrar, derrubar, empurrar, desarmar ou conter fisicamente um adversário. Cada opção é resolvida pela disputa indicada na seção <em>Executar uma manobra</em>.</td></tr>
-  </tbody>
+<thead><tr><th>Ação Principal</th><th>Como funciona</th></tr></thead>
+<tbody>
+<tr><td data-label="Ação Principal"><strong>Atacar</strong></td><td data-label="Como funciona">Realizar um ataque corpo a corpo ou à distância. O teste e o dano seguem as seções correspondentes.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Correr</strong></td><td data-label="Como funciona">Receber deslocamento adicional igual à sua Velocidade neste turno. Some-o ao deslocamento normal e distribua a distância antes e/ou depois de usar Correr.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Esquivar</strong></td><td data-label="Como funciona">Adotar uma postura defensiva. Até o início do seu próximo turno, ataques contra você recebem Desvantagem; testes de Destreza para evitar perigos físicos também podem receber Vantagem quando a esquiva for pertinente.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Ajudar</strong></td><td data-label="Como funciona">Auxiliar um aliado em uma tarefa específica. Quando a ajuda for viável e relevante, ele recebe Vantagem no próximo teste diretamente beneficiado. Fontes excedentes não acumulam.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Esconder-se</strong></td><td data-label="Como funciona">Usar cobertura, sombras ou distração para ocultar sua presença. Quando houver risco de ser descoberto, faça um teste de Furtividade contra a percepção dos observadores.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Influenciar</strong></td><td data-label="Como funciona">Tentar alterar a atitude de alguém por persuasão, intimidação, empatia ou performance. O Mestre define o teste conforme a abordagem e a situação.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Usar Poder</strong></td><td data-label="Como funciona">Ativar um poder Beyonder. A descrição informa custo de Espiritualidade, alcance, alvos, duração, preparação, concentração e tipo de ação. Se indicar Ação Bônus ou Reação, essa indicação prevalece.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Preparar-se</strong></td><td data-label="Como funciona">Declarar uma ação e um gatilho claro e perceptível. Quando o gatilho ocorrer, você pode executar a ação preparada como uma Reação, se ainda for possível. A preparação termina se o gatilho não ocorrer antes do início do seu próximo turno.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Procurar</strong></td><td data-label="Como funciona">Examinar uma área, criatura ou objeto em busca de pistas, rastros, perigos ou elementos ocultos. O Mestre define o teste adequado à abordagem, como Investigação ou Sobrevivência.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Estudar</strong></td><td data-label="Como funciona">Analisar ou recordar informações, documentos, símbolos, criaturas ou fenômenos. Utilize o Conhecimento pertinente, como História, Ciências, Misticismo ou Teologia.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Utilizar Item</strong></td><td data-label="Como funciona">Manipular um objeto ou equipamento de forma significativa, como operar uma ferramenta, abrir uma fechadura ou usar um item que não possa ser ativado por uma interação simples. Itens especiais seguem suas próprias descrições.</td></tr>
+<tr><td data-label="Ação Principal"><strong>Executar uma manobra</strong></td><td data-label="Como funciona">Agarrar, derrubar, empurrar, desarmar ou conter fisicamente um adversário. Cada opção é resolvida pela disputa indicada na seção <em>Executar uma manobra</em>.</td></tr>
+</tbody>
 </table>
-
 <h3>Ação Bônus</h3>
 <p>A Ação Bônus não é uma opção livre. Só pode ser utilizada quando uma habilidade, poder, item ou outra regra disser expressamente que determinada atividade pode ser realizada como Ação Bônus. O participante pode usar no máximo uma Ação Bônus por turno; se possuir mais de uma opção, deve escolher qual utilizar.</p>
-
 <h3>Movimento</h3>
 <p>A <strong>Velocidade inicial</strong> do personagem é de <strong>9 metros</strong>, conforme o Capítulo 2. A <strong>Velocidade do Personagem</strong> determina a distância máxima que ele pode percorrer com seu Movimento durante o turno, salvo alteração concedida por Atributo, poder, condição ou equipamento. Esse deslocamento pode ser dividido antes e depois de sua Ação Principal.</p>
-
 <h3>Categorias de distância</h3>
 <p>As categorias abaixo padronizam a descrição de distâncias durante os conflitos e servem como referência para o alcance de ataques, poderes, interações e outros efeitos. Cada categoria indica uma distância máxima; quando uma arma, poder ou regra apresentar um alcance numérico específico, prevalece o valor indicado em sua descrição.</p>
 <table>
-  <thead><tr><th>Categoria</th><th>Distância máxima</th></tr></thead>
-  <tbody>
-    <tr><td data-label="Categoria"><strong>Corpo a corpo</strong></td><td data-label="Distância máxima">Até 1,5 m</td></tr>
-    <tr><td data-label="Categoria"><strong>Curto</strong></td><td data-label="Distância máxima">Até 3 m</td></tr>
-    <tr><td data-label="Categoria"><strong>Médio</strong></td><td data-label="Distância máxima">Até 9 m</td></tr>
-    <tr><td data-label="Categoria"><strong>Longo</strong></td><td data-label="Distância máxima">Até 30 m</td></tr>
-    <tr><td data-label="Categoria"><strong>Extremo</strong></td><td data-label="Distância máxima">Até 90 m</td></tr>
-  </tbody>
+<thead><tr><th>Categoria</th><th>Distância máxima</th></tr></thead>
+<tbody>
+<tr><td data-label="Categoria"><strong>Corpo a corpo</strong></td><td data-label="Distância máxima">Até 1,5 m</td></tr>
+<tr><td data-label="Categoria"><strong>Curto</strong></td><td data-label="Distância máxima">Até 3 m</td></tr>
+<tr><td data-label="Categoria"><strong>Médio</strong></td><td data-label="Distância máxima">Até 9 m</td></tr>
+<tr><td data-label="Categoria"><strong>Longo</strong></td><td data-label="Distância máxima">Até 30 m</td></tr>
+<tr><td data-label="Categoria"><strong>Extremo</strong></td><td data-label="Distância máxima">Até 90 m</td></tr>
+</tbody>
 </table>
-
 <h3>Interações simples/Ação Livre</h3>
 <p>Uma interação simples com um objeto ou elemento acessível do ambiente pode acompanhar o Movimento ou a Ação Principal, sem consumir nenhum deles. Exemplos incluem sacar ou guardar uma arma, abrir uma porta destrancada, apanhar um objeto ao alcance e trocar frases breves ou gestos. Uma segunda interação ou uma tarefa que exija cuidado, esforço ou manipulação significativa consome uma Ação Principal. Itens especiais seguem o tipo de ação indicado em sua descrição.</p>
-
 <h3>Movimento e terreno</h3>
 <ul>
-  <li>A distância que o participante pode percorrer normalmente durante o turno é determinada por sua <strong>Velocidade</strong>, salvo alteração concedida por Atributo, poder, condição ou equipamento.</li>
-  <li>O deslocamento disponível pode ser dividido antes e depois da Ação Principal, mas não aumenta apenas por ser descrito como parte dela. Percorrer uma distância maior, atravessar uma área perigosa ou alcançar uma posição difícil pode exigir outro teste ou permitir que uma ameaça intervenha.</li>
-  <li>Terreno difícil reduz pela metade a distância percorrida em um mesmo movimento. Obstáculos, escaladas e travessias perigosas podem exigir Testes de Habilidade, utilizando Atributo e, quando pertinente, Proficiência.</li>
-  <li>Levantar-se quando estiver Derrubado consome metade da <strong>Velocidade do Personagem</strong>, mas não exige uma Ação Principal separada.</li>
+<li>A distância que o participante pode percorrer normalmente durante o turno é determinada por sua <strong>Velocidade</strong>, salvo alteração concedida por Atributo, poder, condição ou equipamento.</li>
+<li>O deslocamento disponível pode ser dividido antes e depois da Ação Principal, mas não aumenta apenas por ser descrito como parte dela. Percorrer uma distância maior, atravessar uma área perigosa ou alcançar uma posição difícil pode exigir outro teste ou permitir que uma ameaça intervenha.</li>
+<li>Terreno difícil reduz pela metade a distância percorrida em um mesmo movimento. Obstáculos, escaladas e travessias perigosas podem exigir Testes de Habilidade, utilizando Atributo e, quando pertinente, Proficiência.</li>
+<li>Levantar-se quando estiver Derrubado consome metade da <strong>Velocidade do Personagem</strong>, mas não exige uma Ação Principal separada.</li>
 </ul>
-
 <h3>Respostas e Reações</h3>
 <p>Não existe uma Reação genérica disponível a todos os participantes. Ela só pode ser realizada quando uma habilidade, poder, preparação, condição ou regra específica indicar seu gatilho, efeito e limites. A resposta ocorre imediatamente após o gatilho, salvo indicação diferente. Cada participante dispõe de <strong>uma única Reação</strong>, recuperada no início do turno. A Reação não cria um novo turno nem transfere o Foco por si só.</p>
-
 <h3 id="executar-manobra">Executar uma manobra</h3>
 <p>Executar uma manobra consome uma <strong>Ação Principal</strong> e, salvo indicação diferente de um poder ou equipamento, exige que o alvo esteja ao alcance <strong>corpo a corpo (até 1,5 m)</strong>. O participante declara o resultado que pretende alcançar e realiza a disputa indicada para a manobra. O alvo escolhe a forma de resistência disponível em cada descrição. Em caso de empate, prevalece o defensor. Aplique Vantagem ou Desvantagem quando uma circunstância ou efeito justificar.</p>
 <table class="maneuver-table">
-  <colgroup><col><col><col><col></colgroup>
-  <thead><tr><th>Manobra</th><th>Ativo</th><th>Alvo</th><th>Em caso de sucesso</th></tr></thead>
-  <tbody>
-    <tr>
-      <td data-label="Manobra"><strong>Agarrar</strong></td>
-      <td data-label="Ativo"><span class="maneuver-expression">FOR + Combate</span></td>
-      <td data-label="Alvo"><div class="maneuver-choice"><span class="maneuver-expression">FOR + Combate</span><span class="maneuver-or">ou</span><span class="maneuver-expression">DES + Acrobacia</span></div></td>
-      <td data-label="Em caso de sucesso">O alvo recebe a condição <strong>Agarrado</strong>. Sua Velocidade é reduzida a 0 e permanece sob contenção até escapar ou a condição terminar por outro efeito. Para escapar, usa uma Ação Principal e vence a mesma disputa contra quem o agarra. A contenção termina se o agarrador ficar Incapacitado ou se um efeito retirar o alvo do alcance.</td>
-    </tr>
-    <tr>
-      <td data-label="Manobra"><strong>Derrubar</strong></td>
-      <td data-label="Ativo"><span class="maneuver-expression">FOR + Combate</span></td>
-      <td data-label="Alvo"><div class="maneuver-choice"><span class="maneuver-expression">FOR + Atletismo</span><span class="maneuver-or">ou</span><span class="maneuver-expression">DES + Acrobacia</span></div></td>
-      <td data-label="Em caso de sucesso">O alvo recebe a condição <strong>Derrubado</strong>.</td>
-    </tr>
-    <tr>
-      <td data-label="Manobra"><strong>Empurrar</strong></td>
-      <td data-label="Ativo"><span class="maneuver-expression">FOR + Combate</span></td>
-      <td data-label="Alvo"><div class="maneuver-choice"><span class="maneuver-expression">FOR + Atletismo</span><span class="maneuver-or">ou</span><span class="maneuver-expression">DES + Acrobacia</span></div></td>
-      <td data-label="Em caso de sucesso">O alvo é deslocado até <strong>1,5 m</strong> diretamente para longe do atacante. O deslocamento termina antes de um obstáculo sólido ou de um espaço ocupado.</td>
-    </tr>
-    <tr>
-      <td data-label="Manobra"><strong>Desarmar</strong></td>
-      <td data-label="Ativo"><span class="maneuver-expression">DES + Combate</span></td>
-      <td data-label="Alvo"><div class="maneuver-choice"><span class="maneuver-expression">FOR + Combate</span><span class="maneuver-or">ou</span><span class="maneuver-expression">DES + Acrobacia</span></div></td>
-      <td data-label="Em caso de sucesso">O alvo solta um objeto que esteja segurando, escolhido pelo atacante. O objeto cai no espaço do alvo. Um objeto preso, integrado ao corpo ou protegido por um efeito não pode ser removido por esta manobra, salvo se a ficção ou uma regra específica permitir.</td>
-    </tr>
-    <tr>
-      <td data-label="Manobra"><strong>Conter</strong></td>
-      <td data-label="Ativo"><span class="maneuver-expression">FOR + Combate</span></td>
-      <td data-label="Alvo"><div class="maneuver-choice"><span class="maneuver-expression">FOR + Combate</span><span class="maneuver-or">ou</span><span class="maneuver-expression">DES + Acrobacia</span></div></td>
-      <td data-label="Em caso de sucesso">O alvo recebe a condição <strong>Impedido</strong>. Para manter a contenção, o atacante precisa permanecer ao alcance corpo a corpo e não pode se deslocar; a condição termina se o atacante soltar o alvo, ficar Incapacitado ou for afastado. O alvo pode usar uma Ação Principal para tentar escapar, vencendo a mesma disputa.</td>
-    </tr>
-  </tbody>
+<colgroup><col/><col/><col/><col/></colgroup>
+<thead><tr><th>Manobra</th><th>Ativo</th><th>Alvo</th><th>Em caso de sucesso</th></tr></thead>
+<tbody>
+<tr>
+<td data-label="Manobra"><strong>Agarrar</strong></td>
+<td data-label="Ativo"><span class="maneuver-expression">FOR + Combate</span></td>
+<td data-label="Alvo"><div class="maneuver-choice"><span class="maneuver-expression">FOR + Combate</span><span class="maneuver-or">ou</span><span class="maneuver-expression">DES + Acrobacia</span></div></td>
+<td data-label="Em caso de sucesso">O alvo recebe a condição <strong>Agarrado</strong>. Sua Velocidade é reduzida a 0 e permanece sob contenção até escapar ou a condição terminar por outro efeito. Para escapar, usa uma Ação Principal e vence a mesma disputa contra quem o agarra. A contenção termina se o agarrador ficar Incapacitado ou se um efeito retirar o alvo do alcance.</td>
+</tr>
+<tr>
+<td data-label="Manobra"><strong>Derrubar</strong></td>
+<td data-label="Ativo"><span class="maneuver-expression">FOR + Combate</span></td>
+<td data-label="Alvo"><div class="maneuver-choice"><span class="maneuver-expression">FOR + Atletismo</span><span class="maneuver-or">ou</span><span class="maneuver-expression">DES + Acrobacia</span></div></td>
+<td data-label="Em caso de sucesso">O alvo recebe a condição <strong>Derrubado</strong>.</td>
+</tr>
+<tr>
+<td data-label="Manobra"><strong>Empurrar</strong></td>
+<td data-label="Ativo"><span class="maneuver-expression">FOR + Combate</span></td>
+<td data-label="Alvo"><div class="maneuver-choice"><span class="maneuver-expression">FOR + Atletismo</span><span class="maneuver-or">ou</span><span class="maneuver-expression">DES + Acrobacia</span></div></td>
+<td data-label="Em caso de sucesso">O alvo é deslocado até <strong>1,5 m</strong> diretamente para longe do atacante. O deslocamento termina antes de um obstáculo sólido ou de um espaço ocupado.</td>
+</tr>
+<tr>
+<td data-label="Manobra"><strong>Desarmar</strong></td>
+<td data-label="Ativo"><span class="maneuver-expression">DES + Combate</span></td>
+<td data-label="Alvo"><div class="maneuver-choice"><span class="maneuver-expression">FOR + Combate</span><span class="maneuver-or">ou</span><span class="maneuver-expression">DES + Acrobacia</span></div></td>
+<td data-label="Em caso de sucesso">O alvo solta um objeto que esteja segurando, escolhido pelo atacante. O objeto cai no espaço do alvo. Um objeto preso, integrado ao corpo ou protegido por um efeito não pode ser removido por esta manobra, salvo se a ficção ou uma regra específica permitir.</td>
+</tr>
+<tr>
+<td data-label="Manobra"><strong>Conter</strong></td>
+<td data-label="Ativo"><span class="maneuver-expression">FOR + Combate</span></td>
+<td data-label="Alvo"><div class="maneuver-choice"><span class="maneuver-expression">FOR + Combate</span><span class="maneuver-or">ou</span><span class="maneuver-expression">DES + Acrobacia</span></div></td>
+<td data-label="Em caso de sucesso">O alvo recebe a condição <strong>Impedido</strong>. Para manter a contenção, o atacante precisa permanecer ao alcance corpo a corpo e não pode se deslocar; a condição termina se o atacante soltar o alvo, ficar Incapacitado ou for afastado. O alvo pode usar uma Ação Principal para tentar escapar, vencendo a mesma disputa.</td>
+</tr>
+</tbody>
 </table>
 <p class="small">Uma criatura que não possa ser afetada fisicamente, seja muito maior ou esteja protegida por uma habilidade pode ser imune à manobra ou receber ajustes definidos pelo Mestre. Uma manobra não causa dano por si só; qualquer dano adicional precisa ser concedido por uma regra, arma ou efeito específico.</p>
 </section>
-
 <section id="ataques">
 <h2>4. Ataques</h2>
-<p>Os testes de ataque não seguem uma combinação universal de Atributo e Proficiência. Eles são definidos pela <strong>fonte que realiza o ataque</strong>, como uma arma, uma técnica ou um poder Beyonder. A descrição da fonte determina quais Atributos e Proficiências compõem o teste; quando a finalidade for acertar diretamente o alvo, a resolução é sempre um <strong>Teste de Ataque com 1d20 contra a Evasão</strong>. Quando o efeito exigir que o alvo suporte ou resista a uma consequência, utiliza-se um <strong>Teste de Resistência com 2d10</strong>. Disputas de capacidades e manobras que não exijam resistência contra um efeito são normalmente <strong>Testes de Habilidade com 2d10</strong>. Nas fórmulas, os Atributos são indicados por suas siglas em maiúsculas (FOR, DES, VIG, CAR, MAN, ACO, INT, RAC e DET), e as Proficiências por seus nomes completos. Esses termos representam bônus derivados dos Pontos registrados na ficha, não os Pontos brutos.</p>
+<p>Os testes de ataque não seguem uma combinação universal de Atributo e Proficiência. Eles são definidos pela <strong>fonte que realiza o ataque</strong>, como uma arma, uma técnica ou um poder Beyonder. A descrição da fonte determina quais Atributos e Proficiências compõem o teste; quando a finalidade for acertar diretamente o alvo, a resolução é sempre um <strong>Teste de Ataque com 1d20 contra a Evasão</strong>. Quando o efeito exigir que o alvo suporte ou resista a uma consequência, utiliza-se um <strong>Teste de Resistência com 1d20</strong>. Disputas de capacidades e manobras que não exijam resistência contra um efeito são normalmente <strong>Testes de Habilidade com 1d20</strong>. Nas fórmulas, os Atributos são indicados por suas siglas em maiúsculas (FOR, DES, VIG, CAR, MAN, ACO, INT, RAC e DET), e as Proficiências por seus nomes completos. Esses termos representam bônus derivados dos Pontos registrados na ficha, não os Pontos brutos.</p>
 <div class="rule-box">
-  <div class="box-title">Regra dos testes de ataque — 1d20</div>
-  <p>Quando uma arma, técnica ou poder exigir que o usuário acerte diretamente um alvo, realize um teste de ataque: <strong>1d20 + Atributo + Proficiência + Bônus aplicáveis ≥ Evasão do alvo</strong>. A fonte do ataque determina a combinação de Atributo e Proficiência. A mesma regra vale para personagens jogadores e ameaças controladas pelo Mestre.</p>
-  <ul>
-    <li><strong>20 natural:</strong> acerto crítico automático, independentemente da Evasão. Dobre a quantidade de dados de dano rolados pelo ataque; acrescente bônus fixos apenas uma vez.</li>
-    <li><strong>1 natural:</strong> falha automática, independentemente dos bônus, sem consequência catastrófica adicional por si só.</li>
-    <li>Vantagem: 2d20, mantenha o maior. Desvantagem: 2d20, mantenha o menor. Fontes opostas cancelam-se uma a uma; fontes restantes do mesmo tipo aplicam apenas uma condição.</li>
-  </ul>
-  <p>A seleção do d20 ocorre antes de verificar 1 ou 20 natural. Apenas o dado mantido determina o resultado crítico.</p>
+<div class="box-title">Regra dos testes de ataque — 1d20</div>
+<p>Quando uma arma, técnica ou poder exigir que o usuário acerte diretamente um alvo, realize um teste de ataque: <strong>1d20 + Atributo + Proficiência + Bônus aplicáveis ≥ Evasão do alvo</strong>. A fonte do ataque determina a combinação de Atributo e Proficiência. A mesma regra vale para personagens jogadores e ameaças controladas pelo Mestre.</p>
+<ul>
+<li><strong>20 natural:</strong> acerto crítico automático, independentemente da Evasão. Dobre a quantidade de dados de dano rolados pelo ataque; acrescente bônus fixos apenas uma vez.</li>
+<li><strong>1 natural:</strong> falha automática, independentemente dos bônus, sem consequência catastrófica adicional por si só.</li>
+<li>Vantagem: 2d20, mantenha o maior. Desvantagem: 2d20, mantenha o menor. Fontes opostas cancelam-se uma a uma; fontes restantes do mesmo tipo aplicam apenas uma condição.</li>
+</ul>
+<p>A seleção do d20 ocorre antes de verificar 1 ou 20 natural. Apenas o dado mantido determina o resultado crítico.</p>
 </div>
-<p>Considere Ataque a ação ofensiva cuja finalidade seja acertar diretamente um alvo, causando dano ou aplicando um efeito que dependa desse acerto. Um poder que imponha ao alvo um Teste de Resistência não exige por isso uma rolagem de ataque: o alvo utiliza 2d10 com a fórmula de Resistência. Quando uma disputa opuser diretamente as capacidades dos participantes, utilizam-se Testes de Habilidade disputados com 2d10. Agarrar, empurrar, derrubar, desarmar, imobilizar e outras manobras conservam suas regras próprias e, quando não indicarem outro procedimento, são resolvidas como Testes de Habilidade; não se tornam ataques automaticamente.</p>
-
+<p>Considere Ataque a ação ofensiva cuja finalidade seja acertar diretamente um alvo, causando dano ou aplicando um efeito que dependa desse acerto. Um poder que imponha ao alvo um Teste de Resistência não exige por isso uma rolagem de ataque: o alvo utiliza 1d20 com a fórmula de Resistência. Quando uma disputa opuser diretamente as capacidades dos participantes, utilizam-se Testes de Habilidade disputados com 1d20. Agarrar, empurrar, derrubar, desarmar, imobilizar e outras manobras conservam suas regras próprias e, quando não indicarem outro procedimento, são resolvidas como Testes de Habilidade; não se tornam ataques automaticamente.</p>
 <h3>Exemplos de testes definidos pela fonte</h3>
 <table>
-  <thead><tr><th>Fonte do ataque</th><th>Teste de exemplo</th><th>Critério</th></tr></thead>
-  <tbody>
-    <tr><td data-label="Fonte do ataque"><strong>Machado</strong></td><td data-label="Teste de exemplo">FOR + Combate</td><td data-label="Critério">A força aplicada ao golpe e o manejo da arma determinam a combinação de Atributo e Proficiência.</td></tr>
-    <tr><td data-label="Fonte do ataque"><strong>Pistola</strong></td><td data-label="Teste de exemplo">DES + Pontaria</td><td data-label="Critério">Armas de fogo utilizam a combinação fixa indicada no Capítulo 8; a mira, a coordenação e o controle do disparo são representados por DES.</td></tr>
-    <tr><td data-label="Fonte do ataque"><strong>Arco curto</strong></td><td data-label="Teste de exemplo">DES + Pontaria</td><td data-label="Critério">Arcos, bestas e fundas são armas de longo alcance que disparam projéteis e utilizam Pontaria.</td></tr>
-    <tr><td data-label="Fonte do ataque"><strong>Faca de arremesso</strong></td><td data-label="Teste de exemplo">DES + Combate</td><td data-label="Critério">Armas arremessáveis manualmente utilizam Combate, mesmo quando o ataque é realizado à distância.</td></tr>
-    <tr><td data-label="Fonte do ataque"><strong>Poder Beyonder</strong></td><td data-label="Teste de exemplo">MAN + Combate, por exemplo</td><td data-label="Critério">A combinação de Atributo e Proficiência depende da natureza e da forma de manifestação do poder. Outra combinação pode ser indicada na própria descrição.</td></tr>
-  </tbody>
+<thead><tr><th>Fonte do ataque</th><th>Teste de exemplo</th><th>Critério</th></tr></thead>
+<tbody>
+<tr><td data-label="Fonte do ataque"><strong>Machado</strong></td><td data-label="Teste de exemplo">FOR + Combate</td><td data-label="Critério">A força aplicada ao golpe e o manejo da arma determinam a combinação de Atributo e Proficiência.</td></tr>
+<tr><td data-label="Fonte do ataque"><strong>Pistola</strong></td><td data-label="Teste de exemplo">DES + Pontaria</td><td data-label="Critério">Armas de fogo utilizam a combinação fixa indicada no Capítulo 8; a mira, a coordenação e o controle do disparo são representados por DES.</td></tr>
+<tr><td data-label="Fonte do ataque"><strong>Arco curto</strong></td><td data-label="Teste de exemplo">DES + Pontaria</td><td data-label="Critério">Arcos, bestas e fundas são armas de longo alcance que disparam projéteis e utilizam Pontaria.</td></tr>
+<tr><td data-label="Fonte do ataque"><strong>Faca de arremesso</strong></td><td data-label="Teste de exemplo">DES + Combate</td><td data-label="Critério">Armas arremessáveis manualmente utilizam Combate, mesmo quando o ataque é realizado à distância.</td></tr>
+<tr><td data-label="Fonte do ataque"><strong>Poder Beyonder</strong></td><td data-label="Teste de exemplo">MAN + Combate, por exemplo</td><td data-label="Critério">A combinação de Atributo e Proficiência depende da natureza e da forma de manifestação do poder. Outra combinação pode ser indicada na própria descrição.</td></tr>
+</tbody>
 </table>
 <p class="small">A tabela apresenta exemplos gerais. Para armas listadas, as combinações fixas do Capítulo 8 são obrigatórias e prevalecem sobre qualquer exemplo genérico. Poderes Beyonder e outras fontes especiais continuam indicando seus próprios testes, conforme suas características e descrições.</p>
-
 <h3>Ataques corpo a corpo e à distância</h3>
 <p>As expressões <strong>corpo a corpo</strong> e <strong>à distância</strong> indicam a forma e o alcance do ataque, não uma fórmula fixa de teste. O Atributo e a Proficiência continuam sendo aqueles definidos pela arma, técnica ou poder que origina a ação.</p>
 <p>Em ataques com armas listadas no Capítulo 8, utilize exatamente a combinação fixa de Atributo e Proficiência indicada para aquela arma. Essa mesma combinação resolve o teste de ataque e, em caso de acerto, é somada aos Dados da arma para determinar o dano: <strong>Dados da arma + bônus do Atributo + bônus da Proficiência</strong>. Não acrescente apenas o Atributo nem escolha outra combinação fora das opções expressamente permitidas na linha da arma. Armas de longo alcance que disparam projéteis — armas de fogo, arcos, bestas e fundas — utilizam <strong>Pontaria</strong>. Armas arremessáveis manualmente utilizam <strong>Combate</strong>, mesmo quando lançadas contra alvos à distância. Armas de contato, ataques desarmados e manobras de combate próximo também utilizam Combate, conforme suas regras. O Capítulo 8 é a referência para os testes e danos de cada arma. Ataques desarmados utilizam normalmente <strong>FOR + Combate</strong>; em caso de acerto, os mesmos bônus são somados aos Dados de dano desarmado.</p>
 <p>Se houver um inimigo hostil a até 1,5 metro que possa ameaçar o atirador, o ataque à distância é realizado com <strong>Desvantagem</strong>. Essa regra não substitui a combinação fixa de Atributo e Proficiência da arma nem altera a fórmula de dano.</p>
-
 <h3>Ataques com poderes Beyonder</h3>
 <p>O texto de cada poder deve indicar o teste utilizado e como seu efeito é resolvido:</p>
 <ul>
-  <li><strong>Ataque direto contra Evasão:</strong> quando o poder precisar acertar diretamente o alvo, o usuário rola <strong>1d20 + Atributo + Proficiência + Bônus aplicáveis</strong>. Se o total igualar ou superar a Evasão, o ataque acerta. 20 natural é acerto crítico automático e dobra os dados de dano; 1 natural é falha automática.</li>
-  <li><strong>Teste de Resistência contra CD:</strong> quando o poder permitir que o alvo resista ao efeito, o alvo faz um Teste de Resistência com <strong>2d10 + um entre VIG, ACO ou DET + outro Atributo apropriado + Bônus aplicáveis</strong>, sem Proficiência, conforme o Capítulo 3. Se igualar ou superar a CD, resiste ao efeito. Isso não é uma rolagem de ataque.</li>
-  <li><strong>Teste de Habilidade disputado:</strong> quando o poder opuser diretamente o usuário e o alvo por uma disputa de capacidades ou manobra, ambos realizam os Testes de Habilidade indicados com <strong>2d10</strong> e comparam os resultados. Não há críticos automáticos em testes disputados.</li>
+<li><strong>Ataque direto contra Evasão:</strong> quando o poder precisar acertar diretamente o alvo, o usuário rola <strong>1d20 + Atributo + Proficiência + Bônus aplicáveis</strong>. Se o total igualar ou superar a Evasão, o ataque acerta. 20 natural é acerto crítico automático e dobra os dados de dano; 1 natural é falha automática.</li>
+<li><strong>Teste de Resistência contra CD:</strong> quando o poder permitir que o alvo resista ao efeito, o alvo faz um Teste de Resistência com <strong>1d20 + um entre VIG, ACO ou DET + outro Atributo apropriado + Bônus aplicáveis</strong>, sem Proficiência, conforme o Capítulo 3. Se igualar ou superar a CD, resiste ao efeito. Isso não é uma rolagem de ataque.</li>
+<li><strong>Teste de Habilidade disputado:</strong> quando o poder opuser diretamente o usuário e o alvo por uma disputa de capacidades ou manobra, ambos realizam os Testes de Habilidade indicados com <strong>1d20</strong> e comparam os resultados. Não há críticos automáticos em testes disputados.</li>
 </ul>
 <p>O poder deve indicar seu dano, tipo de dano, alcance, alvos, duração, custo e consequências de sucesso ou falha. Não se presume que todo poder seja um ataque ou que todo efeito possa ser evitado com Evasão.</p>
 </section>
-
 <section id="resistencia">
 <h2>5. Resistência a Poderes</h2>
 <p>Os efeitos podem ser classificados como corporais, mentais ou espirituais. Essas categorias descrevem a natureza do poder; não são estatísticas separadas nem possuem bônus universais próprios.</p>
 <div class="rule-box">
-  <div class="box-title">Teste de Resistência (2d10)</div>
-  <span class="formula">2d10 + (VIG, ACO ou DET) + outro Atributo apropriado + Bônus aplicáveis ≥ CD</span>
+<div class="box-title">Teste de Resistência (1d20)</div>
+<span class="formula">1d20 + (VIG, ACO ou DET) + outro Atributo apropriado + Bônus aplicáveis ≥ CD</span>
 </div>
 <table>
-  <thead><tr><th>Natureza do efeito</th><th>Abordagens possíveis</th><th>Exemplos</th></tr></thead>
-  <tbody>
-    <tr><td data-label="Natureza do efeito"><strong>Corporal</strong></td><td data-label="Abordagens possíveis">VIG para suportar; DES para evitar ou controlar o movimento; FOR para romper uma restrição física.</td><td data-label="Exemplos">Venenos, doenças, transmutações, contenção e controle corporal.</td></tr>
-    <tr><td data-label="Natureza do efeito"><strong>Mental</strong></td><td data-label="Abordagens possíveis">ACO para regular reações; DET para resistir a imposições; RAC para identificar inconsistências.</td><td data-label="Exemplos">Medo, hipnose, ilusões, compulsões e controle mental.</td></tr>
-    <tr><td data-label="Natureza do efeito"><strong>Espiritual</strong></td><td data-label="Abordagens possíveis">ACO ou DET para preservar a própria vontade; o segundo Atributo deve refletir a capacidade específica necessária para resistir à influência.</td><td data-label="Exemplos">Maldições, possessão, drenagem espiritual e ataques à alma.</td></tr>
-  </tbody>
+<thead><tr><th>Natureza do efeito</th><th>Abordagens possíveis</th><th>Exemplos</th></tr></thead>
+<tbody>
+<tr><td data-label="Natureza do efeito"><strong>Corporal</strong></td><td data-label="Abordagens possíveis">VIG para suportar; DES para evitar ou controlar o movimento; FOR para romper uma restrição física.</td><td data-label="Exemplos">Venenos, doenças, transmutações, contenção e controle corporal.</td></tr>
+<tr><td data-label="Natureza do efeito"><strong>Mental</strong></td><td data-label="Abordagens possíveis">ACO para regular reações; DET para resistir a imposições; RAC para identificar inconsistências.</td><td data-label="Exemplos">Medo, hipnose, ilusões, compulsões e controle mental.</td></tr>
+<tr><td data-label="Natureza do efeito"><strong>Espiritual</strong></td><td data-label="Abordagens possíveis">ACO ou DET para preservar a própria vontade; o segundo Atributo deve refletir a capacidade específica necessária para resistir à influência.</td><td data-label="Exemplos">Maldições, possessão, drenagem espiritual e ataques à alma.</td></tr>
+</tbody>
 </table>
 <p class="note-box">Todo Teste de Resistência utiliza exatamente dois Atributos: um deles deve ser obrigatoriamente VIG, ACO ou DET; o segundo é escolhido conforme a natureza do efeito. Testes de Resistência utilizam exclusivamente Atributos e nunca recebem bônus de Proficiência. A fonte deve indicar a combinação sempre que possível; se não indicar, o Mestre define a combinação apropriada, mantendo a exigência do primeiro Atributo. A rolagem segue as regras gerais do Capítulo 3.</p>
 </section>
-
 <section id="dano">
 <h2>6. Dano e Limiares</h2>
 <p>O dano bruto é o resultado dos dados e bônus indicados pela arma ou pelo poder. Quando uma fonte conceder <strong>Passos de Dano</strong>, ajuste primeiro os dados afetados conforme a tabela abaixo e, em seguida, realize a rolagem. Depois, aplique os ajustes específicos do efeito, incluindo Resistência, Vulnerabilidade e Imunidade. Compare o dano final aos Limiares de Dano do alvo para determinar a categoria do ferimento.</p>
-
 <h3>Bônus de dano derivado do Teste de Ataque</h3>
 <p>Quando a fórmula de dano indicar <strong>+ Teste de dano</strong>, some os bônus fixos que participaram do Teste de Ataque que gerou aquele acerto — Atributos, Proficiências e demais bônus aplicáveis —, sem incluir o resultado do d20. Esse total é acrescentado aos dados de dano. Exemplo: um ataque realizado com <strong>1d20 + DES (+2) + Pontaria (+3)</strong> e que cause <strong>1d6</strong> causa <strong>1d6 + 5</strong> de dano. Se a fórmula já listar esses bônus diretamente, não os some novamente.</p>
 <h3>Passos de Dano</h3>
 <p>Os <strong>Passos de Dano</strong> ajustam a <strong>fórmula completa de dano</strong> indicada pela arma ou pelo poder. Para aplicar a alteração, localize essa fórmula na coluna <strong>Normal</strong> e consulte a mesma linha na coluna correspondente à quantidade de Passos recebidos ou removidos. Cada coluna representa o resultado final: não aumente os dados separadamente nem aplique a progressão anterior.</p>
 <table class="damage-step-table">
-  <thead>
-    <tr>
-      <th scope="col">−2 Passos</th>
-      <th scope="col">−1 Passo</th>
-      <th scope="col">Normal</th>
-      <th scope="col">+1 Passo</th>
-      <th scope="col">+2 Passos</th>
-      <th scope="col">+3 Passos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td data-label="−2 Passos">1</td>
-      <td data-label="−1 Passo">1d2</td>
-      <td data-label="Normal"><strong>1d3</strong></td>
-      <td data-label="+1 Passo">1d4</td>
-      <td data-label="+2 Passos">1d6</td>
-      <td data-label="+3 Passos">1d8</td>
-    </tr>
-    <tr>
-      <td data-label="−2 Passos">1d2</td>
-      <td data-label="−1 Passo">1d3</td>
-      <td data-label="Normal"><strong>1d4</strong></td>
-      <td data-label="+1 Passo">1d6</td>
-      <td data-label="+2 Passos">1d8</td>
-      <td data-label="+3 Passos">1d10</td>
-    </tr>
-    <tr>
-      <td data-label="−2 Passos">1d3</td>
-      <td data-label="−1 Passo">1d4</td>
-      <td data-label="Normal"><strong>1d6</strong></td>
-      <td data-label="+1 Passo">1d8</td>
-      <td data-label="+2 Passos">1d10</td>
-      <td data-label="+3 Passos">1d12</td>
-    </tr>
-    <tr>
-      <td data-label="−2 Passos">1d4</td>
-      <td data-label="−1 Passo">1d6</td>
-      <td data-label="Normal"><strong>1d8 ou 2d4</strong></td>
-      <td data-label="+1 Passo">1d10</td>
-      <td data-label="+2 Passos">1d12</td>
-      <td data-label="+3 Passos">3d6</td>
-    </tr>
-    <tr>
-      <td data-label="−2 Passos">1d6</td>
-      <td data-label="−1 Passo">1d8</td>
-      <td data-label="Normal"><strong>1d10</strong></td>
-      <td data-label="+1 Passo">1d12</td>
-      <td data-label="+2 Passos">3d6</td>
-      <td data-label="+3 Passos">4d6</td>
-    </tr>
-    <tr>
-      <td data-label="−2 Passos">1d8</td>
-      <td data-label="−1 Passo">1d10</td>
-      <td data-label="Normal"><strong>1d12, 2d6 ou 3d4</strong></td>
-      <td data-label="+1 Passo">3d6</td>
-      <td data-label="+2 Passos">4d6</td>
-      <td data-label="+3 Passos">4d8</td>
-    </tr>
-    <tr>
-      <td data-label="−2 Passos">1d10</td>
-      <td data-label="−1 Passo">2d6</td>
-      <td data-label="Normal"><strong>2d8</strong></td>
-      <td data-label="+1 Passo">3d8</td>
-      <td data-label="+2 Passos">4d8</td>
-      <td data-label="+3 Passos">4d10</td>
-    </tr>
-    <tr>
-      <td data-label="−2 Passos">2d6</td>
-      <td data-label="−1 Passo">2d8</td>
-      <td data-label="Normal"><strong>2d10</strong></td>
-      <td data-label="+1 Passo">3d10</td>
-      <td data-label="+2 Passos">4d10</td>
-      <td data-label="+3 Passos"><strong>4d12 (máximo)</strong></td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th scope="col">−2 Passos</th>
+<th scope="col">−1 Passo</th>
+<th scope="col">Normal</th>
+<th scope="col">+1 Passo</th>
+<th scope="col">+2 Passos</th>
+<th scope="col">+3 Passos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="−2 Passos">1</td>
+<td data-label="−1 Passo">1d2</td>
+<td data-label="Normal"><strong>1d3</strong></td>
+<td data-label="+1 Passo">1d4</td>
+<td data-label="+2 Passos">1d6</td>
+<td data-label="+3 Passos">1d8</td>
+</tr>
+<tr>
+<td data-label="−2 Passos">1d2</td>
+<td data-label="−1 Passo">1d3</td>
+<td data-label="Normal"><strong>1d4</strong></td>
+<td data-label="+1 Passo">1d6</td>
+<td data-label="+2 Passos">1d8</td>
+<td data-label="+3 Passos">1d10</td>
+</tr>
+<tr>
+<td data-label="−2 Passos">1d3</td>
+<td data-label="−1 Passo">1d4</td>
+<td data-label="Normal"><strong>1d6</strong></td>
+<td data-label="+1 Passo">1d8</td>
+<td data-label="+2 Passos">1d10</td>
+<td data-label="+3 Passos">1d12</td>
+</tr>
+<tr>
+<td data-label="−2 Passos">1d4</td>
+<td data-label="−1 Passo">1d6</td>
+<td data-label="Normal"><strong>1d8 ou 2d4</strong></td>
+<td data-label="+1 Passo">1d10</td>
+<td data-label="+2 Passos">1d12</td>
+<td data-label="+3 Passos">3d6</td>
+</tr>
+<tr>
+<td data-label="−2 Passos">1d6</td>
+<td data-label="−1 Passo">1d8</td>
+<td data-label="Normal"><strong>1d10</strong></td>
+<td data-label="+1 Passo">1d12</td>
+<td data-label="+2 Passos">3d6</td>
+<td data-label="+3 Passos">4d6</td>
+</tr>
+<tr>
+<td data-label="−2 Passos">1d8</td>
+<td data-label="−1 Passo">1d10</td>
+<td data-label="Normal"><strong>1d12, 2d6 ou 3d4</strong></td>
+<td data-label="+1 Passo">3d6</td>
+<td data-label="+2 Passos">4d6</td>
+<td data-label="+3 Passos">4d8</td>
+</tr>
+<tr>
+<td data-label="−2 Passos">1d10</td>
+<td data-label="−1 Passo">2d6</td>
+<td data-label="Normal"><strong>2d8</strong></td>
+<td data-label="+1 Passo">3d8</td>
+<td data-label="+2 Passos">4d8</td>
+<td data-label="+3 Passos">4d10</td>
+</tr>
+<tr>
+<td data-label="−2 Passos">2d6</td>
+<td data-label="−1 Passo">2d8</td>
+<td data-label="Normal"><strong>2d10</strong></td>
+<td data-label="+1 Passo">3d10</td>
+<td data-label="+2 Passos">4d10</td>
+<td data-label="+3 Passos"><strong>4d12 (máximo)</strong></td>
+</tr>
+</tbody>
 </table>
 <p><strong>Exemplos:</strong> uma arma com dano normal de <strong>2d10</strong> passa a causar <strong>3d10</strong> com +1 Passo, <strong>4d10</strong> com +2 Passos e <strong>4d12</strong> com +3 Passos. Uma fórmula normal de <strong>1d4</strong> passa a <strong>1d6</strong> com +1 Passo. Também é possível reduzir o dano: uma fórmula normal de <strong>2d10</strong> passa a <strong>2d8</strong> com −1 Passo e <strong>2d6</strong> com −2 Passos.</p>
 <p>Os Passos de Dano alteram somente a fórmula de dados; bônus fixos, como os de Atributo e Proficiência, não mudam. Dados de fontes diferentes só são incluídos no ajuste quando a própria fonte determinar que também sejam afetados. Em um acerto crítico, dobre a quantidade de dados da fórmula já ajustada, conforme a regra de ataques; os bônus fixos continuam sendo somados apenas uma vez. A tabela apresenta a faixa de −2 a +3 Passos, e <strong>4d12</strong> é o resultado máximo indicado.</p>
-
 <h3>Tipos de dano</h3>
 <p>Os doze tipos de dano são organizados em três grupos: <strong>Físicos</strong>, <strong>Elementais</strong> e <strong>Sobrenaturais</strong>. Essa divisão facilita a consulta e não altera os efeitos de cada tipo. Resistências, Vulnerabilidades e Imunidades se aplicam ao tipo específico indicado, não ao grupo inteiro, salvo quando uma regra disser expressamente o contrário.</p>
-
 <h4>Físicos</h4>
 <table>
-  <thead><tr><th>Tipo de dano</th><th>Exemplos</th></tr></thead>
-  <tbody>
-    <tr><td data-label="Tipo de dano"><strong>Contundente</strong></td><td data-label="Exemplos">Socos, martelos, bastões, impactos, quedas e constrição.</td></tr>
-    <tr><td data-label="Tipo de dano"><strong>Perfurante</strong></td><td data-label="Exemplos">Balas, flechas, lanças, adagas, presas e outros ataques que perfuram.</td></tr>
-    <tr><td data-label="Tipo de dano"><strong>Cortante</strong></td><td data-label="Exemplos">Espadas, sabres, machados, garras e lâminas.</td></tr>
-  </tbody>
+<thead><tr><th>Tipo de dano</th><th>Exemplos</th></tr></thead>
+<tbody>
+<tr><td data-label="Tipo de dano"><strong>Contundente</strong></td><td data-label="Exemplos">Socos, martelos, bastões, impactos, quedas e constrição.</td></tr>
+<tr><td data-label="Tipo de dano"><strong>Perfurante</strong></td><td data-label="Exemplos">Balas, flechas, lanças, adagas, presas e outros ataques que perfuram.</td></tr>
+<tr><td data-label="Tipo de dano"><strong>Cortante</strong></td><td data-label="Exemplos">Espadas, sabres, machados, garras e lâminas.</td></tr>
+</tbody>
 </table>
-
 <h4>Elementais</h4>
 <table>
-  <thead><tr><th>Tipo de dano</th><th>Exemplos</th></tr></thead>
-  <tbody>
-    <tr><td data-label="Tipo de dano"><strong>Ácido</strong></td><td data-label="Exemplos">Líquidos corrosivos, enzimas e substâncias que dissolvem ou corroem materiais.</td></tr>
-    <tr><td data-label="Tipo de dano"><strong>Gélido</strong></td><td data-label="Exemplos">Frio sobrenatural, congelamento e descargas de energia gélida.</td></tr>
-    <tr><td data-label="Tipo de dano"><strong>Fogo</strong></td><td data-label="Exemplos">Chamas, combustão, explosões incendiárias e calor intenso.</td></tr>
-    <tr><td data-label="Tipo de dano"><strong>Elétrico</strong></td><td data-label="Exemplos">Raios, eletricidade, descargas e tempestades canalizadas.</td></tr>
-    <tr><td data-label="Tipo de dano"><strong>Venenoso</strong></td><td data-label="Exemplos">Toxinas, venenos, gases tóxicos e substâncias nocivas.</td></tr>
-    <tr><td data-label="Tipo de dano"><strong>Trovejante</strong></td><td data-label="Exemplos">Ondas de choque, explosões sonoras e impactos de pressão acústica.</td></tr>
-  </tbody>
+<thead><tr><th>Tipo de dano</th><th>Exemplos</th></tr></thead>
+<tbody>
+<tr><td data-label="Tipo de dano"><strong>Ácido</strong></td><td data-label="Exemplos">Líquidos corrosivos, enzimas e substâncias que dissolvem ou corroem materiais.</td></tr>
+<tr><td data-label="Tipo de dano"><strong>Gélido</strong></td><td data-label="Exemplos">Frio sobrenatural, congelamento e descargas de energia gélida.</td></tr>
+<tr><td data-label="Tipo de dano"><strong>Fogo</strong></td><td data-label="Exemplos">Chamas, combustão, explosões incendiárias e calor intenso.</td></tr>
+<tr><td data-label="Tipo de dano"><strong>Elétrico</strong></td><td data-label="Exemplos">Raios, eletricidade, descargas e tempestades canalizadas.</td></tr>
+<tr><td data-label="Tipo de dano"><strong>Venenoso</strong></td><td data-label="Exemplos">Toxinas, venenos, gases tóxicos e substâncias nocivas.</td></tr>
+<tr><td data-label="Tipo de dano"><strong>Trovejante</strong></td><td data-label="Exemplos">Ondas de choque, explosões sonoras e impactos de pressão acústica.</td></tr>
+</tbody>
 </table>
-
 <h4>Sobrenaturais</h4>
 <table>
-  <thead><tr><th>Tipo de dano</th><th>Exemplos</th></tr></thead>
-  <tbody>
-    <tr><td data-label="Tipo de dano"><strong>Necrótico</strong></td><td data-label="Exemplos">Drenagem vital, putrefação, energia de morte e deterioração espiritual.</td></tr>
-    <tr><td data-label="Tipo de dano"><strong>Psíquico</strong></td><td data-label="Exemplos">Ataques mentais, sobrecarga cognitiva e agressões diretas à consciência.</td></tr>
-    <tr><td data-label="Tipo de dano"><strong>Radiante</strong></td><td data-label="Exemplos">Luz sobrenatural, purificação, energia solar e manifestações luminosas.</td></tr>
-  </tbody>
+<thead><tr><th>Tipo de dano</th><th>Exemplos</th></tr></thead>
+<tbody>
+<tr><td data-label="Tipo de dano"><strong>Necrótico</strong></td><td data-label="Exemplos">Drenagem vital, putrefação, energia de morte e deterioração espiritual.</td></tr>
+<tr><td data-label="Tipo de dano"><strong>Psíquico</strong></td><td data-label="Exemplos">Ataques mentais, sobrecarga cognitiva e agressões diretas à consciência.</td></tr>
+<tr><td data-label="Tipo de dano"><strong>Radiante</strong></td><td data-label="Exemplos">Luz sobrenatural, purificação, energia solar e manifestações luminosas.</td></tr>
+</tbody>
 </table>
-
 <h3>Resistência, vulnerabilidade e imunidade</h3>
 <ul>
-  <li><strong>Resistência:</strong> o alvo sofre <strong>1 ponto a menos de dano</strong> daquele tipo, após os demais ajustes de dano. O dano não pode ser reduzido abaixo de 0.</li>
-  <li><strong>Vulnerabilidade:</strong> o alvo sofre <strong>1 ponto a mais de dano</strong> daquele tipo, após os demais ajustes de dano.</li>
-  <li><strong>Imunidade:</strong> o alvo não recebe dano daquele tipo.</li>
-  <li>Quando Resistência e Vulnerabilidade ao mesmo tipo se aplicarem simultaneamente, elas se anulam. Fontes múltiplas da mesma Resistência ou Vulnerabilidade não se acumulam, salvo indicação expressa.</li>
+<li><strong>Resistência:</strong> o alvo sofre <strong>1 ponto a menos de dano</strong> daquele tipo, após os demais ajustes de dano. O dano não pode ser reduzido abaixo de 0.</li>
+<li><strong>Vulnerabilidade:</strong> o alvo sofre <strong>1 ponto a mais de dano</strong> daquele tipo, após os demais ajustes de dano.</li>
+<li><strong>Imunidade:</strong> o alvo não recebe dano daquele tipo.</li>
+<li>Quando Resistência e Vulnerabilidade ao mesmo tipo se aplicarem simultaneamente, elas se anulam. Fontes múltiplas da mesma Resistência ou Vulnerabilidade não se acumulam, salvo indicação expressa.</li>
 </ul>
-
 <h3>Limiares definidos pelo Caminho</h3>
 <p>Os Limiares de Dano são definidos pelo Caminho e pela Sequência atual. Os valores oficiais de cada combinação são apresentados no <strong>Capítulo 5</strong>. Cada par apresenta o primeiro limiar (Menor → Maior) e o segundo limiar (Maior → Severo), nesta ordem. Ao avançar de Sequência, utilize os valores específicos da nova etapa. Não há acréscimo numérico universal aplicado automaticamente aos próprios valores dos Limiares de Dano.</p>
 <table>
-  <thead><tr><th>Categoria de dano</th><th>Condição</th><th>PV perdidos</th></tr></thead>
-  <tbody>
-    <tr><td data-label="Categoria de dano"><strong>Menor</strong></td><td data-label="Condição">Valor abaixo do primeiro limiar</td><td data-label="PV perdidos">1 PV</td></tr>
-    <tr><td data-label="Categoria de dano"><strong>Maior</strong></td><td data-label="Condição">Valor igual ou superior ao primeiro limiar, mas abaixo do segundo</td><td data-label="PV perdidos">2 PV</td></tr>
-    <tr><td data-label="Categoria de dano"><strong>Severo</strong></td><td data-label="Condição">Valor igual ou superior ao segundo limiar</td><td data-label="PV perdidos">3 PV +1 para cada intervalo completo de 10 pontos acima do segundo limiar</td></tr>
-  </tbody>
+<thead><tr><th>Categoria de dano</th><th>Condição</th><th>PV perdidos</th></tr></thead>
+<tbody>
+<tr><td data-label="Categoria de dano"><strong>Menor</strong></td><td data-label="Condição">Valor abaixo do primeiro limiar</td><td data-label="PV perdidos">1 PV</td></tr>
+<tr><td data-label="Categoria de dano"><strong>Maior</strong></td><td data-label="Condição">Valor igual ou superior ao primeiro limiar, mas abaixo do segundo</td><td data-label="PV perdidos">2 PV</td></tr>
+<tr><td data-label="Categoria de dano"><strong>Severo</strong></td><td data-label="Condição">Valor igual ou superior ao segundo limiar</td><td data-label="PV perdidos">3 PV +1 para cada intervalo completo de 10 pontos acima do segundo limiar</td></tr>
+</tbody>
 </table>
 <p>
-  <strong>Progressão do Dano Severo:</strong> alcançar o segundo limiar classifica o ferimento
+<strong>Progressão do Dano Severo:</strong> alcançar o segundo limiar classifica o ferimento
   como <strong>Dano Severo</strong> e causa a perda inicial de 3 PV. Essa perda não é limitada
   a 3 PV: para cada intervalo completo de 10 pontos pelos quais o dano final ultrapassar o
   segundo limiar (L2), o alvo perde mais 1 PV. Um excesso inferior a 10 pontos não acrescenta
   PV. A categoria permanece Dano Severo, independentemente da quantidade de PV perdidos.
 </p>
 <p style="text-align:center;">
-  <strong>PV perdidos = 3 + ⌊(D − L2) / 10⌋</strong>
+<strong>PV perdidos = 3 + ⌊(D − L2) / 10⌋</strong>
 </p>
 <p>
-  <strong>D</strong> representa o dano final, depois de Resistência, Vulnerabilidade, Imunidade
+<strong>D</strong> representa o dano final, depois de Resistência, Vulnerabilidade, Imunidade
   e demais ajustes aplicáveis; <strong>L2</strong> representa o segundo Limiar de Dano do alvo.
   A fórmula é utilizada somente quando D for igual ou superior a L2 e considera apenas
   intervalos completos de 10 pontos.
 </p>
-
 <h3>Ordem de resolução do dano</h3>
 <ol>
-  <li>Se houver Passos de Dano, avance os dados afetados na tabela da seção <strong>Passos de Dano</strong>. Role os dados ajustados e acrescente os bônus fixos previstos. Para armas, some os mesmos modificadores de Atributo e Proficiência utilizados no teste de ataque, conforme a linha da arma no Capítulo 8.</li>
-  <li>Aplique os ajustes específicos do efeito, incluindo Resistência, Vulnerabilidade e Imunidade, conforme o tipo de dano. Determine o dano final depois de todos os ajustes.</li>
-  <li>Se o dano final for igual a <strong>0</strong>, o alvo não perde PV e a resolução termina.</li>
-  <li>Compare o dano final aos Limiares de Dano do alvo e determine a categoria: Menor, Maior ou Severo.</li>
-  <li>Marque os PV perdidos pela categoria final: 1 PV para Dano Menor, 2 PV para Dano Maior ou, para Dano Severo, 3 PV mais 1 PV por intervalo completo de 10 pontos de dano final acima do segundo limiar.</li>
+<li>Se houver Passos de Dano, avance os dados afetados na tabela da seção <strong>Passos de Dano</strong>. Role os dados ajustados e acrescente os bônus fixos previstos. Para armas, some os mesmos modificadores de Atributo e Proficiência utilizados no teste de ataque, conforme a linha da arma no Capítulo 8.</li>
+<li>Aplique os ajustes específicos do efeito, incluindo Resistência, Vulnerabilidade e Imunidade, conforme o tipo de dano. Determine o dano final depois de todos os ajustes.</li>
+<li>Se o dano final for igual a <strong>0</strong>, o alvo não perde PV e a resolução termina.</li>
+<li>Compare o dano final aos Limiares de Dano do alvo e determine a categoria: Menor, Maior ou Severo.</li>
+<li>Marque os PV perdidos pela categoria final: 1 PV para Dano Menor, 2 PV para Dano Maior ou, para Dano Severo, 3 PV mais 1 PV por intervalo completo de 10 pontos de dano final acima do segundo limiar.</li>
 </ol>
 <div class="example-box">
-  <div class="box-title">Exemplo — aplicação dos limiares e progressão do Dano Severo</div>
-  <p>
+<div class="box-title">Exemplo — aplicação dos limiares e progressão do Dano Severo</div>
+<p>
     Considere um personagem cujos limiares atuais sejam L1 e L2, consultados na tabela
     do Capítulo 5. Depois de aplicar todos os ajustes pertinentes, um dano abaixo de L1
     é Menor e causa a perda de 1 PV; um dano igual ou superior a L1, mas inferior a L2,
     é Maior e causa a perda de 2 PV; um dano igual ou superior a L2 é Severo.
   </p>
-  <p>
+<p>
     Para um personagem com Limiares de Dano <strong>15/31</strong>, um dano final de
     <strong>31 a 40</strong> é Severo e causa a perda de 3 PV. Um dano final de
     <strong>41 a 50</strong> continua sendo Severo, mas causa a perda de 4 PV. Um dano
     final de <strong>54</strong> também é Severo e causa a perda de <strong>5 PV</strong>,
     pois ultrapassa o segundo limiar em 23 pontos, completando dois intervalos de 10.
   </p>
-  <p>
+<p>
     O aumento da perda de PV não cria uma categoria adicional nem altera os Limiares de
     Dano. O valor final, depois de Resistência, Vulnerabilidade, Imunidade e demais ajustes,
     é sempre o utilizado para determinar a categoria e calcular a perda de PV.
   </p>
 </div>
 </section>
-
 <section id="vestimentas">
 <h2>7. Proteção</h2>
 <p><strong>Proteção</strong> abrange recursos e efeitos que reduzem a exposição do participante a ferimentos ou alteram a forma como ele suporta o dano. Pode vir de equipamentos, poderes Beyonder, rituais ou outras fontes; não está restrita a equipamentos. Cada fonte deve descrever expressamente seus efeitos, requisitos e limitações. Uma fonte de Proteção só modifica a Evasão ou os Limiares de Dano quando declarar essa alteração; não existe bônus genérico de Proteção à Evasão nem uma regra universal de redução de categoria de dano.</p>
 <p class="small">Os efeitos de Proteção concedidos por equipamentos são detalhados no Capítulo 8; outras fontes são descritas em suas próprias regras. Os Limiares de Dano continuam determinados pelo Caminho e pela Sequência atual.</p>
 </section>
-
 <section id="condicoes">
 <h2>8. Condições</h2>
 <p>Condições são estados temporários que alteram as capacidades, os testes ou o deslocamento de um participante. As tabelas apresentam o <strong>impacto mecânico</strong> de cada condição. A fonte que a impõe determina sua duração, os meios de resistência e a forma de encerrá-la. As condições gerais são definidas pelas regras deste sistema, com efeitos próprios para os testes, a aplicação de Vantagem e Desvantagem do Capítulo 3 e a economia de ações dos conflitos.</p>
-
 <h3>Condições gerais</h3>
 <table>
-  <thead><tr><th>Condição</th><th>Impacto mecânico</th></tr></thead>
-  <tbody>
-    <tr><td data-label="Condição"><strong>Agarrado</strong></td><td data-label="Impacto mecânico">Sua <strong>Velocidade é reduzida a 0</strong> e não pode ser aumentada enquanto durar a condição. Tem <strong>Desvantagem</strong> nos ataques contra qualquer alvo que não seja a criatura que o está agarrando. Para escapar, usa uma Ação Principal e vence a disputa descrita em <a href="#executar-manobra">Executar uma manobra</a>. A condição termina se quem o agarra ficar Incapacitado ou se um efeito retirar o alvo do alcance do agarrão.</td></tr>
-    <tr><td data-label="Condição"><strong>Amedrontado</strong></td><td data-label="Impacto mecânico">Enquanto puder ver a fonte do medo, tem <strong>Desvantagem</strong> em testes e ataques. Não pode se aproximar voluntariamente da fonte do medo.</td></tr>
-    <tr><td data-label="Condição"><strong>Atordoado</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>; sua Concentração é encerrada e ele não pode falar. Falha automaticamente em testes de resistência baseados em Força ou Destreza. Ataques contra o participante recebem <strong>Vantagem</strong>.</td></tr>
-    <tr><td data-label="Condição"><strong>Cego</strong></td><td data-label="Impacto mecânico">Não pode ver e falha automaticamente em testes que dependam exclusivamente da visão. Seus ataques recebem <strong>Desvantagem</strong>, e ataques contra ele recebem <strong>Vantagem</strong>.</td></tr>
-    <tr><td data-label="Condição"><strong>Derrubado</strong></td><td data-label="Impacto mecânico">Seus ataques recebem <strong>Desvantagem</strong>. Ataques corpo a corpo contra ele recebem <strong>Vantagem</strong> quando o atacante está a até 1,5 m; a distâncias maiores, recebem <strong>Desvantagem</strong>. Pode rastejar, gastando o dobro do deslocamento, ou gastar metade da Velocidade para se levantar. Se sua Velocidade for 0, não pode se levantar.</td></tr>
-    <tr><td data-label="Condição"><strong>Enfeitiçado</strong></td><td data-label="Impacto mecânico">Não pode se afastar voluntariamente da fonte do encantamento, usando seu deslocamento ou outra ação voluntária para aumentar a distância em relação a ela. Também não pode atacar a fonte do encantamento nem escolhê-la como alvo de poderes ou efeitos que causem dano diretamente. A fonte recebe <strong>Vantagem</strong> em testes de interação social dirigidos ao participante enfeitiçado.</td></tr>
-    <tr><td data-label="Condição"><strong>Envenenado</strong></td><td data-label="Impacto mecânico">Tem <strong>Desvantagem</strong> em Testes de Habilidade (que utilizam Atributos e/ou Proficiências) e em Testes de Ataque. Dano contínuo, agravamento e duração dependem da substância, criatura ou poder responsável.</td></tr>
-    <tr><td data-label="Condição"><strong>Exaustão</strong></td><td data-label="Impacto mecânico">Acumula até <strong>6 níveis</strong>. Cada nível reduz em 2 o resultado final de todos os testes e em 1,5 m a <strong>Velocidade do Personagem</strong>, até o mínimo de 0. Ao atingir 6 níveis, o participante morre. Um Descanso Completo remove 1 nível, salvo indicação diferente da fonte.</td></tr>
-    <tr><td data-label="Condição"><strong>Impedido</strong></td><td data-label="Impacto mecânico">Sua <strong>Velocidade é reduzida a 0</strong> e não pode ser aumentada. Seus ataques recebem <strong>Desvantagem</strong>, ataques contra ele recebem <strong>Vantagem</strong> e seus testes de resistência baseados em Destreza recebem <strong>Desvantagem</strong>.</td></tr>
-    <tr><td data-label="Condição"><strong>Incapacitado</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>. Sua Concentração é encerrada e ele não pode falar. A condição, por si só, não reduz sua Velocidade nem impede o deslocamento.</td></tr>
-    <tr><td data-label="Condição"><strong>Inconsciente</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>; sua Concentração é encerrada e ele não pode falar. Sua <strong>Velocidade é reduzida a 0</strong>, larga o que estiver segurando e não percebe o ambiente. Ataques contra ele recebem <strong>Vantagem</strong>, e ele falha automaticamente em testes de resistência baseados em Força ou Destreza. Um acerto não se torna automaticamente crítico; aplicam-se as regras de crítico deste sistema.</td></tr>
-    <tr><td data-label="Condição"><strong>Invisível</strong></td><td data-label="Impacto mecânico">Não pode ser visto sem sentidos ou efeitos especiais. Efeitos que exijam que o alvo seja visto não podem escolhê-lo como alvo, salvo se a fonte conseguir percebê-lo. Seus ataques recebem <strong>Vantagem</strong>, e ataques contra ele recebem <strong>Desvantagem</strong>. Uma criatura que consiga vê-lo ignora esses benefícios contra ele.</td></tr>
-    <tr><td data-label="Condição"><strong>Paralisado</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>; sua Concentração é encerrada e ele não pode falar. Sua <strong>Velocidade é reduzida a 0</strong> e falha automaticamente em testes de resistência baseados em Força ou Destreza. Ataques contra ele recebem <strong>Vantagem</strong>. Um acerto não se torna automaticamente crítico; aplicam-se as regras de crítico deste sistema.</td></tr>
-    <tr><td data-label="Condição"><strong>Petrificado</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>; sua Concentração é encerrada e ele não pode falar. Seu corpo e os objetos não mágicos que carrega transformam-se em uma substância sólida e inerte, e sua <strong>Velocidade é reduzida a 0</strong>. Ataques contra ele recebem <strong>Vantagem</strong>, e ele falha automaticamente em testes de resistência baseados em Força ou Destreza. Recebe Resistência a todos os tipos de dano, reduzindo em 1 o dano sofrido, conforme as regras deste sistema, e é imune à condição Envenenado.</td></tr>
-    <tr><td data-label="Condição"><strong>Silencioso</strong></td><td data-label="Impacto mecânico">Não produz qualquer som enquanto estiver sob esta condição. Não pode falar nem emitir ruídos voluntariamente, e seus movimentos e ações não produzem barulho.</td></tr>
-    <tr><td data-label="Condição"><strong>Surdo</strong></td><td data-label="Impacto mecânico">Não pode ouvir e falha automaticamente em testes que dependam exclusivamente da audição.</td></tr>
-  </tbody>
+<thead><tr><th>Condição</th><th>Impacto mecânico</th></tr></thead>
+<tbody>
+<tr><td data-label="Condição"><strong>Agarrado</strong></td><td data-label="Impacto mecânico">Sua <strong>Velocidade é reduzida a 0</strong> e não pode ser aumentada enquanto durar a condição. Tem <strong>Desvantagem</strong> nos ataques contra qualquer alvo que não seja a criatura que o está agarrando. Para escapar, usa uma Ação Principal e vence a disputa descrita em <a href="#executar-manobra">Executar uma manobra</a>. A condição termina se quem o agarra ficar Incapacitado ou se um efeito retirar o alvo do alcance do agarrão.</td></tr>
+<tr><td data-label="Condição"><strong>Amedrontado</strong></td><td data-label="Impacto mecânico">Enquanto puder ver a fonte do medo, tem <strong>Desvantagem</strong> em testes e ataques. Não pode se aproximar voluntariamente da fonte do medo.</td></tr>
+<tr><td data-label="Condição"><strong>Atordoado</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>; sua Concentração é encerrada e ele não pode falar. Falha automaticamente em testes de resistência baseados em Força ou Destreza. Ataques contra o participante recebem <strong>Vantagem</strong>.</td></tr>
+<tr><td data-label="Condição"><strong>Cego</strong></td><td data-label="Impacto mecânico">Não pode ver e falha automaticamente em testes que dependam exclusivamente da visão. Seus ataques recebem <strong>Desvantagem</strong>, e ataques contra ele recebem <strong>Vantagem</strong>.</td></tr>
+<tr><td data-label="Condição"><strong>Derrubado</strong></td><td data-label="Impacto mecânico">Seus ataques recebem <strong>Desvantagem</strong>. Ataques corpo a corpo contra ele recebem <strong>Vantagem</strong> quando o atacante está a até 1,5 m; a distâncias maiores, recebem <strong>Desvantagem</strong>. Pode rastejar, gastando o dobro do deslocamento, ou gastar metade da Velocidade para se levantar. Se sua Velocidade for 0, não pode se levantar.</td></tr>
+<tr><td data-label="Condição"><strong>Enfeitiçado</strong></td><td data-label="Impacto mecânico">Não pode se afastar voluntariamente da fonte do encantamento, usando seu deslocamento ou outra ação voluntária para aumentar a distância em relação a ela. Também não pode atacar a fonte do encantamento nem escolhê-la como alvo de poderes ou efeitos que causem dano diretamente. A fonte recebe <strong>Vantagem</strong> em testes de interação social dirigidos ao participante enfeitiçado.</td></tr>
+<tr><td data-label="Condição"><strong>Envenenado</strong></td><td data-label="Impacto mecânico">Tem <strong>Desvantagem</strong> em Testes de Habilidade (que utilizam Atributos e/ou Proficiências) e em Testes de Ataque. Dano contínuo, agravamento e duração dependem da substância, criatura ou poder responsável.</td></tr>
+<tr><td data-label="Condição"><strong>Exaustão</strong></td><td data-label="Impacto mecânico">Acumula até <strong>6 níveis</strong>. Cada nível reduz em 2 o resultado final de todos os testes e em 1,5 m a <strong>Velocidade do Personagem</strong>, até o mínimo de 0. Ao atingir 6 níveis, o participante morre. Um Descanso Completo remove 1 nível, salvo indicação diferente da fonte.</td></tr>
+<tr><td data-label="Condição"><strong>Impedido</strong></td><td data-label="Impacto mecânico">Sua <strong>Velocidade é reduzida a 0</strong> e não pode ser aumentada. Seus ataques recebem <strong>Desvantagem</strong>, ataques contra ele recebem <strong>Vantagem</strong> e seus testes de resistência baseados em Destreza recebem <strong>Desvantagem</strong>.</td></tr>
+<tr><td data-label="Condição"><strong>Incapacitado</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>. Sua Concentração é encerrada e ele não pode falar. A condição, por si só, não reduz sua Velocidade nem impede o deslocamento.</td></tr>
+<tr><td data-label="Condição"><strong>Inconsciente</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>; sua Concentração é encerrada e ele não pode falar. Sua <strong>Velocidade é reduzida a 0</strong>, larga o que estiver segurando e não percebe o ambiente. Ataques contra ele recebem <strong>Vantagem</strong>, e ele falha automaticamente em testes de resistência baseados em Força ou Destreza. Um acerto não se torna automaticamente crítico; aplicam-se as regras de crítico deste sistema.</td></tr>
+<tr><td data-label="Condição"><strong>Invisível</strong></td><td data-label="Impacto mecânico">Não pode ser visto sem sentidos ou efeitos especiais. Efeitos que exijam que o alvo seja visto não podem escolhê-lo como alvo, salvo se a fonte conseguir percebê-lo. Seus ataques recebem <strong>Vantagem</strong>, e ataques contra ele recebem <strong>Desvantagem</strong>. Uma criatura que consiga vê-lo ignora esses benefícios contra ele.</td></tr>
+<tr><td data-label="Condição"><strong>Paralisado</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>; sua Concentração é encerrada e ele não pode falar. Sua <strong>Velocidade é reduzida a 0</strong> e falha automaticamente em testes de resistência baseados em Força ou Destreza. Ataques contra ele recebem <strong>Vantagem</strong>. Um acerto não se torna automaticamente crítico; aplicam-se as regras de crítico deste sistema.</td></tr>
+<tr><td data-label="Condição"><strong>Petrificado</strong></td><td data-label="Impacto mecânico">Não pode realizar <strong>Ações Principais, Ações Bônus ou Reações</strong>; sua Concentração é encerrada e ele não pode falar. Seu corpo e os objetos não mágicos que carrega transformam-se em uma substância sólida e inerte, e sua <strong>Velocidade é reduzida a 0</strong>. Ataques contra ele recebem <strong>Vantagem</strong>, e ele falha automaticamente em testes de resistência baseados em Força ou Destreza. Recebe Resistência a todos os tipos de dano, reduzindo em 1 o dano sofrido, conforme as regras deste sistema, e é imune à condição Envenenado.</td></tr>
+<tr><td data-label="Condição"><strong>Silencioso</strong></td><td data-label="Impacto mecânico">Não produz qualquer som enquanto estiver sob esta condição. Não pode falar nem emitir ruídos voluntariamente, e seus movimentos e ações não produzem barulho.</td></tr>
+<tr><td data-label="Condição"><strong>Surdo</strong></td><td data-label="Impacto mecânico">Não pode ouvir e falha automaticamente em testes que dependam exclusivamente da audição.</td></tr>
+</tbody>
 </table>
-
 <div class="note-box">
-  <div class="box-title">Aplicação e acúmulo</div>
-  <p>Uma condição não intensifica seus efeitos quando é aplicada novamente; cada aplicação mantém sua própria duração. <strong>Exaustão</strong> é a exceção: seus níveis se acumulam. Quando mais de uma condição afetar o mesmo teste, ataque ou deslocamento, aplique todos os efeitos pertinentes, sem duplicar penalidades ou benefícios idênticos. Vantagem e Desvantagem concedidas por condições seguem as regras gerais do sistema: fontes iguais não se acumulam e fontes opostas se cancelam uma a uma.</p>
+<div class="box-title">Aplicação e acúmulo</div>
+<p>Uma condição não intensifica seus efeitos quando é aplicada novamente; cada aplicação mantém sua própria duração. <strong>Exaustão</strong> é a exceção: seus níveis se acumulam. Quando mais de uma condição afetar o mesmo teste, ataque ou deslocamento, aplique todos os efeitos pertinentes, sem duplicar penalidades ou benefícios idênticos. Vantagem e Desvantagem concedidas por condições seguem as regras gerais do sistema: fontes iguais não se acumulam e fontes opostas se cancelam uma a uma.</p>
 </div>
 <div class="warning-box">
-  <div class="box-title">Condições temporárias não são Perda de Controle</div>
-  <p>Condições temporárias são encerradas conforme as regras da fonte que as aplicou e não substituem a regra de Lucidez do Capítulo 3. Quando um jogador chega a <strong>0 de Lucidez</strong>, sofre Perda de Controle e perde permanentemente o direito de conduzir esse participante; nenhum teste de condição ou recuperação posterior devolve esse controle.</p>
+<div class="box-title">Condições temporárias não são Perda de Controle</div>
+<p>Condições temporárias são encerradas conforme as regras da fonte que as aplicou e não substituem a regra de Lucidez do Capítulo 3. Quando um jogador chega a <strong>0 de Lucidez</strong>, sofre Perda de Controle e perde permanentemente o direito de conduzir esse participante; nenhum teste de condição ou recuperação posterior devolve esse controle.</p>
 </div>
 </section>
-
 <section id="pv-morte">
 <h2>9. Incapacitação, Morte e Cura</h2>
 <h3>Pontos de Vida e Incapacitação</h3>
-<p>O PV máximo de um participante que possui Caminho é concedido por esse Caminho, conforme a tabela do Capítulo 2. Ameaças sem Caminho utilizam o PV definido em seu próprio perfil, sem aplicar uma fórmula geral.</p>
+<p>O PV máximo de um participante com Caminho é definido pelo Caminho e pela Sequência atual: o valor inicial da Sequência 9 está no Capítulo 2, e os valores das Sequências seguintes seguem a progressão específica apresentada no Capítulo 5, conforme a regra do Capítulo 3. Não some VIG aos PV nem aplique uma fórmula geral, salvo quando uma regra específica determinar o contrário. Ameaças sem Caminho utilizam o PV definido em seu próprio perfil.</p>
 <ul>
-  <li>Quando os PV chegam a <strong>0 ou menos</strong>, o participante fica <strong>Inconsciente</strong>, não pode realizar Ações Principais, Ações Bônus ou Reações, não pode se deslocar e não percebe o ambiente. Nesse momento, inicia-se seu <strong>Relógio da Morte</strong>.</li>
-  <li>Valores de PV abaixo de 0 são mantidos até que o participante receba cura ou seja estabilizado.</li>
-  <li>Se a cura elevar seus PV para um valor acima de 0, o participante deixa a condição Inconsciente e recupera a consciência, salvo se outro efeito impedir.</li>
+<li>Quando os PV chegam a <strong>0 ou menos</strong>, o participante fica <strong>Inconsciente</strong>, não pode realizar Ações Principais, Ações Bônus ou Reações, não pode se deslocar e não percebe o ambiente. Nesse momento, inicia-se seu <strong>Relógio da Morte</strong>.</li>
+<li>Valores de PV abaixo de 0 são mantidos até que o participante receba cura ou seja estabilizado.</li>
+<li>Se a cura elevar seus PV para um valor acima de 0, o participante deixa a condição Inconsciente e recupera a consciência, salvo se outro efeito impedir.</li>
 </ul>
-
 <h3>Relógio da Morte</h3>
 <p>O Relógio da Morte representa a deterioração dos ferimentos de um participante que chegou a 0 PV ou menos. Em vez de realizar testes repetidos de sobrevivência, acompanhe a situação por meio de marcadores do Relógio da Morte. O Relógio possui um limite fixo de <strong>4 marcadores</strong>.</p>
 <ol>
-  <li><strong>Início:</strong> quando o participante chega a 0 PV ou menos, fica Inconsciente e inicia o Relógio da Morte com 4 marcadores como limite. Antes de preencher os marcadores, coloque marcadores iniciais conforme seu nível de <strong>Ferido</strong> (0 a 3).</li>
-  <li><strong>Passagem dos ciclos:</strong> ao final de cada Ciclo de Conflito, se continuar com 0 PV ou menos e não estiver estabilizado, recebe <strong>1 marcador do Relógio da Morte</strong>.</li>
-  <li><strong>Dano adicional:</strong> sempre que receber dano enquanto estiver <strong>Inconsciente por estar com 0 PV ou menos</strong>, recebe imediatamente <strong>1 marcador do Relógio da Morte</strong>.</li>
-  <li><strong>Morte:</strong> ao alcançar <strong>4 marcadores do Relógio da Morte</strong>, o participante morre.</li>
-  <li><strong>Interrupção:</strong> receber cura que eleve os PV acima de 0 ou ser estabilizado encerra o Relógio da Morte. Remova os marcadores acumulados. A estabilização interrompe o Relógio da Morte, mas não restaura PV nem consciência.</li>
-  <li><strong>Ferido:</strong> sempre que sobreviver a um Relógio da Morte — por estabilização ou por recuperar PV acima de 0 —, recebe <strong>1 nível de Ferido</strong>, até o máximo de 3.</li>
+<li><strong>Início:</strong> quando o participante chega a 0 PV ou menos, fica Inconsciente e inicia o Relógio da Morte com 4 marcadores como limite. Antes de preencher os marcadores, coloque marcadores iniciais conforme seu nível de <strong>Ferido</strong> (0 a 3).</li>
+<li><strong>Passagem dos ciclos:</strong> ao final de cada Ciclo de Conflito, se continuar com 0 PV ou menos e não estiver estabilizado, recebe <strong>1 marcador do Relógio da Morte</strong>.</li>
+<li><strong>Dano adicional:</strong> sempre que receber dano enquanto estiver <strong>Inconsciente por estar com 0 PV ou menos</strong>, recebe imediatamente <strong>1 marcador do Relógio da Morte</strong>.</li>
+<li><strong>Morte:</strong> ao alcançar <strong>4 marcadores do Relógio da Morte</strong>, o participante morre.</li>
+<li><strong>Interrupção:</strong> receber cura que eleve os PV acima de 0 ou ser estabilizado encerra o Relógio da Morte. Remova os marcadores acumulados. A estabilização interrompe o Relógio da Morte, mas não restaura PV nem consciência.</li>
+<li><strong>Ferido:</strong> sempre que sobreviver a um Relógio da Morte — por estabilização ou por recuperar PV acima de 0 —, recebe <strong>1 nível de Ferido</strong>, até o máximo de 3.</li>
 </ol>
 <div class="rule-box">
-  <div class="box-title">Condição: Ferido</div>
-  <p>Ferido representa sequelas persistentes de ferimentos graves e experiências próximas da morte. Cada nível acrescenta marcadores iniciais ao próximo Relógio da Morte que o participante iniciar. O limite permanece fixo em 4 marcadores.</p>
-  <table>
-    <thead><tr><th>Nível de Ferido</th><th>Marcadores iniciais</th></tr></thead>
-    <tbody><tr><td data-label="Nível de Ferido">0</td><td data-label="Marcadores iniciais">0</td></tr><tr><td data-label="Nível de Ferido">1</td><td data-label="Marcadores iniciais">1</td></tr><tr><td data-label="Nível de Ferido">2</td><td data-label="Marcadores iniciais">2</td></tr><tr><td data-label="Nível de Ferido">3</td><td data-label="Marcadores iniciais">3</td></tr></tbody>
-  </table>
-  <p>A condição possui máximo de 3 níveis. Mesmo gravemente Ferido, o participante ainda pode iniciar um novo Relógio da Morte, embora esteja extremamente próximo da morte.</p>
-  <p><strong>Exemplo:</strong> um participante com Ferido 2 chega a 0 PV ou menos e inicia seu Relógio com 2 dos 4 marcadores preenchidos. Ele precisa receber apenas mais 2 marcadores para morrer. Se sofrer dano enquanto Inconsciente, recebe imediatamente mais 1 marcador; se permanecer sem estabilização ao final do Ciclo de Conflito, recebe outro.</p>
-  <p><strong>Remoção:</strong> Ferido não é permanente. Após receber auxílio médico adequado e concluir um Descanso Completo, o participante reduz Ferido em 1 nível. O Mestre define se é necessário um teste, quais Atributos e Proficiências se aplicam e a CD, conforme a natureza e a gravidade do ferimento. Manifestações de Domínio, Poderes Beyonder, itens ou outros meios podem remover níveis de Ferido quando seus efeitos permitirem expressamente. Descanso sem tratamento adequado não remove Ferido.</p>
+<div class="box-title">Condição: Ferido</div>
+<p>Ferido representa sequelas persistentes de ferimentos graves e experiências próximas da morte. Cada nível acrescenta marcadores iniciais ao próximo Relógio da Morte que o participante iniciar. O limite permanece fixo em 4 marcadores.</p>
+<table>
+<thead><tr><th>Nível de Ferido</th><th>Marcadores iniciais</th></tr></thead>
+<tbody><tr><td data-label="Nível de Ferido">0</td><td data-label="Marcadores iniciais">0</td></tr><tr><td data-label="Nível de Ferido">1</td><td data-label="Marcadores iniciais">1</td></tr><tr><td data-label="Nível de Ferido">2</td><td data-label="Marcadores iniciais">2</td></tr><tr><td data-label="Nível de Ferido">3</td><td data-label="Marcadores iniciais">3</td></tr></tbody>
+</table>
+<p>A condição possui máximo de 3 níveis. Mesmo gravemente Ferido, o participante ainda pode iniciar um novo Relógio da Morte, embora esteja extremamente próximo da morte.</p>
+<p><strong>Exemplo:</strong> um participante com Ferido 2 chega a 0 PV ou menos e inicia seu Relógio com 2 dos 4 marcadores preenchidos. Ele precisa receber apenas mais 2 marcadores para morrer. Se sofrer dano enquanto Inconsciente, recebe imediatamente mais 1 marcador; se permanecer sem estabilização ao final do Ciclo de Conflito, recebe outro.</p>
+<p><strong>Remoção:</strong> Ferido não é permanente. Após receber auxílio médico adequado e concluir um Descanso Completo, o participante reduz Ferido em 1 nível. O Mestre define se é necessário um teste, quais Atributos e Proficiências se aplicam e a CD, conforme a natureza e a gravidade do ferimento. Manifestações de Domínio, Poderes Beyonder, itens ou outros meios podem remover níveis de Ferido quando seus efeitos permitirem expressamente. Descanso sem tratamento adequado não remove Ferido.</p>
 </div>
 <p>Um participante estabilizado que ainda esteja com 0 PV ou menos permanece Inconsciente. Se receber dano novamente, perde a estabilização e inicia um novo Relógio da Morte com os marcadores iniciais de seu nível atual de Ferido. O dano recebido nessa situação concede imediatamente 1 marcador do Relógio da Morte, além dos marcadores iniciais.</p>
-<h3>Estabilização com Kit de Primeiros Socorros</h3>
-<p>Utilizar um Kit de Primeiros Socorros para estabilizar um participante sob o Relógio da Morte exige uma <strong>Ação Principal</strong> e um <strong>Teste de Habilidade</strong> com <strong>2d10 + INT + Medicina</strong>, contra <strong>CD 10 + número de Ferimentos do alvo</strong>. Em caso de sucesso, o alvo é estabilizado: o Relógio da Morte é encerrado, mas seus PV não são restaurados e ele permanece Inconsciente enquanto estiver com 0 PV ou menos.</p>
-<p class="small"><strong>Pendente de definição:</strong> a consequência adicional de uma falha e se a tentativa consome uma utilização do kit ainda não foram especificadas.</p>
-
+<h3>Estabilização e primeiros socorros</h3>
+<h4>Quando a estabilização pode ser tentada</h4>
+<p>Um participante com <strong>0 PV ou menos</strong> que ainda não tenha atingido o limite de 4 marcadores do Relógio da Morte pode ser alvo de uma tentativa de estabilização. Para realizar a tentativa, o socorrista precisa ter em mãos um <strong>Kit de Primeiros Socorros</strong> ou utilizar um <strong>Poder Beyonder ou Arte Mística cuja descrição permita expressamente a estabilização</strong>. Sem um desses recursos, não é possível realizar o teste de estabilização.</p>
+<p>Ao utilizar um kit, o socorrista precisa estar adjacente ao alvo. Durante um conflito, a tentativa consome uma <strong>Ação Principal</strong>; fora de conflito, exige aproximadamente <strong>1 minuto</strong>. Quando a estabilização for realizada por um poder, aplicam-se o alcance, o tipo de ação, os custos e as demais condições descritas pelo próprio efeito.</p>
+<h4>Teste de estabilização</h4>
+<p>Realize um <strong>Teste de Habilidade (1d20)</strong> contra uma Classe de Dificuldade igual a <strong>10 + o nível da condição Ferido do alvo</strong>. O nível de Ferido representa o número de ferimentos acumulados e varia de 0 a 3. Portanto, a CD fica entre 10 e 13.</p>
+<p>O Mestre define a combinação de Atributo e Proficiência mais adequada à abordagem do socorrista e às circunstâncias. A sugestão padrão é <strong>INT + Medicina</strong>, mas outras combinações podem ser utilizadas quando fizerem mais sentido. A fórmula segue a regra geral dos Testes de Habilidade: <strong>1d20 + Bônus de Atributo + Bônus de Proficiência, quando pertinente</strong>.</p>
+<h4>Resultado e consumo do kit</h4>
+<ul>
+<li><strong>Sucesso:</strong> o alvo fica Estabilizado. Encerre o Relógio da Morte e remova os marcadores acumulados. A estabilização não restaura PV nem recupera a consciência; se o alvo continuar com 0 PV ou menos, permanece Inconsciente.</li>
+<li><strong>Falha:</strong> o alvo não é estabilizado e o Relógio da Morte continua normalmente. A falha não produz outra consequência automática.</li>
+<li><strong>Uso do kit:</strong> o Kit de Primeiros Socorros possui <strong>3 utilizações</strong>. Cada tentativa realizada com o kit consome uma utilização, mesmo quando o teste falha. Quando as três utilizações forem esgotadas, o kit precisa ser substituído por outro.</li>
+<li><strong>Uso de poder:</strong>o poder que permite a tentativa dispensa o kit, mas não substitui o Teste de Estabilização; o teste continua obrigatório.</li>
+</ul>
+<p>Sobreviver ao Relógio da Morte por meio de estabilização concede <strong>1 nível de Ferido</strong>, respeitando o máximo de 3, conforme a regra da condição apresentada nesta seção. Se um participante estabilizado, ainda com 0 PV ou menos, sofrer dano novamente, perde a estabilização e inicia um novo Relógio da Morte com os marcadores iniciais de seu nível atual de Ferido, recebendo imediatamente mais 1 marcador pelo dano sofrido.</p>
 <h3>Outras formas de recuperação</h3>
 <ul>
-  <li>Poderes Beyonder e itens podem restaurar PV conforme seus próprios efeitos.</li>
-  <li><strong>Descanso Completo e Descanso Breve recuperam PV e Espiritualidade</strong> conforme o Capítulo 3: Descanso Completo recupera ambos integralmente; Descanso Breve recupera <strong>1d4 + (10 − Sequência)</strong> pontos de cada recurso. Respeite o limite de duas utilizações de Descanso Breve entre Descansos Completos.</li>
-  <li>A recuperação de PV nunca restaura Lucidez por consequência automática. A Lucidez segue suas próprias regras.</li>
+<li>Poderes Beyonder e itens podem restaurar PV conforme seus próprios efeitos.</li>
+<li><strong>Descanso Completo e Descanso Breve recuperam PV e Espiritualidade</strong> conforme o Capítulo 3: Descanso Completo recupera ambos integralmente; Descanso Breve recupera <strong>1d4 + (10 − Sequência)</strong> pontos de cada recurso. Respeite o limite de duas utilizações de Descanso Breve entre Descansos Completos.</li>
+<li>A recuperação de PV nunca restaura Lucidez por consequência automática. A Lucidez segue suas próprias regras.</li>
 </ul>
 <div class="warning-box">
-  <div class="box-title">PV 0 e Lucidez 0 são consequências diferentes</div>
-  <p>Chegar a 0 PV deixa o participante Inconsciente e inicia o Relógio da Morte descrito nesta seção. Quando um jogador chega a <strong>0 de Lucidez</strong>, sofre Perda de Controle e perde permanentemente o direito de conduzir esse participante, conforme o Capítulo 3. Cura física não reverte essa perda.</p>
+<div class="box-title">PV 0 e Lucidez 0 são consequências diferentes</div>
+<p>Chegar a 0 PV deixa o participante Inconsciente e inicia o Relógio da Morte descrito nesta seção. Quando um jogador chega a <strong>0 de Lucidez</strong>, sofre Perda de Controle e perde permanentemente o direito de conduzir esse participante, conforme o Capítulo 3. Cura física não reverte essa perda.</p>
 </div>
 </section>
-
 <section id="poderes">
 <h2>10. Poderes Beyonder em Conflitos</h2>
+<h3>Linha de Visão</h3>
+<p>Poderes Beyonder e Artes Místicas exigem que o usuário consiga <strong>ver o alvo</strong> no momento da ativação. Quando o efeito for direcionado a um ponto ou a uma área, o usuário precisa conseguir ver esse ponto ou a área escolhida. A regra não se aplica quando o próprio efeito não seleciona um alvo ou ponto externo, como um efeito aplicado exclusivamente ao usuário. A descrição do poder pode estabelecer expressamente uma exceção, permitindo atingir alvos que não estejam visíveis ou utilizar outro sentido como referência.</p>
 <h3>Espiritualidade e custos</h3>
 <p>O uso de poderes consome Espiritualidade conforme o custo indicado na descrição de cada poder. A descrição deve informar como o poder é utilizado: se o efeito é imediato, exige preparação, permanece ativo, depende de um gatilho ou permite uma resposta fora do turno do participante. O poder também deve indicar o que pode interromper sua execução.</p>
 <p>A recuperação da Espiritualidade segue exclusivamente as regras de <strong>Descanso Completo</strong> e <strong>Descanso Breve</strong> dos Capítulos 3 e 6. Não há recuperação adicional de Espiritualidade por hora, meditação ou repouso durante um conflito. Estas regras seguem exclusivamente os Descansos Completos e Breves.</p>
@@ -729,155 +692,133 @@ interromper a transferência e Dmitri passar o Foco para Celeste, o fluxo contin
   o modificador efetivo possa ultrapassar +3. Consulte a regra geral do Capítulo 3 e
   respeite as condições e a duração indicadas pelo próprio poder.
 </p>
-
 <h3>Concentração</h3>
-<p>Um participante pode manter apenas <strong>um poder que exija Concentração</strong> por vez. Ativar outro poder que também exija Concentração encerra o anterior, salvo se um dos poderes disser expressamente o contrário.</p>
-<p>Quando sofrer dano enquanto mantém Concentração, o participante realiza um <strong>Teste de Resistência</strong> com ACO + DET: <strong>2d10 + ACO + DET ≥ CD</strong>. Como esse teste utiliza dois Atributos e não exige Proficiência, segue a modalidade de Resistência definida no Capítulo 3. A Classe de Dificuldade depende da quantidade de Pontos de Vida perdidos pelo dano:</p>
-<table>
-  <thead><tr><th>PV perdidos</th><th>CD</th></tr></thead>
-  <tbody>
-    <tr><td data-label="PV perdidos">1 PV</td><td data-label="CD"><strong>9</strong></td></tr>
-    <tr><td data-label="PV perdidos">2 PV</td><td data-label="CD"><strong>11</strong></td></tr>
-    <tr><td data-label="PV perdidos">3 PV</td><td data-label="CD"><strong>14</strong></td></tr>
-    <tr><td data-label="PV perdidos">4 PV ou mais</td><td data-label="CD"><strong>16</strong></td></tr>
-  </tbody>
-</table>
+<p>Um participante não pode manter simultaneamente mais de <strong>um efeito que exija Concentração</strong>, independentemente de sua origem. Isso se aplica tanto a Poderes Beyonder quanto a Artes Místicas. Quando o participante ativa um novo efeito que exige Concentração, o efeito anterior termina imediatamente.</p>
+<p>Sempre que um participante concentrado sofrer um evento de dano que efetivamente reduza seus PV, deve realizar um <strong>Teste de Concentração</strong> com <strong>1d20</strong>. A CD é igual a <strong>8 + a quantidade de PV perdidos nesse evento de dano</strong>. Não se adicionam Atributos, Proficiências ou bônus ao resultado, salvo se uma regra específica modificar expressamente esse teste.</p>
+<p>Se o resultado do d20 for igual ou superior à CD, o participante mantém a Concentração. Se for inferior, o efeito concentrado termina imediatamente. Se o dano não causar perda de PV, não é necessário realizar o teste. Cada evento de dano que provoque perda de PV exige seu próprio teste, desde que o efeito ainda esteja ativo.</p>
 <ul>
-  <li>Se o teste falhar, o poder é encerrado.</li>
-  <li>Depois de comparar o total à CD, 10 + 10 é Sucesso Crítico somente se o teste for bem-sucedido; 1 + 1 é Falha Crítica somente se o teste for malsucedido. Uma falha encerra a Concentração; uma dupla natural, por si só, não substitui a comparação com a CD.</li>
-  <li>Receber a condição <strong>Incapacitado, Atordoado, Paralisado, Petrificado ou Inconsciente</strong> encerra a Concentração automaticamente.</li>
+<li>Condições que encerrem a Concentração automaticamente continuam produzindo esse efeito; nesses casos, não é necessário realizar um Teste de Concentração.</li>
+<li>O participante só pode manter um efeito concentrado por vez. Encerrar voluntariamente o efeito anterior ou substituí-lo por outro não exige teste.</li>
 </ul>
-
 <h3>Interações ambientais</h3>
 <p>Poderes Beyonder podem alterar o ambiente e produzir efeitos que não se resumem a dano:</p>
 <ul>
-  <li>Chamas podem incendiar objetos inflamáveis, iluminar áreas ou bloquear uma passagem.</li>
-  <li>Gelo pode congelar superfícies, tornar o terreno difícil, criar passagens ou selar portas.</li>
-  <li>Telecinese pode mover objetos, improvisar cobertura, desarmar oponentes ou deslocar obstáculos.</li>
-  <li>Ilusões podem distrair, ocultar rotas, criar pistas falsas ou confundir adversários.</li>
+<li>Chamas podem incendiar objetos inflamáveis, iluminar áreas ou bloquear uma passagem.</li>
+<li>Gelo pode congelar superfícies, tornar o terreno difícil, criar passagens ou selar portas.</li>
+<li>Telecinese pode mover objetos, improvisar cobertura, desarmar oponentes ou deslocar obstáculos.</li>
+<li>Ilusões podem distrair, ocultar rotas, criar pistas falsas ou confundir adversários.</li>
 </ul>
 <p>O Mestre pode reconhecer usos criativos por meio de um bônus circunstancial, Vantagem, Desvantagem ou uma consequência narrativa coerente. O mesmo benefício não deve ser concedido duas vezes pela mesma vantagem ficcional.</p>
-
 <h3>Informações que todo poder utilizado em conflitos deve apresentar</h3>
 <ul>
-  <li>Custo de Espiritualidade e tipo de ação necessário para usar o poder.</li>
-  <li>Alcance, área e quantidade de alvos.</li>
-  <li>Tipo de resolução: ataque contra Evasão, teste de resistência contra CD ou disputa.</li>
-  <li>Dano e tipo de dano, quando houver.</li>
-  <li>Duração, necessidade de Concentração e formas de encerramento.</li>
-  <li>Condição aplicada e oportunidade de resistência, quando existir.</li>
-</ul>
+<li>Custo de Espiritualidade e tipo de ação necessário para usar o poder.</li>
+<li>Alcance, área e quantidade de alvos.</li>
+<li>Tipo de resolução: ataque contra Evasão, teste de resistência contra CD ou disputa.</li>
+<li>Dano e tipo de dano, quando houver.</li>
+<li>Duração, necessidade de Concentração e formas de encerramento.</li>
+<li>Condição aplicada e oportunidade de resistência, quando existir.</li>
+<li>Se exige Concentração e, quando for direcionado a um alvo ou ponto externo, qualquer exceção à exigência de Linha de Visão.</li></ul>
 </section>
-
-
 <section id="exemplo">
 <h2>11. Exemplo de Conflito</h2>
 <p>O exemplo demonstra a contagem de ciclos, as transferências entre jogadores, o uso de Fichas de Interrupção e a passagem do Foco ao Mestre após uma falha. Os resultados são ilustrativos.</p>
 <div class="example-box">
-  <div class="box-title">Participantes</div>
-  <ul>
-    <li><strong>Ana:</strong> jogadora; Caminho do Eremita (Investigador de Mistérios), DES 3 (bônus +1), Pontaria 3 (bônus +1), Evasão conforme Capítulo 5, PV 5; revólver de bolso 1d6, com bônus de dano +2.</li>
-    <li><strong>Dmitri:</strong> jogador; Caminho do Gigante do Crepúsculo (Guerreiro), FOR 4 (bônus +2), Combate 3 (bônus +1), Evasão conforme Capítulo 5, PV 7; sabre 1d8, com bônus de dano +3.</li>
-    <li><strong>Celeste:</strong> jogadora; Caminho da Torre Branca (Leitor), DES 3 (bônus +1), Pontaria 2 (bônus +0), Evasão conforme Capítulo 5, PV 5; revólver de bolso 1d6, com bônus de dano +1.</li>
-    <li><strong>Ameaça:</strong> Beyonder do Caminho do Louco (Vidente), Sequência 9; Evasão conforme Capítulo 5, PV 5, Limiares de Dano conforme Capítulo 5; poder de intimidação sobrenatural.</li>
-    <li><strong>Cultista:</strong> ameaça; DES 2 (bônus +0), Pontaria 2 (bônus +0), Evasão 10, PV 5; revólver de bolso 1d6, com bônus de dano +0.</li>
-  </ul>
-  <p class="small">A Evasão de Ana, Dmitri, Celeste e da Ameaça Beyonder é consultada no Capítulo 5, considerando o respectivo Caminho e a Sequência. Os PV iniciais dos personagens seguem os valores definidos no Capítulo 2. O Cultista não possui Caminho Beyonder e utiliza a Evasão e os PV indicados em seu próprio perfil de ameaça.</p>
-  <p>O Mestre começa o conflito com <strong>0 Fichas de Interrupção</strong> e pode acumular no máximo 2. Para controlar o ciclo, serão colocados marcadores ao lado de Ana, Dmitri e Celeste; os marcadores das ameaças também são obrigatórios.</p>
+<div class="box-title">Participantes</div>
+<ul>
+<li><strong>Ana:</strong> jogadora; Caminho do Eremita (Investigador de Mistérios), DES 3 (bônus +1), Pontaria 3 (bônus +1), Evasão conforme Capítulo 5, PV 5; revólver de bolso 1d6, com bônus de dano +2.</li>
+<li><strong>Dmitri:</strong> jogador; Caminho do Gigante do Crepúsculo (Guerreiro), FOR 4 (bônus +2), Combate 3 (bônus +1), Evasão conforme Capítulo 5, PV 7; sabre 1d8, com bônus de dano +3.</li>
+<li><strong>Celeste:</strong> jogadora; Caminho da Torre Branca (Leitor), DES 3 (bônus +1), Pontaria 2 (bônus +0), Evasão conforme Capítulo 5, PV 5; revólver de bolso 1d6, com bônus de dano +1.</li>
+<li><strong>Ameaça:</strong> Beyonder do Caminho do Louco (Vidente), Sequência 9; Evasão conforme Capítulo 5, PV 5, Limiares de Dano conforme Capítulo 5; poder de intimidação sobrenatural.</li>
+<li><strong>Cultista:</strong> ameaça; DES 2 (bônus +0), Pontaria 2 (bônus +0), Evasão 10, PV 5; revólver de bolso 1d6, com bônus de dano +0.</li>
+</ul>
+<p class="small">A Evasão de Ana, Dmitri, Celeste e da Ameaça Beyonder é consultada no Capítulo 5, considerando o respectivo Caminho e a Sequência. Os PV iniciais dos personagens seguem os valores definidos no Capítulo 2. O Cultista não possui Caminho Beyonder e utiliza a Evasão e os PV indicados em seu próprio perfil de ameaça.</p>
+<p>O Mestre começa o conflito com <strong>0 Fichas de Interrupção</strong> e pode acumular no máximo 2. Para controlar o ciclo, serão colocados marcadores ao lado de Ana, Dmitri e Celeste; os marcadores das ameaças também são obrigatórios.</p>
 </div>
-
 <div class="example-box">
-  <div class="box-title">Ciclo 1 — Ana transfere o Foco para Dmitri</div>
-  <p>O conflito começa quando Ana percebe a Ameaça no armazém e decide disparar antes que ela conclua um gesto ritualístico. O Mestre concede o Foco a Ana. Quando seu turno começa, Ana recebe um marcador de turno no ciclo.</p>
-  <p><strong>Ana:</strong> dispara contra Ameaça. Rola 1d20 e obtém 15; soma DES (+1) + Pontaria (+1), totalizando <strong>17</strong>. Como o resultado iguala ou supera a Evasão atual da Ameaça, consultada no Capítulo 5, o ataque acerta.</p>
-  <p>Dano: 1d6 + DES (+1) + Pontaria (+1) = 6 + 1 + 1 = <strong>8</strong>. O resultado é igual ou superior ao primeiro limiar da Ameaça (L1), mas fica abaixo do segundo (L2), conforme a tabela do Capítulo 5. Portanto, causa Dano Maior e marca <strong>2 PV</strong>. A Ameaça cai de 5 para 3 PV.</p>
-  <p>Ana conclui seu turno e transfere voluntariamente o Foco para Dmitri.</p>
+<div class="box-title">Ciclo 1 — Ana transfere o Foco para Dmitri</div>
+<p>O conflito começa quando Ana percebe a Ameaça no armazém e decide disparar antes que ela conclua um gesto ritualístico. O Mestre concede o Foco a Ana. Quando seu turno começa, Ana recebe um marcador de turno no ciclo.</p>
+<p><strong>Ana:</strong> dispara contra Ameaça. Rola 1d20 e obtém 15; soma DES (+1) + Pontaria (+1), totalizando <strong>17</strong>. Como o resultado iguala ou supera a Evasão atual da Ameaça, consultada no Capítulo 5, o ataque acerta.</p>
+<p>Dano: 1d6 + DES (+1) + Pontaria (+1) = 6 + 1 + 1 = <strong>8</strong>. O resultado é igual ou superior ao primeiro limiar da Ameaça (L1), mas fica abaixo do segundo (L2), conforme a tabela do Capítulo 5. Portanto, causa Dano Maior e marca <strong>2 PV</strong>. A Ameaça cai de 5 para 3 PV.</p>
+<p>Ana conclui seu turno e transfere voluntariamente o Foco para Dmitri.</p>
 </div>
-
 <div class="example-box">
-  <div class="box-title">Ciclo 1 — turno de Dmitri</div>
-  <p>Dmitri começa seu turno e recebe um marcador de turno. Ele avança até a Ameaça e ataca com o sabre. O d20 mostra <strong>20 natural</strong>: o ataque acerta automaticamente e é um acerto crítico, independentemente da Evasão ou do bônus total.</p>
-  <p>O sabre utiliza FOR + Combate e causa 1d8 + FOR (+2) + Combate (+1). Por ser crítico, os dados de dano são dobrados, mas os bônus da combinação são acrescentados uma única vez: <strong>2d8 + 3</strong>. Dmitri obtém 3 + 4 + 2 + 1 = <strong>10 de dano</strong>. O resultado é igual ou superior ao primeiro limiar da Ameaça (L1), mas permanece abaixo do segundo (L2), conforme a tabela do Capítulo 5, causando Dano Maior e marcando <strong>2 PV</strong>. A Ameaça cai de 3 para 1 PV.</p>
-  <p>Dmitri recebeu o Foco por uma transferência voluntária de Ana e seu turno começou sem ser interrompida. Ao final dela, o Mestre recebe <strong>1 Ficha de Interrupção</strong>, e Dmitri transfere o Foco para Celeste.</p>
+<div class="box-title">Ciclo 1 — turno de Dmitri</div>
+<p>Dmitri começa seu turno e recebe um marcador de turno. Ele avança até a Ameaça e ataca com o sabre. O d20 mostra <strong>20 natural</strong>: o ataque acerta automaticamente e é um acerto crítico, independentemente da Evasão ou do bônus total.</p>
+<p>O sabre utiliza FOR + Combate e causa 1d8 + FOR (+2) + Combate (+1). Por ser crítico, os dados de dano são dobrados, mas os bônus da combinação são acrescentados uma única vez: <strong>2d8 + 3</strong>. Dmitri obtém 3 + 4 + 2 + 1 = <strong>10 de dano</strong>. O resultado é igual ou superior ao primeiro limiar da Ameaça (L1), mas permanece abaixo do segundo (L2), conforme a tabela do Capítulo 5, causando Dano Maior e marcando <strong>2 PV</strong>. A Ameaça cai de 3 para 1 PV.</p>
+<p>Dmitri recebeu o Foco por uma transferência voluntária de Ana e seu turno começou sem ser interrompida. Ao final dela, o Mestre recebe <strong>1 Ficha de Interrupção</strong>, e Dmitri transfere o Foco para Celeste.</p>
 </div>
-
 <div class="example-box">
-  <div class="box-title">Interrupção — Ameaça entra em Foco</div>
-  <p>Antes que Celeste comece seu turno, o Mestre gasta a Ficha de Interrupção que recebeu após o turno de Dmitri. O Mestre assume o Foco e escolhe a Ameaça, que ainda não havia recebido o Foco no ciclo. Ela recebe seu marcador obrigatório de turno. Celeste ainda não recebe seu marcador, pois seu turno não começou.</p>
-  <p>A Ameaça realiza seu turno e usa um poder de intimidação sobrenatural contra Dmitri. O poder exige um Teste de Resistência com ACO + DET contra CD 11. Neste exemplo, os dois bônus são +0: Dmitri rola <strong>2d10 (3 + 4) + ACO (+0) + DET (+0) = 7</strong> e falha. Ele fica Amedrontado pelo período indicado pelo poder.</p>
-  <p>Após o turno da Ameaça, o Foco retorna a Celeste, cujo turno havia sido interrompida. A transferência original de Dmitri para Celeste <strong>não gera uma Ficha de Interrupção</strong>, pois o Mestre a interrompeu antes de Celeste começar sua ação. Celeste continua apta a agir normalmente.</p>
+<div class="box-title">Interrupção — Ameaça entra em Foco</div>
+<p>Antes que Celeste comece seu turno, o Mestre gasta a Ficha de Interrupção que recebeu após o turno de Dmitri. O Mestre assume o Foco e escolhe a Ameaça, que ainda não havia recebido o Foco no ciclo. Ela recebe seu marcador obrigatório de turno. Celeste ainda não recebe seu marcador, pois seu turno não começou.</p>
+<p>A Ameaça realiza seu turno e usa um poder de intimidação sobrenatural contra Dmitri. O poder exige um Teste de Resistência com ACO + DET contra CD 11. Neste exemplo, os dois bônus são +0: Dmitri rola 1d20 e obtém 7. Seu resultado final é 7, abaixo da CD 11, e ele falha. Fica Amedrontado pelo período indicado pelo poder. Após o turno da Ameaça, o Foco retorna a Celeste, cujo turno havia sido interrompido. A transferência original de Dmitri para Celeste não gera uma Ficha de Interrupção, pois o Mestre a interrompeu antes de Celeste começar sua ação. Celeste continua apta a agir normalmente.</p>
+<p>Após o turno da Ameaça, o Foco retorna a Celeste, cujo turno havia sido interrompida. A transferência original de Dmitri para Celeste <strong>não gera uma Ficha de Interrupção</strong>, pois o Mestre a interrompeu antes de Celeste começar sua ação. Celeste continua apta a agir normalmente.</p>
 </div>
-
 <div class="example-box">
-  <div class="box-title">Ciclo 1 — Falha de Celeste e resposta do Mestre</div>
-  <p>Celeste começa seu turno, recebe seu marcador de turno e dispara contra a Ameaça. O d20 mostra <strong>1 natural</strong>: o ataque erra automaticamente. Esse resultado não provoca uma consequência catastrófica adicional; é apenas uma falha no ataque.</p>
-  <p>Como Celeste falhou, ela conclui seu turno com as ações e o movimento que ainda puder realizar. Somente ao final do turno o Foco passa ao Mestre, sem gasto de Ficha de Interrupção e sem gerar uma ficha. Essa transferência decorre da regra normal de Foco após uma falha; não é uma consequência catastrófica adicional do 1 natural. O Mestre escolhe o Cultista, que ainda não havia recebido o Foco neste ciclo, para responder à falha. O Cultista recebe seu marcador obrigatório e realiza seu turno. Como ameaça controlada pelo Mestre, também usa 1d20 para atacar: obtém 9 + DES (+0) + Pontaria (+0) = 9, resultado inferior à Evasão de Ana, consultada no Capítulo 5, e erra.</p>
-  <p>Ana, Dmitri e Celeste já receberam o Foco pelo menos uma vez. O turno do Cultista é o turno final da ameaça do ciclo. Depois que ele conclui seu turno, o Mestre remove todos os marcadores, inicia um novo ciclo e escolhe um jogador para receber o Foco. Sua reserva de Fichas de Interrupção permanece como estava; não há reposição automática pela mudança de ciclo.</p>
+<div class="box-title">Ciclo 1 — Falha de Celeste e resposta do Mestre</div>
+<p>Celeste começa seu turno, recebe seu marcador de turno e dispara contra a Ameaça. O d20 mostra <strong>1 natural</strong>: o ataque erra automaticamente. Esse resultado não provoca uma consequência catastrófica adicional; é apenas uma falha no ataque.</p>
+<p>Como Celeste falhou, ela conclui seu turno com as ações e o movimento que ainda puder realizar. Somente ao final do turno o Foco passa ao Mestre, sem gasto de Ficha de Interrupção e sem gerar uma ficha. Essa transferência decorre da regra normal de Foco após uma falha; não é uma consequência catastrófica adicional do 1 natural. O Mestre escolhe o Cultista, que ainda não havia recebido o Foco neste ciclo, para responder à falha. O Cultista recebe seu marcador obrigatório e realiza seu turno. Como ameaça controlada pelo Mestre, também usa 1d20 para atacar: obtém 9 + DES (+0) + Pontaria (+0) = 9, resultado inferior à Evasão de Ana, consultada no Capítulo 5, e erra.</p>
+<p>Ana, Dmitri e Celeste já receberam o Foco pelo menos uma vez. O turno do Cultista é o turno final da ameaça do ciclo. Depois que ele conclui seu turno, o Mestre remove todos os marcadores, inicia um novo ciclo e escolhe um jogador para receber o Foco. Sua reserva de Fichas de Interrupção permanece como estava; não há reposição automática pela mudança de ciclo.</p>
 </div>
-
 <div class="note-box">
-  <strong>Exemplo de duas ameaças no encerramento:</strong> todos os jogadores já receberam o Foco no ciclo, e o Mestre inicia o Foco final com uma ameaça que ainda não recebeu o Foco. Antes que ela comece, o Mestre gasta 1 Ficha de Interrupção para inserir uma segunda ameaça que também ainda não recebeu o Foco. A segunda ameaça realiza seu turno; depois, o Foco retorna à primeira, que também conclui seu turno. O ciclo se encerra após a conclusão do segundo turno.
+<strong>Exemplo de duas ameaças no encerramento:</strong> todos os jogadores já receberam o Foco no ciclo, e o Mestre inicia o Foco final com uma ameaça que ainda não recebeu o Foco. Antes que ela comece, o Mestre gasta 1 Ficha de Interrupção para inserir uma segunda ameaça que também ainda não recebeu o Foco. A segunda ameaça realiza seu turno; depois, o Foco retorna à primeira, que também conclui seu turno. O ciclo se encerra após a conclusão do segundo turno.
 </div>
-
 <div class="note-box">
-  <strong>Exemplo de segundo turno de um jogador:</strong> Ana transfere voluntariamente o Foco para Dmitri, que realiza seu primeiro turno no ciclo. Mais tarde, Celeste transfere voluntariamente o Foco para Dmitri novamente. Esse é o segundo e último turno dele no ciclo. Como os dois turnos decorreram de escolhas voluntárias dos jogadores, o Mestre recebe <strong>2 Fichas de Interrupção no total</strong>: uma ao final de cada turno de Dmitri. Se o Mestre já estiver no limite de 2 fichas, qualquer excedente é descartado.
+<strong>Exemplo de segundo turno de um jogador:</strong> Ana transfere voluntariamente o Foco para Dmitri, que realiza seu primeiro turno no ciclo. Mais tarde, Celeste transfere voluntariamente o Foco para Dmitri novamente. Esse é o segundo e último turno dele no ciclo. Como os dois turnos decorreram de escolhas voluntárias dos jogadores, o Mestre recebe <strong>2 Fichas de Interrupção no total</strong>: uma ao final de cada turno de Dmitri. Se o Mestre já estiver no limite de 2 fichas, qualquer excedente é descartado.
 </div>
 </section>
-
 <section id="resumo">
 <h2>12. Resumo de Referência</h2>
 <div class="summary-box quick-ref">
-  <section>
-    <h3>Foco e ciclos</h3>
-    <ul>
-      <li><strong>Turno:</strong> ao receber o Foco, o participante realiza 1 Ação Principal e pode se deslocar até sua Velocidade, em qualquer ordem. A Ação Bônus só é possível quando uma regra a concede; Reações seguem seus próprios gatilhos.</li>
-      <li><strong>Limites:</strong> cada jogador pode agir até 2 vezes por ciclo. Cada ameaça age 1 vez; o segundo turno exige 2 Fichas de Interrupção ou uma regra/habilidade específica.</li>
-      <li><strong>Marcadores:</strong> são obrigatórios para jogadores e ameaças. Use marcadores distintos para o primeiro e o segundo turno. Remova todos ao encerrar o ciclo.</li>
-      <li><strong>Falha:</strong> resultado da ação favorável às ameaças. O jogador conclui seu turno; o Foco passa ao Mestre somente ao final. Cada turno gera no máximo uma passagem obrigatória ao Mestre por falha.</li>
-      <li><strong>Múltiplos alvos:</strong> só há falha se mais da metade dos testes do jogador falhar ou se mais da metade das ameaças-alvo obtiver sucesso ao resistir.</li>
-      <li><strong>Transferência entre jogadores:</strong> gera 1 ficha ao final do turno do destinatário, se não for interrompida antes de começar. Se o mesmo jogador agir 2 vezes por escolha dos jogadores, o Mestre recebe 2 fichas no total.</li>
-      <li><strong>Fichas:</strong> o Mestre começa com 0 e pode guardar até 2. Recebe fichas apenas pelas transferências voluntárias entre jogadores; não há ganho automático no início de um ciclo.</li>
-      <li><strong>Interrupção:</strong> 1 ficha insere uma ameaça que ainda não recebeu o Foco no ciclo; 2 fichas permitem o segundo turno de uma ameaça que já teve um turno. Uma habilidade pode alterar esses custos.</li>
-      <li><strong>Encerramento:</strong> normalmente, após todos os jogadores receberem Foco, o ciclo termina com um turno de ameaça. No fim, o Mestre escolhe um jogador para o próximo ciclo. Se não houver ameaça elegível nem Fichas de Interrupção ou habilidade que permita um segundo turno, pule o Foco final e inicie um novo ciclo.</li>
-      <li><strong>Relógio de Ciclo:</strong> começa com o valor indicado e perde 1 ao final de cada Ciclo de Conflito. A descrição determina se o efeito permanece ativo durante a contagem ou se é ativado quando o relógio chega a 0.</li>
-      <li><strong>Última ameaça:</strong> no Foco final, 1 ficha pode inserir uma segunda ameaça que ainda não recebeu o Foco no ciclo antes da primeira; depois do turno da segunda, a primeira retoma e conclui seu turno.</li>
-      <li><strong>Reações:</strong> cada participante dispõe de uma Reação, recuperada no início do turno. Reações não contam como participação no ciclo.</li>
-    </ul>
-  </section>
-  <section>
-    <h3>Ataques e testes</h3>
-    <ul>
-      <li><strong>Testes de ataque:</strong> toda ação ofensiva que precise acertar diretamente o alvo usa 1d20 + Atributo + Proficiência + Bônus aplicáveis contra a Evasão. Armas usam a combinação fixa indicada no Capítulo 8; essa mesma combinação é somada aos Dados da arma para determinar o dano. Poderes e outras fontes indicam o Atributo e a Proficiência aplicáveis.</li>
-      <li><strong>Outros tipos de teste:</strong> manobras e disputas de capacidades são normalmente Testes de Habilidade com 2d10, usando Atributo e, quando pertinente, Proficiência. Quando a fonte exigir que o alvo resista a um efeito, use Teste de Resistência com <strong>2d10 + um entre VIG, ACO ou DET + outro Atributo apropriado + Bônus aplicáveis</strong>, sem Proficiência. Testes de Lucidez também usam 2d10 e seguem sua fórmula própria no Capítulo 3.</li>
-    </ul>
-  </section>
-  <section>
-    <h3>Dano e proteção</h3>
-    <ul>
-      <li><strong>Passos de Dano:</strong> localize a fórmula na coluna Normal e aplique o deslocamento de −2 a +3 Passos na mesma linha da tabela. O resultado máximo indicado é 4d12. Bônus fixos não mudam.</li>
-    <li><strong>Menor:</strong> 1 PV; <strong>Maior:</strong> 2 PV; <strong>Severo:</strong> 3 PV +1 PV por intervalo completo de 10 pontos de dano final acima do segundo limiar. A categoria continua sendo Severo.</li>
-      <li><strong>Resistência:</strong> −1 dano; <strong>Vulnerabilidade:</strong> +1 dano; <strong>Imunidade:</strong> nenhum dano do tipo.</li>
-      <li><strong>Evasão:</strong> valor definido pelo Caminho e pela Sequência atual, conforme o Capítulo 5. Fontes específicas podem modificá-lo quando o efeito declarar expressamente.</li>
-      <li>Use os Limiares de Dano correspondentes ao Caminho e à Sequência atual; aplique modificações específicas quando estiverem expressamente indicadas.</li>
-    </ul>
-  </section>
-  <section>
-    <h3>Incapacitação e poderes</h3>
-    <ul>
-      <li><strong>PV máximo:</strong> valor fixo concedido pelo Caminho (Capítulo 2), sem acréscimo por VIG ou avanço de Sequência. Ameaças sem Caminho usam o valor definido em seu perfil.</li>
-      <li><strong>0 PV ou menos:</strong> fica Inconsciente e inicia o Relógio da Morte.</li>
-      <li><strong>Relógio da Morte:</strong> limite fixo de 4 marcadores; começa com marcadores iniciais iguais ao nível de Ferido (0 a 3). Recebe +1 ao final de cada ciclo se continuar com 0 PV ou menos e não estiver estabilizado, e +1 ao sofrer dano enquanto estiver Inconsciente nessa condição. Morre ao atingir 4 marcadores.</li>
-      <li><strong>Sobreviver ao Relógio da Morte:</strong> estabilização ou cura que eleve os PV acima de 0 encerra o relógio e remove seus marcadores; a sobrevivência concede 1 nível de Ferido, até 3. Ferido acrescenta marcadores iniciais ao próximo Relógio. Reduz 1 nível após auxílio médico adequado e Descanso Completo; o Mestre pode exigir teste e definir Atributos, Proficiências e CD conforme a situação. Manifestações de Domínio, Poderes Beyonder, itens ou outros meios também podem remover Ferido quando seus efeitos permitirem expressamente.</li>
-      <li><strong>Espiritualidade:</strong> custos e recuperação seguem os poderes e os Descansos dos Capítulos 3 e 6.</li>
-      <li><strong>Lucidez 0:</strong> o jogador perde permanentemente o direito de conduzir esse participante, conforme o Capítulo 3.</li>
-    </ul>
-  </section>
+<section>
+<h3>Foco e ciclos</h3>
+<ul>
+<li><strong>Turno:</strong> ao receber o Foco, o participante realiza 1 Ação Principal e pode se deslocar até sua Velocidade, em qualquer ordem. A Ação Bônus só é possível quando uma regra a concede; Reações seguem seus próprios gatilhos.</li>
+<li><strong>Limites:</strong> cada jogador pode agir até 2 vezes por ciclo. Cada ameaça age 1 vez; o segundo turno exige 2 Fichas de Interrupção ou uma regra/habilidade específica.</li>
+<li><strong>Marcadores:</strong> são obrigatórios para jogadores e ameaças. Use marcadores distintos para o primeiro e o segundo turno. Remova todos ao encerrar o ciclo.</li>
+<li><strong>Falha:</strong> resultado da ação favorável às ameaças. O jogador conclui seu turno; o Foco passa ao Mestre somente ao final. Cada turno gera no máximo uma passagem obrigatória ao Mestre por falha.</li>
+<li><strong>Múltiplos alvos:</strong> só há falha se mais da metade dos testes do jogador falhar ou se mais da metade das ameaças-alvo obtiver sucesso ao resistir.</li>
+<li><strong>Transferência entre jogadores: </strong>quando um jogador recebe o Foco por transferência voluntária de outro jogador e seu turno começa sem interrupção, o Mestre recebe 1 Ficha de Interrupção ao final do turno do destinatário. Se a transferência for interrompida antes do início desse turno, não há ficha.</li>
+<li><strong>Fichas:</strong> o Mestre começa com 0 e pode guardar até 2. Recebe fichas apenas pelas transferências voluntárias entre jogadores; não há ganho automático no início de um ciclo.</li>
+<li><strong>Interrupção:</strong> 1 ficha insere uma ameaça que ainda não recebeu o Foco no ciclo; 2 fichas permitem o segundo turno de uma ameaça que já teve um turno. Uma habilidade pode alterar esses custos.</li>
+<li><strong>Encerramento:</strong> normalmente, após todos os jogadores receberem Foco, o ciclo termina com um turno de ameaça. No fim, o Mestre escolhe um jogador para o próximo ciclo. Se não houver ameaça elegível nem Fichas de Interrupção ou habilidade que permita um segundo turno, pule o Foco final e inicie um novo ciclo.</li>
+<li><strong>Relógio de Ciclo:</strong> começa com o valor indicado e perde 1 ao final de cada Ciclo de Conflito. A descrição determina se o efeito permanece ativo durante a contagem ou se é ativado quando o relógio chega a 0.</li>
+<li><strong>Última ameaça:</strong> no Foco final, 1 ficha pode inserir uma segunda ameaça que ainda não recebeu o Foco no ciclo antes da primeira; depois do turno da segunda, a primeira retoma e conclui seu turno.</li>
+<li><strong>Reações:</strong> cada participante dispõe de uma Reação, recuperada no início do turno. Reações não contam como participação no ciclo.</li>
+</ul>
+</section>
+<section>
+<h3>Ataques e testes</h3>
+<ul>
+<li><strong>Testes de ataque:</strong> toda ação ofensiva que precise acertar diretamente o alvo usa 1d20 + Atributo + Proficiência + Bônus aplicáveis contra a Evasão. Armas usam a combinação fixa indicada no Capítulo 8; essa mesma combinação é somada aos Dados da arma para determinar o dano. Poderes e outras fontes indicam o Atributo e a Proficiência aplicáveis.</li>
+<li><strong>Outros tipos de teste:</strong> manobras e disputas de capacidades são normalmente Testes de Habilidade com 1d20, usando Atributo e, quando pertinente, Proficiência. Quando a fonte exigir que o alvo resista a um efeito, use Teste de Resistência com <strong>1d20 + um entre VIG, ACO ou DET + outro Atributo apropriado + Bônus aplicáveis</strong>, sem Proficiência. Testes de Lucidez também usam 1d20 e seguem sua fórmula própria no Capítulo 3.</li>
+</ul>
+</section>
+<section>
+<h3>Dano e proteção</h3>
+<ul>
+<li><strong>Passos de Dano:</strong> localize a fórmula na coluna Normal e aplique o deslocamento de −2 a +3 Passos na mesma linha da tabela. O resultado máximo indicado é 4d12. Bônus fixos não mudam.</li>
+<li><strong>Menor:</strong> 1 PV; <strong>Maior:</strong> 2 PV; <strong>Severo:</strong> 3 PV +1 PV por intervalo completo de 10 pontos de dano final acima do segundo limiar. A categoria continua sendo Severo.</li>
+<li><strong>Resistência:</strong> −1 dano; <strong>Vulnerabilidade:</strong> +1 dano; <strong>Imunidade:</strong> nenhum dano do tipo.</li>
+<li><strong>Evasão:</strong> valor definido pelo Caminho e pela Sequência atual, conforme o Capítulo 5. Fontes específicas podem modificá-lo quando o efeito declarar expressamente.</li>
+<li>Use os Limiares de Dano correspondentes ao Caminho e à Sequência atual; aplique modificações específicas quando estiverem expressamente indicadas.</li>
+</ul>
+</section>
+<section>
+<h3>Incapacitação e poderes</h3>
+<ul>
+<li><strong>PV máximo: </strong>o valor inicial da Sequência 9 é definido pelo Caminho no Capítulo 2; a progressão nas Sequências seguintes segue os valores específicos do Capítulo 5, conforme o Capítulo 3. Não aplique acréscimo por VIG nem fórmula geral. Ameaças sem Caminho usam o PV de seu perfil.</li>
+<li><strong>0 PV ou menos:</strong> fica Inconsciente e inicia o Relógio da Morte.</li>
+<li><strong>Relógio da Morte:</strong> limite fixo de 4 marcadores; começa com marcadores iniciais iguais ao nível de Ferido (0 a 3). Recebe +1 ao final de cada ciclo se continuar com 0 PV ou menos e não estiver estabilizado, e +1 ao sofrer dano enquanto estiver Inconsciente nessa condição. Morre ao atingir 4 marcadores.</li>
+<li><strong>Sobreviver ao Relógio da Morte: </strong>estabilização ou cura que eleve os PV acima de 0 encerra o relógio e remove seus marcadores; a sobrevivência concede 1 nível de Ferido, até 3. Ferido acrescenta marcadores iniciais ao próximo Relógio. Reduz 1 nível após auxílio médico adequado e Descanso Completo; o Mestre pode exigir teste e definir Atributos, Proficiências e CD.</li>
+<li><strong>Espiritualidade:</strong> custos e recuperação seguem os poderes e os Descansos dos Capítulos 3 e 6.</li>
+<li><strong>Lucidez 0:</strong> o jogador perde permanentemente o direito de conduzir esse participante, conforme o Capítulo 3.</li>
+<li><strong>Estabilização: </strong>exige 0 PV ou menos, Relógio da Morte ainda ativo, um Kit de Primeiros Socorros ou um poder que permita a tentativa, e Teste de Habilidade (1d20) contra CD 10 + nível de Ferido (0 a 3). O Mestre escolhe Atributo e Proficiência; INT + Medicina é a sugestão. O kit possui 3 utilizações e cada tentativa consome uma.</li><li><strong>Concentração: </strong>não se mantém mais de um efeito concentrado ao mesmo tempo. Ao perder PV por dano, role 1d20 contra CD 8 + PV perdidos; falha encerra o efeito.</li><li><strong>Linha de Visão: </strong>Poderes Beyonder e Artes Místicas exigem que o usuário veja o alvo ou o ponto escolhido, salvo exceção expressa na descrição.</li></ul>
+</section>
 </div>
 </section>
-
-<nav class="book-nav" aria-label="Navegação entre capítulos">
-  <a href="06-atuacao.html">← Capítulo 6 — Método de Atuação</a>
-  <a href="08-equipamento.html">Capítulo 8 — Equipamento &amp; Artefatos →</a>
+<nav aria-label="Navegação entre capítulos" class="book-nav">
+<a href="06-atuacao_1d20.html">← Capítulo 6 — Método de Atuação</a>
+<a href="08-equipamento_1d20.html">Capítulo 8 — Equipamento &amp; Artefatos →</a>
 </nav>
 </main>
 </body>
